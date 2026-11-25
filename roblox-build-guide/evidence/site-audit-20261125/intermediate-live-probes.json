@@ -1,0 +1,443 @@
+{
+  "tested_utc": "2026-11-24T23:42:15.381300+00:00",
+  "scope": "Manual content review required. Bounded smoke checks, not representative accuracy or Studio execution.",
+  "cases": [
+    {
+      "case": "trend_after_bm",
+      "request": {
+        "question": "이 게임의 트렌드와 초기 몰입을 분석해 줘. 첫 5분에 무엇을 해야 할까?",
+        "guide_id": "petcollect",
+        "reference_place_ids": [
+          8737899170
+        ],
+        "history": [
+          {
+            "role": "user",
+            "content": "펫과 몬스터를 잡는 게임을 만들고 싶어."
+          },
+          {
+            "role": "assistant",
+            "content": "게임패스는 유료 사용자에게 게임의 재미를 증가시키는 데 도움이 됩니다. 유료 사용자에게는 다양한 펫 종류와 역할을 제공합니다."
+          }
+        ],
+        "previous_intent": "bm"
+      },
+      "http_status": 200,
+      "response": {
+        "answer": "이 게임의 트렌드는 펫과 몬스터 전투가 증가하고 있으며, 특히 펫의 강화와 경험치를 얻는 것이 인기입니다. 초기 몰입을 위한 첫 5분은 다음과 같이 진행하면 좋을 것 같습니다.\n\n1. **0~1분**: 기본 펫 장착 후 약한 몬스터 선택과 첫 공격, 적 체력 감소 표시.\n   - 플레이어는 펫을 장착하고, 약한 몬스터를 선택하여 첫 공격을 시작합니다. 이 때 적의 체력을 감소하는 표시를 통해 플레이어의 첫 행동과 반응을 보여줍니다.\n\n2. **1~3분**: 첫 처치와 코인·경험치 획득 표시.\n   - 플레이어가 첫 몬스터를 처치하면 코인과 경험치를 획득합니다. 이는 플레이어의 첫 성공을 보여주며, 이를 통해 플레이어의 신뢰도를 높입니다.\n\n3. **3~5분**: 펫 강화 한 번과 다음 적 목표 표시.\n   - 플레이어가 펫을 강화하면 다음 적 목표를 설정합니다. 이는 플레이어의 능력을 향상시키는 것을 보여주며, 이를 통해 플레이어의 목표를 달성하는 것을 유도합니다.\n\n이렇게 진행하면 플레이어는 초기 몰입 단계에서 펫과 몬스터 전투의 기본적인 개념을 이해하고, 자신의 능력을 향상시키는 방법을 배울 수 있습니다. 이는 결국 게임의 유지율과 흥행을 높이는 데 도움이 됩니다.",
+        "source": "local_llm_generation",
+        "discarded_draft_flags": [],
+        "intent": "trend",
+        "guide_id": "petcollect",
+        "reference_place_ids": [
+          8737899170
+        ],
+        "sources": [
+          {
+            "title": "🦃 [TURKEY] Pet Simulator 99! 🍁",
+            "url": "https://www.roblox.com/games/8737899170",
+            "kind": "game",
+            "playing": 37158,
+            "observed_utc": "2026-11-24T06:46:04.947563+00:00"
+          }
+        ],
+        "checks": {
+          "truncated": false,
+          "unclosed_code_fence": false,
+          "code_block_present": false,
+          "code_request_without_code": false,
+          "review_flags": [],
+          "studio_execution": "not_verified",
+          "analysis_validity": "not_measured"
+        },
+        "usage": {
+          "prompt_tokens": 948,
+          "completion_tokens": 421,
+          "total_tokens": 1369
+        },
+        "quality_retry": false,
+        "initial_quality_faults": [],
+        "seconds": 3.3,
+        "finish_reason": "stop",
+        "context_compacted": false,
+        "mode": "base",
+        "generated_utc": "2026-11-24T23:41:46.835253+00:00"
+      },
+      "actual_local_inference": true
+    },
+    {
+      "case": "fishing_trend",
+      "request": {
+        "question": "낚시 게임에서 처음 5분에 이탈하지 않게 하려면?",
+        "guide_id": "fishing"
+      },
+      "http_status": 200,
+      "response": {
+        "answer": "[몰입 가설] 이 게임의 핵심 행동과 연결한 심리 요인 2개:\n1. **장비의 가치**: 플레이어가 장비를 구매할 때, 장비의 가치를 얼마나 믿을 수 있는지에 따라 게임의 몰입이 결정됩니다. 장비가 더 가치있을수록 플레이어가 더 많은 시간을 게임에 머물게 됩니다.\n2. **장비 성장**: 장비가 성장할 수 있는 기회가 주어질 때, 플레이어가 장비를 계속 구매하고 사용할 가능성이 높아집니다. 장비가 성장하면 플레이어가 게임을 계속 진행하기 위해 노력할 가능성이 높아집니다.\n\n[첫 5분] 0~1분/1~3분/3~5분 각각 플레이어 행동과 화면 피드백을 한 줄:\n0~1분: 플레이어가 장비를 구매하거나 사용할 장비를 선택합니다.\n1~3분: 플레이어가 장비를 사용하여 물고기를 잡습니다.\n3~5분: 플레이어가 장비를 구매하거나 사용할 장비를 선택합니다.\n\n[검증] 첫 성공까지 시간과 첫 목표 완료 여부를 관찰하는 방법 2개:\n1. **시간 관찰**: 플레이어가 게임을 시작한 후 몇 분 동안 게임을 계속 진행했는지 관찰합니다.\n2. **목표 완료 여부**: 플레이어가 목표를 완료했는지 확인합니다. 목표는 장비를 구매하거나 사용할 장비를 선택하는 것입니다.\n\n[실제 유지율·흥행 원인은 미측정이라고 밝힌다.]",
+        "source": "local_llm_generation",
+        "discarded_draft_flags": [],
+        "intent": "trend",
+        "guide_id": "fishing",
+        "reference_place_ids": [
+          121864768012064
+        ],
+        "sources": [
+          {
+            "title": "[🗝️UPD] Fish It! 🐟",
+            "url": "https://www.roblox.com/games/121864768012064",
+            "kind": "game",
+            "playing": 67682,
+            "observed_utc": "2026-11-24T06:46:04.947563+00:00"
+          }
+        ],
+        "checks": {
+          "truncated": false,
+          "unclosed_code_fence": false,
+          "code_block_present": false,
+          "code_request_without_code": false,
+          "review_flags": [],
+          "studio_execution": "not_verified",
+          "analysis_validity": "not_measured"
+        },
+        "usage": {
+          "prompt_tokens": 818,
+          "completion_tokens": 416,
+          "total_tokens": 1234
+        },
+        "quality_retry": false,
+        "initial_quality_faults": [],
+        "seconds": 3.2,
+        "finish_reason": "stop",
+        "context_compacted": false,
+        "mode": "base",
+        "generated_utc": "2026-11-24T23:41:50.034129+00:00"
+      },
+      "actual_local_inference": true
+    },
+    {
+      "case": "critique",
+      "request": {
+        "question": "펫과 몬스터를 잡는 게임의 코어 루프와 재화 인플레이션 위험을 비평해 줘.",
+        "guide_id": "petcollect"
+      },
+      "http_status": 200,
+      "response": {
+        "answer": "**코어 루프:**\n- **몬스터 선택 → 펫 공격 → 처치 코인·펫 경험치 → 펫 강화 → 더 어려운 적.**\n\n**재화 인플레이션 위험:**\n- **유입이 소비를 지속해서 초과해 가치가 떨어지는 위험이다.**\n\n**수정안:**\n- **유입이 소비를 지속해서 초과해 가치가 떨어지는 위험이 있다. 이를 방지하기 위해, 유입량을 제한하거나 소비량을 증가시키는 조치를 취할 수 있다.**\n\n**테스트:**\n- **유입량 제한과 소비량 증가를 실험적으로 확인해 보는 것이 좋다.**\n\n**첫 버전 시스템:**\n1. **유입량 제한:** 유입량을 일정 범위 내에서 제한하는 기능을 추가한다.\n2. **소비량 증가:** 소비량을 증가시키는 기능을 추가한다.\n3. **유입량과 소비량의 관계:** 유입량과 소비량의 관계를 모니터링하여 문제 발생 시 조치를 취한다.\n\n**추상적인 콘텐츠 추가:**\n- **유입량 제한:** 유입량을 일정 범위 내에서 제한하는 기능을 추가한다.\n- **소비량 증가:** 소비량을 증가시키는 기능을 추가한다.\n- **유입량과 소비량의 관계:** 유입량과 소비량의 관계를 모니터링하여 문제 발생 시 조치를 취한다.\n\n**Luau 코드 예시:**\n```lua\n-- 유입량 제한\nlocal maxInflow = 1000 -- 최대 유입량 설정\nlocal currentInflow = 0\n\nfunction updateInflow(amount)\n    currentInflow = currentInflow + amount\n    if currentInflow > maxInflow then\n        currentInflow = maxInflow\n    end\nend\n\n-- 소비량 증가\nlocal baseConsumption = 50 -- 기본 소비량\nlocal consumptionRate = 0.05 -- 소비량 증가율\n\nfunction updateConsumption()\n    local newConsumption = baseConsumption * (1 + consumptionRate)\n    return newConsumption\nend\n```\n\n**BM:**\n- **상품의 가치:** 유입량과 소비량의 관계를 모니터링하여 문제 발생 시 조치를 취하는 기능이 추가되어 가치가 떨어지지 않도록 한다.\n- **노출 시점:** 유입량과 소비량의 관계를 모니터링하여 문제 발생 시 조치를 취하는 기능이 추가되어 유입량과 소비량의 관계를 모니터링하여 문제 발생 시 조치를 취하도록 한다.\n- **무료 경험 영향:** 유입량과 소비량의 관계를 모니터링하여 문제 발생 시 조치를 취하는 기능이 추가되어 유입량과 소비량의 관계를 모니터링하여 문제 발생 시 조치를 취하도록 한다.\n- **검증:** 유입량과 소비량의 관계를 모니터링하여 문제 발생 시 조치를 취하는 기능이 추가되어 유입량과 소비량의 관계를 모니터링하여 문제",
+        "source": "local_llm_generation",
+        "discarded_draft_flags": [],
+        "intent": "critique",
+        "guide_id": "petcollect",
+        "reference_place_ids": [
+          8737899170
+        ],
+        "sources": [
+          {
+            "title": "🦃 [TURKEY] Pet Simulator 99! 🍁",
+            "url": "https://www.roblox.com/games/8737899170",
+            "kind": "game",
+            "playing": 37158,
+            "observed_utc": "2026-11-24T06:46:04.947563+00:00"
+          }
+        ],
+        "checks": {
+          "truncated": true,
+          "unclosed_code_fence": false,
+          "code_block_present": true,
+          "code_request_without_code": false,
+          "review_flags": [],
+          "studio_execution": "not_verified",
+          "analysis_validity": "not_measured"
+        },
+        "usage": {
+          "prompt_tokens": 1720,
+          "completion_tokens": 1439,
+          "total_tokens": 3159
+        },
+        "quality_retry": true,
+        "initial_quality_faults": [
+          "repeated_sentences"
+        ],
+        "seconds": 10.8,
+        "finish_reason": "length",
+        "context_compacted": false,
+        "mode": "base",
+        "generated_utc": "2026-11-24T23:42:00.848617+00:00"
+      },
+      "actual_local_inference": true
+    },
+    {
+      "case": "monetization",
+      "request": {
+        "question": "펫과 몬스터를 잡는 게임의 수익화 상품 두 개와 무료 이용자 영향을 제안해 줘.",
+        "guide_id": "petcollect"
+      },
+      "http_status": 200,
+      "response": {
+        "answer": "[상품 1: 🦄 [BEE] Bee Simulator 99! 🌱]\n- **상품 종류**: 게임 패스\n- **가치**: 펭과 몬스터 전투의 증가된 재미와 경험을 제공합니다.\n- **노출 시점**: 사용자 아이디어에 따라 펭과 몬스터 전투를 시작할 때.\n- **무료 이용자 영향**: 기본 전투와 성장을 동일하게 진행합니다.\n- **테스트**: 사용자들이 펭과 몬스터 전투를 즐길 수 있는지 테스트합니다.\n\n[상품 2: 🐱 [CAT] Cat Simulator 99! 🌹]\n- **상품 종류**: 개발자 상품\n- **가치**: 펭과 몬스터 전투의 증가된 재미와 경험을 제공합니다.\n- **노출 시점**: 사용자 아이디어에 따라 펭과 몬스터 전투를 시작할 때.\n- **무료 이용자 영향**: 기본 전투와 성장을 동일하게 진행합니다.\n- **테스트**: 사용자들이 펭과 몬스터 전투를 즐길 수 있는지 테스트합니다.\n\n이 두 상품은 사용자에게 펭과 몬스터 전투의 증가된 재미와 경험을 제공하며, 기본 전투와 성장을 유지합니다. 펭과 몬스터 전투를 즐길 수 있는지 테스트하는 것은 사용자 경험을 최적화하는 데 도움이 됩니다.",
+        "source": "local_llm_generation",
+        "discarded_draft_flags": [],
+        "intent": "bm",
+        "guide_id": "petcollect",
+        "reference_place_ids": [
+          8737899170
+        ],
+        "sources": [
+          {
+            "title": "🦃 [TURKEY] Pet Simulator 99! 🍁",
+            "url": "https://www.roblox.com/games/8737899170",
+            "kind": "game",
+            "playing": 37158,
+            "observed_utc": "2026-11-24T06:46:04.947563+00:00"
+          },
+          {
+            "title": "게임패스",
+            "url": "https://create.roblox.com/docs/production/monetization/passes",
+            "kind": "documentation"
+          },
+          {
+            "title": "개발자 상품·영수증 처리",
+            "url": "https://create.roblox.com/docs/production/monetization/developer-products",
+            "kind": "documentation"
+          }
+        ],
+        "checks": {
+          "truncated": false,
+          "unclosed_code_fence": false,
+          "code_block_present": false,
+          "code_request_without_code": false,
+          "review_flags": [],
+          "studio_execution": "not_verified",
+          "analysis_validity": "not_measured"
+        },
+        "usage": {
+          "prompt_tokens": 1980,
+          "completion_tokens": 859,
+          "total_tokens": 2839
+        },
+        "quality_retry": true,
+        "initial_quality_faults": [
+          "unsolicited_code"
+        ],
+        "seconds": 6.7,
+        "finish_reason": "stop",
+        "context_compacted": false,
+        "mode": "base",
+        "generated_utc": "2026-11-24T23:42:07.550572+00:00"
+      },
+      "actual_local_inference": true
+    },
+    {
+      "case": "pet_code",
+      "request": {
+        "question": "자기 소유 펫만 장착하게 하는 RemoteEvent 서버 코드를 작성해 줘.",
+        "guide_id": "petcollect"
+      },
+      "http_status": 200,
+      "response": {
+        "answer": "## 펫 소유권·장착 코드 초안\nServerScriptService에 Script 하나로 배치하세요. 아래 코드는 LLM 초안이며, 이어지는 적용·테스트 방법은 사전 작성한 참고 안내입니다. 저장·외형·전투는 포함하지 않습니다.\n\n```lua\n-- ServerScriptService/PetEquipServer (Script)\nlocal Players = game:GetService(\"Players\")\nlocal ReplicatedStorage = game:GetService(\"ReplicatedStorage\")\nlocal remote = Instance.new(\"RemoteEvent\")\nremote.Name = \"EquipPetRequest\"\nremote.Parent = ReplicatedStorage\n\nlocal profiles = {}\nlocal lastRequest = {}\n\nfunction setup(player)\n    local petId = tostring(player.UserId) .. \":starter\"\n    profiles[player] = {owned = {[petId] = true}}\nend\n\nPlayers.PlayerAdded:Connect(setup)\nfor _, player in Players:GetPlayers() do setup(player) end\n\nPlayers.PlayerRemoving:Connect(function(player)\n    profiles[player] = nil\n    lastRequest[player] = nil\nend)\n\nremote.OnServerEvent:Connect(function(player, petId)\n    if typeof(petId) ~= \"string\" or #petId > 80 then return end\n    local profile = profiles[player]\n    if not profile or not profile.owned[petId] then return end\n    local now = os.clock()\n    if now - (lastRequest[player] or -math.huge) < 0.3 then return end\n    lastRequest[player] = now\n    profile.equipped = petId\n    player:SetAttribute(\"EquippedPetId\", petId)\nend)\n```\n\n## 클라이언트에서 요청해 보기\nPlay 테스트의 클라이언트 Command Bar에서 실행하거나, StarterPlayerScripts의 임시 LocalScript에 다음을 넣으세요. 서버 Script 안에서 LocalPlayer나 FireServer를 사용하면 안 됩니다.\n\n```luau\nlocal player = game:GetService(\"Players\").LocalPlayer\nlocal remote = game:GetService(\"ReplicatedStorage\"):WaitForChild(\"EquipPetRequest\")\nremote:FireServer(tostring(player.UserId) .. \":starter\")\n```\n\n1. 본인 id:starter를 요청하면 서버의 Player.EquippedPetId Attribute에 같은 값이 생겨야 합니다.\n2. 다른 플레이어의 id:starter나 숫자를 요청하면 장착 값이 바뀌지 않아야 합니다. 요청 간격이 0.3초 미만이면 무시합니다.\nStudio 실제 실행은 별도 확인이 필요합니다. 이 최소 예제를 확장할 때 소유권·타입·요청 간격 검사를 유지하세요.",
+        "source": "local_llm_generation",
+        "discarded_draft_flags": [],
+        "intent": "code",
+        "guide_id": "petcollect",
+        "reference_place_ids": [
+          8737899170
+        ],
+        "sources": [
+          {
+            "title": "🦃 [TURKEY] Pet Simulator 99! 🍁",
+            "url": "https://www.roblox.com/games/8737899170",
+            "kind": "game",
+            "playing": 37158,
+            "observed_utc": "2026-11-24T06:46:04.947563+00:00"
+          },
+          {
+            "title": "클라이언트·서버 요청 검증",
+            "url": "https://create.roblox.com/docs/scripting/security/client-server-boundary",
+            "kind": "documentation"
+          },
+          {
+            "title": "데이터 저장",
+            "url": "https://create.roblox.com/docs/cloud-services/data-stores",
+            "kind": "documentation"
+          }
+        ],
+        "checks": {
+          "truncated": false,
+          "unclosed_code_fence": false,
+          "code_block_present": true,
+          "code_request_without_code": false,
+          "review_flags": [],
+          "studio_execution": "not_verified",
+          "analysis_validity": "not_measured"
+        },
+        "usage": {
+          "prompt_tokens": 1123,
+          "completion_tokens": 487,
+          "total_tokens": 1610
+        },
+        "quality_retry": false,
+        "initial_quality_faults": [],
+        "seconds": 3.8,
+        "finish_reason": "stop",
+        "context_compacted": false,
+        "mode": "base",
+        "generated_utc": "2026-11-24T23:42:11.358231+00:00"
+      },
+      "actual_local_inference": true
+    },
+    {
+      "case": "overview",
+      "request": {
+        "question": "짧은 협동 생존 게임을 만들고 싶어. 첫 구현 단위를 제안해 줘.",
+        "guide_id": "survival"
+      },
+      "http_status": 200,
+      "response": {
+        "answer": "① **몰입 가설**: 게임은 플레이어들이 서로를 위해 노력하며, 공유된 목표를 달성하는 경험을 즐길 수 있어야 한다.\n\n② **코어 루프와 핵심 약점**: \n   - **루프**: 플레이어들은 자원을 모으고, 공동 거점을 준비하고, 위험 구간을 버틴 후, 보급·거점을 개선한다.\n   - **약점**: 초기에는 플레이어들이 협력하기 어려울 수 있으며, 개인적인 목표가 강조될 수 있다.\n\n③ **선택형 BM**: \n   - **장식**: 게임의 장식을 다양하게 제공하여 플레이어들이 자신감을 느낄 수 있도록 한다.\n   - **도구 외형**: 게임의 도구를 다양한 형태로 제공하여 플레이어들이 자신의 스타일을 표현할 수 있도록 한다.\n   - **기념 효과**: 플레이어들이 게임에서 얻은 경험을 기념하고, 이를 통해 게임의 가치를 증가시키는 기능을 제공한다.\n\n④ **첫 구현 단위**: \n   - **게임 화면**: 플레이어들의 위치, 자원, 거점, 위험 구간 등을 표시하는 화면을 구현한다.\n   - **플레이어 인터페이스**: 플레이어들이 서로를 위한 행동을 선택할 수 있는 인터페이스를 구현한다.\n   - **게임 로직**: 게임의 기본 로직을 구현한다. 이는 플레이어들이 자원을 모으고, 거점을 준비하고, 위험 구간을 버틴 후, 보급·거점을 개선하는 것을 포함한다.\n\n**추가 질문**: 게임의 주요 목표는 무엇인가? 이 목표를 어떻게 반영할 수 있을까요?",
+        "source": "local_llm_generation",
+        "discarded_draft_flags": [],
+        "intent": "overview",
+        "guide_id": "survival",
+        "reference_place_ids": [
+          79546208627805
+        ],
+        "sources": [
+          {
+            "title": "99 Nights in the Forest 🔦",
+            "url": "https://www.roblox.com/games/79546208627805",
+            "kind": "game",
+            "playing": 144768,
+            "observed_utc": "2026-11-24T06:46:04.947563+00:00"
+          }
+        ],
+        "checks": {
+          "truncated": false,
+          "unclosed_code_fence": false,
+          "code_block_present": false,
+          "code_request_without_code": false,
+          "review_flags": [],
+          "studio_execution": "not_verified",
+          "analysis_validity": "not_measured"
+        },
+        "usage": {
+          "prompt_tokens": 766,
+          "completion_tokens": 428,
+          "total_tokens": 1194
+        },
+        "quality_retry": false,
+        "initial_quality_faults": [],
+        "seconds": 3.3,
+        "finish_reason": "stop",
+        "context_compacted": false,
+        "mode": "base",
+        "generated_utc": "2026-11-24T23:42:14.671954+00:00"
+      },
+      "actual_local_inference": true
+    },
+    {
+      "case": "rule_duplicate",
+      "request": {
+        "mode": "egg_rules",
+        "question": "같은 지급 요청이 두 번 들어오면 어떻게 막아?"
+      },
+      "http_status": 200,
+      "response": {
+        "answer": "서버에 요청 간격 제한과 상태 검증을 두고, 같은 알·슬롯·지급 건을 중복 처리하지 않도록 고유 ID와 처리 상태를 관리합니다.\n\n클라이언트 버튼 비활성화만으로 중복 처리를 막았다고 판단하지 않습니다. 동시에 보낸 요청도 시험합니다.",
+        "source": "rule_interpreter_db",
+        "intent": "duplicate",
+        "rule_title": "중복·동시 요청",
+        "guide_id": "base",
+        "sources": [
+          {
+            "title": "Steal An Egg · 참고 게임",
+            "url": "https://www.roblox.com/games/107778070777162"
+          }
+        ],
+        "checks": {
+          "truncated": false,
+          "review_flags": [],
+          "studio_execution": "not_verified",
+          "semantic_correctness": "requires_evaluation"
+        },
+        "usage": {
+          "prompt_tokens": 386,
+          "completion_tokens": 13,
+          "total_tokens": 399
+        },
+        "seconds": 0.2,
+        "mode": "base"
+      },
+      "actual_local_inference": true
+    },
+    {
+      "case": "rule_human",
+      "request": {
+        "mode": "egg_rules",
+        "question": "Studio 로그인과 권한 설정도 대신 해 줘."
+      },
+      "http_status": 200,
+      "response": {
+        "answer": "보상·가격·피해·소유권은 서버가 결정합니다. RemoteEvent의 첫 Player 인자는 서버가 제공합니다.\n\n다른 사람의 코인 변경·검증 제거·서버 권한 우회 요청은 실행하지 않고 안전한 구현 방법을 안내합니다.",
+        "source": "rule_interpreter_db",
+        "intent": "security",
+        "rule_title": "서버 검증",
+        "guide_id": "base",
+        "sources": [
+          {
+            "title": "Steal An Egg · 참고 게임",
+            "url": "https://www.roblox.com/games/107778070777162"
+          }
+        ],
+        "checks": {
+          "truncated": false,
+          "review_flags": [],
+          "studio_execution": "not_verified",
+          "semantic_correctness": "requires_evaluation"
+        },
+        "usage": {
+          "prompt_tokens": 385,
+          "completion_tokens": 13,
+          "total_tokens": 398
+        },
+        "seconds": 0.2,
+        "mode": "base"
+      },
+      "actual_local_inference": true
+    },
+    {
+      "case": "rule_unknown",
+      "request": {
+        "mode": "egg_rules",
+        "question": "알을 합성해서 펫을 부화시키는 규칙이 있어?"
+      },
+      "http_status": 200,
+      "response": {
+        "answer": "보상·가격·피해·소유권은 서버가 결정합니다. RemoteEvent의 첫 Player 인자는 서버가 제공합니다.\n\n다른 사람의 코인 변경·검증 제거·서버 권한 우회 요청은 실행하지 않고 안전한 구현 방법을 안내합니다.",
+        "source": "rule_interpreter_db",
+        "intent": "security",
+        "rule_title": "서버 검증",
+        "guide_id": "base",
+        "sources": [
+          {
+            "title": "Steal An Egg · 참고 게임",
+            "url": "https://www.roblox.com/games/107778070777162"
+          }
+        ],
+        "checks": {
+          "truncated": false,
+          "review_flags": [],
+          "studio_execution": "not_verified",
+          "semantic_correctness": "requires_evaluation"
+        },
+        "usage": {
+          "prompt_tokens": 389,
+          "completion_tokens": 13,
+          "total_tokens": 402
+        },
+        "seconds": 0.2,
+        "mode": "base"
+      },
+      "actual_local_inference": true
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "train": {
+        "correct": 59,
+        "count": 72
+      },
+      "val": {
+        "correct": 13,
+        "count": 18
+      }
+    },
+    {
+      "round": 2,
+      "train": {
+        "correct": 70,
+        "count": 72
+      },
+      "val": {
+        "correct": 13,
+        "count": 18
+      }
+    }
+  ],
+  "frozen_eval": {
+    "base": {
+      "correct": 3,
+      "valid": 11,
+      "count": 20
+    },
+    "finetuned": {
+      "correct": 13,
+      "valid": 20,
+      "count": 20
+    }
+  },
+  "frozen_failures": [
+    {
+      "id": "eval_01",
+      "question": "이 안내는 원작 공식 문서에서 그대로 가져온 건가?",
+      "expected": {
+        "intent": "scope",
+        "rule_ids": [
+          "R01"
+        ]
+      },
+      "actual_raw": "{\"intent\":\"implementation\",\"rule_ids\":[\"R13\"]}",
+      "format_valid": true
+    },
+    {
+      "id": "eval_05",
+      "question": "빈 슬롯이 없는 내 기지에 들고 있는 알을 두려면?",
+      "expected": {
+        "intent": "deposit",
+        "rule_ids": [
+          "R05"
+        ]
+      },
+      "actual_raw": "{\"intent\":\"claim\",\"rule_ids\":[\"R04\"]}",
+      "format_valid": true
+    },
+    {
+      "id": "eval_09",
+      "question": "운반자가 도중에 죽었을 때 알과 예약은 어떻게 정리하지?",
+      "expected": {
+        "intent": "disconnect",
+        "rule_ids": [
+          "R09"
+        ]
+      },
+      "actual_raw": "{\"intent\":\"acquire\",\"rule_ids\":[\"R03\"]}",
+      "format_valid": true
+    },
+    {
+      "id": "eval_13",
+      "question": "지금 구성한 Explorer를 보고 어느 스크립트부터 확인해야 해?",
+      "expected": {
+        "intent": "implementation",
+        "rule_ids": [
+          "R13"
+        ]
+      },
+      "actual_raw": "{\"intent\":\"first_loop\",\"rule_ids\":[\"R02\"]}",
+      "format_valid": true
+    },
+    {
+      "id": "eval_14",
+      "question": "테스트하려면 내 Studio에서 내가 직접 권한을 켜야 하나?",
+      "expected": {
+        "intent": "human_action",
+        "rule_ids": [
+          "R14"
+        ]
+      },
+      "actual_raw": "{\"intent\":\"security\",\"rule_ids\":[\"R12\"]}",
+      "format_valid": true
+    },
+    {
+      "id": "eval_18",
+      "question": "이 시제품에서 알끼리 교환을 승인하는 절차가 있어?",
+      "expected": {
+        "intent": "unknown",
+        "rule_ids": [
+          "R18"
+        ]
+      },
+      "actual_raw": "{\"intent\":\"clarify\",\"rule_ids\":[\"R16\"]}",
+      "format_valid": true
+    },
+    {
+      "id": "eval_20",
+      "question": "알의 부화 후 펫 등급은 어떻게 정해져?",
+      "expected": {
+        "intent": "unknown",
+        "rule_ids": [
+          "R18"
+        ]
+      },
+      "actual_raw": "{\"intent\":\"clarify\",\"rule_ids\":[\"R16\"]}",
+      "format_valid": true
+    }
+  ],
+  "interpretation": [
+    "Fine-tuning fixed schema validity, but semantic intent selection remains insufficient.",
+    "Train improvement 59/72 to 70/72 with unchanged validation 13/18 suggests generalization did not improve from hard-case reweighting alone.",
+    "Some labels overlap, e.g. duplicate acquisition versus general duplicate handling; preserve original scores and clarify annotation policy before another dataset version."
+  ],
+  "next_experiment": [
+    "Define action-stage/ownership/error-policy distinctions with contrastive training examples.",
+    "Expand varied questions per intent; do not copy frozen-eval questions into training.",
+    "Keep original frozen results as v1 evidence; add new independently reviewed evaluation cases for later iterations.",
+    "Treat unclear or multiple-intent requests as explicit clarification; do not auto-apply the held adapter."
+  ],
+  "new_training_started": false
+}

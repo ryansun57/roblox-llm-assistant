@@ -1,0 +1,86 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-11-18T04:42:29.809993+00:00",
+  "full": true,
+  "roblox_engine_execution": false,
+  "gpu_training": false,
+  "gguf_inference": false,
+  "checks": [
+    {
+      "argv": [
+        "C:\\Users\\ryan9\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "returncode": 0,
+      "output": "simulated training failure\ntest_assistant_only_multiturn_labels (test_gpu_scripts.PipelineTests.test_assistant_only_multiturn_labels) ... ok\ntest_holdout_question_leakage (test_gpu_scripts.PipelineTests.test_holdout_question_leakage) ... ok\ntest_metrics (test_gpu_scripts.PipelineTests.test_metrics) ... ok\ntest_vram_selection (test_gpu_scripts.PipelineTests.test_vram_selection) ... ok\ntest_current_draft_splits (test_laptop_workflow.LaptopWorkflowTests.test_current_draft_splits) ... ok\ntest_failed_training_stops_pipeline_and_records_failure (test_laptop_workflow.LaptopWorkflowTests.test_failed_training_stops_pipeline_and_records_failure) ... ok\ntest_local_prompt_remains_one_argument (test_laptop_workflow.LaptopWorkflowTests.test_local_prompt_remains_one_argument) ... ok\ntest_transfer_manifest_detects_tampering (test_laptop_workflow.LaptopWorkflowTests.test_transfer_manifest_detects_tampering) ... ok\ntest_untrained_return_package_is_rejected (test_laptop_workflow.LaptopWorkflowTests.test_untrained_return_package_is_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.302s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\ryan9\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+        "-m",
+        "compileall",
+        "-q",
+        "src",
+        "scripts",
+        "tests"
+      ],
+      "returncode": 0,
+      "output": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\ryan9\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+        "src/train.py",
+        "--check-data"
+      ],
+      "returncode": 0,
+      "output": "Validated splits: {'train': 36, 'val': 4, 'eval': 20}\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\ryan9\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+        "src/local_chat.py",
+        "--dry-run"
+      ],
+      "returncode": 0,
+      "output": "llama-cli --model C:\\Users\\ryan9\\Documents\\ChatGPT\\llm\\outputs\\roblox-pd-llm.gguf --ctx-size 4096 --n-gpu-layers 0 --system-prompt-file C:\\Users\\ryan9\\Documents\\ChatGPT\\llm\\config\\local_system_prompt.txt --conversation\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\ryan9\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+        "src/check_dataset.py",
+        "--tokenizer-dir",
+        ".tools/qwen-3b-tokenizer",
+        "--transformers-tokenizer",
+        "--max-seq-length",
+        "2048",
+        "--report",
+        "outputs/dataset_audit_3b.json",
+        "--luau-compile",
+        "C:\\Users\\ryan9\\Documents\\ChatGPT\\llm\\.tools\\luau\\luau-compile.exe"
+      ],
+      "returncode": 0,
+      "output": "{\n  \"counts\": {\n    \"train\": 36,\n    \"val\": 4,\n    \"eval\": 20\n  },\n  \"errors\": [],\n  \"tokenizer_checked\": true,\n  \"syntax_compiler_checked\": true,\n  \"roblox_engine_execution_checked\": false,\n  \"code_blocks\": 120,\n  \"tokenizer_engine\": \"transformers.AutoTokenizer\",\n  \"tokenizer_files\": {\n    \"tokenizer.json\": \"29503e9663ee5b7f65e04bb44f7225f2607fcd7995d7803632f42156db47ecfe\",\n    \"tokenizer_config.json\": \"602785d17a2a33a9759c444647ce405931ce3821135bcea16847d596b2112f58\"\n  },\n  \"unique_code_blocks\": 8,\n  \"tokens\": {\n    \"max\": 1728,\n    \"min\": 1452,\n    \"mean\": 1573.8,\n    \"limit\": 2048\n  },\n  \"status\": \"passed\"\n}\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\ryan9\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+        "src/check_dataset.py",
+        "--tokenizer-dir",
+        ".tools/qwen-7b-tokenizer",
+        "--transformers-tokenizer",
+        "--max-seq-length",
+        "2048",
+        "--report",
+        "outputs/dataset_audit_7b.json"
+      ],
+      "returncode": 0,
+      "output": "{\n  \"counts\": {\n    \"train\": 36,\n    \"val\": 4,\n    \"eval\": 20\n  },\n  \"errors\": [],\n  \"tokenizer_checked\": true,\n  \"syntax_compiler_checked\": false,\n  \"roblox_engine_execution_checked\": false,\n  \"code_blocks\": 120,\n  \"tokenizer_engine\": \"transformers.AutoTokenizer\",\n  \"tokenizer_files\": {\n    \"tokenizer.json\": \"29503e9663ee5b7f65e04bb44f7225f2607fcd7995d7803632f42156db47ecfe\",\n    \"tokenizer_config.json\": \"602785d17a2a33a9759c444647ce405931ce3821135bcea16847d596b2112f58\"\n  },\n  \"unique_code_blocks\": 8,\n  \"tokens\": {\n    \"max\": 1728,\n    \"min\": 1452,\n    \"mean\": 1573.8,\n    \"limit\": 2048\n  },\n  \"status\": \"passed\"\n}\n"
+    }
+  ]
+}

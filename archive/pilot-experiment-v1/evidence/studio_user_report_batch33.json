@@ -1,0 +1,22 @@
+{
+  "dataset_version": "pilot50-v2",
+  "reported_date": "2026-11-23",
+  "fixture": "Pilot50_Batch_Test.rbxlx",
+  "evidence_type": "User-supplied screenshot showing PASS: Batch Tests 33/33 passed",
+  "screenshot": "codex-clipboard-e8bb74eb-cd47-4e31-896e-ecc607502bf7.png",
+  "directly_executed_by_agent": false,
+  "result": "passed_screenshot_observed",
+  "passed_case_groups": 33,
+  "failed_case_groups": 0,
+  "coverage_manifest": "batch_coverage.json",
+  "execution_scope": "Module-level assertions with one test player, real Roblox engine types and constructed scene fixtures. No remote-abuse, persistence or full gameplay coverage.",
+  "other_evidence": [
+    "studio_user_report_horror_objectives.json",
+    "studio_user_report_ready_vote.json"
+  ],
+  "remaining_interaction_case_groups": 10,
+  "held_separate_validation_case_groups": 5,
+  "whole_dataset_quality_accepted": false,
+  "model_quality_improvement_demonstrated": false,
+  "note": "The screenshot establishes the suite summary. Detailed per-case runtime results were not exported from Workspace."
+}

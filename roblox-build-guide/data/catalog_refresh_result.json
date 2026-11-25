@@ -1,0 +1,883 @@
+{
+  "observed_utc": "2026-11-24T06:46:04.947563+00:00",
+  "catalog_count": 50,
+  "omitted": [
+    {
+      "place_id": 89180039807836,
+      "error": "Official metadata unavailable/restricted"
+    },
+    {
+      "place_id": 93978595733734,
+      "error": "Official metadata unavailable/restricted"
+    },
+    {
+      "place_id": 14518422161,
+      "error": "Official metadata unavailable/restricted"
+    }
+  ],
+  "catalog": [
+    {
+      "guide_slug": "base",
+      "name": "Steal An Egg",
+      "creator": "and Collect Rare Pets",
+      "playing": 639496,
+      "place_id": 107778070777162
+    },
+    {
+      "guide_slug": "base",
+      "name": "Break and Steal an Egg",
+      "creator": "ILGames x Eggs",
+      "playing": 60551,
+      "place_id": 114326934417838
+    },
+    {
+      "guide_slug": "base",
+      "name": "[\ud83d\udc80] Steal a Brainrot",
+      "creator": "BRAZILIAN SPYDER",
+      "playing": 22450,
+      "place_id": 109983668079237
+    },
+    {
+      "guide_slug": "base",
+      "name": "Steal an Anime Pack",
+      "creator": "Anime Tuff Games",
+      "playing": 12456,
+      "place_id": 133151378618377
+    },
+    {
+      "guide_slug": "base",
+      "name": "[\ud83c\udf38] Steal A Pet And Ride It!",
+      "creator": "Snail Riders",
+      "playing": 6454,
+      "place_id": 95168737547508
+    },
+    {
+      "guide_slug": "farming",
+      "name": "[\u2696\ufe0f] Grow a Garden \ud83c\udf36\ufe0f",
+      "creator": "The Garden Game",
+      "playing": 15664,
+      "place_id": 126884695634066
+    },
+    {
+      "guide_slug": "farming",
+      "name": "Chicken Farm \ud83d\udc23",
+      "creator": "Skandi Studios",
+      "playing": 3294,
+      "place_id": 137233438285284
+    },
+    {
+      "guide_slug": "farming",
+      "name": "Grow a Garden 2",
+      "creator": "Strawberreh Squad",
+      "playing": 975,
+      "place_id": 97598239454123
+    },
+    {
+      "guide_slug": "farming",
+      "name": "Greedy Growers \ud83c\udf31",
+      "creator": "Banjo Lady Games",
+      "playing": 479,
+      "place_id": 74102906764176
+    },
+    {
+      "guide_slug": "farming",
+      "name": "Farming and Friends",
+      "creator": "Dunn Games",
+      "playing": 474,
+      "place_id": 2772610559
+    },
+    {
+      "guide_slug": "fishing",
+      "name": "[\ud83d\udddd\ufe0fUPD] Fish It! \ud83d\udc1f",
+      "creator": "Fish Atelier",
+      "playing": 67682,
+      "place_id": 121864768012064
+    },
+    {
+      "guide_slug": "fishing",
+      "name": "Fisch \ud83e\uddf6 [FELINA]",
+      "creator": "Fisching",
+      "playing": 51900,
+      "place_id": 16732694052
+    },
+    {
+      "guide_slug": "fishing",
+      "name": "[\ud83d\udc4aUPD] Heavyweight Fishing",
+      "creator": "Unknown Journey",
+      "playing": 9003,
+      "place_id": 98502499119821
+    },
+    {
+      "guide_slug": "fishing",
+      "name": "[\ud83c\udf85UPD ] GO FISHING \ud83d\udc1f",
+      "creator": "Fishing Forum",
+      "playing": 485,
+      "place_id": 116605585218149
+    },
+    {
+      "guide_slug": "fishing",
+      "name": "[\ud83c\udf42] Fishing Simulator!",
+      "creator": "Cloud Entertainment",
+      "playing": 239,
+      "place_id": 2866967438
+    },
+    {
+      "guide_slug": "obby",
+      "name": "Tower of Hell",
+      "creator": "YXceptional Studios",
+      "playing": 13570,
+      "place_id": 1962086868
+    },
+    {
+      "guide_slug": "obby",
+      "name": "Escape Running Head",
+      "creator": "manato48",
+      "playing": 4365,
+      "place_id": 6205205961
+    },
+    {
+      "guide_slug": "obby",
+      "name": "[\ud83e\udd83HARVEST] Climb and Jump Tower \ud83d\uddfc",
+      "creator": "Climbing World",
+      "playing": 4066,
+      "place_id": 123921593837160
+    },
+    {
+      "guide_slug": "obby",
+      "name": "Spiral Difficulty Chart Obby",
+      "creator": "Jindijim",
+      "playing": 2247,
+      "place_id": 123847390309161
+    },
+    {
+      "guide_slug": "obby",
+      "name": "\ud83d\udc12 +1 Speed Monkey Escape",
+      "creator": "100% ALGO SHOT",
+      "playing": 1262,
+      "place_id": 114697347887839
+    },
+    {
+      "guide_slug": "pets",
+      "name": "[\ud83d\udc36] Adopt Me!",
+      "creator": "Uplift Games",
+      "playing": 230164,
+      "place_id": 920587237
+    },
+    {
+      "guide_slug": "pets",
+      "name": "\ud83e\udd83 [TURKEY] Pet Simulator 99! \ud83c\udf41",
+      "creator": "BIG Games Pets",
+      "playing": 37158,
+      "place_id": 8737899170
+    },
+    {
+      "guide_slug": "pets",
+      "name": "[GUILD WARS] Dragon Adventures \ud83d\udc09",
+      "creator": "Sonar Studios",
+      "playing": 7182,
+      "place_id": 3475397644
+    },
+    {
+      "guide_slug": "pets",
+      "name": "Collect All Pets!",
+      "creator": "TwoZoos",
+      "playing": 2683,
+      "place_id": 8884433153
+    },
+    {
+      "guide_slug": "pets",
+      "name": "Evomon[\ud83c\udf83S4 StarUp]",
+      "creator": "Evomon Devs",
+      "playing": 2340,
+      "place_id": 134381727982611
+    },
+    {
+      "guide_slug": "round",
+      "name": "Murder Mystery 2",
+      "creator": "Nikilis",
+      "playing": 64038,
+      "place_id": 142823291
+    },
+    {
+      "guide_slug": "round",
+      "name": "[\ud83e\udd83] Evade",
+      "creator": "Hexagon Development Community",
+      "playing": 33929,
+      "place_id": 9872472334
+    },
+    {
+      "guide_slug": "round",
+      "name": "Forsaken",
+      "creator": "Forsaken Dev Team",
+      "playing": 29323,
+      "place_id": 18687417158
+    },
+    {
+      "guide_slug": "round",
+      "name": "\ud83c\udf83Flee the Facility\ud83c\udf41",
+      "creator": "A.W. Apps",
+      "playing": 8699,
+      "place_id": 893973440
+    },
+    {
+      "guide_slug": "round",
+      "name": "\ud83d\udd2aSurvive the Killer!",
+      "creator": "Slyce Entertainment",
+      "playing": 4161,
+      "place_id": 4580204640
+    },
+    {
+      "guide_slug": "rpg",
+      "name": "Blox Fruits",
+      "creator": "Gamer Robot Inc",
+      "playing": 252427,
+      "place_id": 2753915549
+    },
+    {
+      "guide_slug": "rpg",
+      "name": "[\ud83d\udc09UPD 11 PART 1\ud83c\udf83] King Legacy",
+      "creator": "Sea King Games",
+      "playing": 32927,
+      "place_id": 4520749081
+    },
+    {
+      "guide_slug": "rpg",
+      "name": "[\ud83c\udf83HALLOWEEN PT 3] Grand Piece Online",
+      "creator": "Grand Quest Games",
+      "playing": 3498,
+      "place_id": 1730877806
+    },
+    {
+      "guide_slug": "rpg",
+      "name": "Shindo Life [251]",
+      "creator": "RELL World",
+      "playing": 1480,
+      "place_id": 4616652839
+    },
+    {
+      "guide_slug": "rpg",
+      "name": "Dungeon Quest Reborn",
+      "creator": "Delta Quarters OG",
+      "playing": 1140,
+      "place_id": 77649408247578
+    },
+    {
+      "guide_slug": "shooter",
+      "name": "[\ud83d\udee1\ufe0f] RIVALS",
+      "creator": "Nosniy Games",
+      "playing": 91894,
+      "place_id": 17625359962
+    },
+    {
+      "guide_slug": "shooter",
+      "name": "[\ud83d\udd25CLANS] Hypershot",
+      "creator": "Frosted Studio",
+      "playing": 13776,
+      "place_id": 17516596118
+    },
+    {
+      "guide_slug": "shooter",
+      "name": "[FPS] One Tap",
+      "creator": "Stringless Banjo",
+      "playing": 8774,
+      "place_id": 90568084448279
+    },
+    {
+      "guide_slug": "shooter",
+      "name": "Arsenal",
+      "creator": "ROLVe",
+      "playing": 2180,
+      "place_id": 286090429
+    },
+    {
+      "guide_slug": "shooter",
+      "name": "Phantom Forces",
+      "creator": "StyLiS Studios",
+      "playing": 1483,
+      "place_id": 292439477
+    },
+    {
+      "guide_slug": "survival",
+      "name": "99 Nights in the Forest \ud83d\udd26",
+      "creator": "Grandma's Favourite Games",
+      "playing": 144768,
+      "place_id": 79546208627805
+    },
+    {
+      "guide_slug": "survival",
+      "name": "100 Days at Sea ",
+      "creator": "Stranded Devs",
+      "playing": 17232,
+      "place_id": 70411440483149
+    },
+    {
+      "guide_slug": "survival",
+      "name": "Dead Rails ",
+      "creator": "RCM Games",
+      "playing": 12874,
+      "place_id": 116495829188952
+    },
+    {
+      "guide_slug": "survival",
+      "name": "DOORS \ud83d\udc41\ufe0f",
+      "creator": "LSPLASH",
+      "playing": 7926,
+      "place_id": 6516141723
+    },
+    {
+      "guide_slug": "survival",
+      "name": "3008 [2.75]",
+      "creator": "uglyburger0",
+      "playing": 7494,
+      "place_id": 2768379856
+    },
+    {
+      "guide_slug": "tower",
+      "name": "[\ud83d\udcabANNI P2\u26a1] Anime Crusaders X",
+      "creator": "32x",
+      "playing": 95332,
+      "place_id": 107573139811370
+    },
+    {
+      "guide_slug": "tower",
+      "name": "[\ud83e\ude77UPD 21.5\u26e9\ufe0f] Anime Adventures",
+      "creator": "Gomu",
+      "playing": 73364,
+      "place_id": 8304191830
+    },
+    {
+      "guide_slug": "tower",
+      "name": "Vanguards: Embers of Justice",
+      "creator": "Kitawari",
+      "playing": 11555,
+      "place_id": 16146832113
+    },
+    {
+      "guide_slug": "tower",
+      "name": "Tower Defense Simulator",
+      "creator": "Paradoxum Games",
+      "playing": 8228,
+      "place_id": 3260590327
+    },
+    {
+      "guide_slug": "tower",
+      "name": "[\ud83e\udd83] Garden Tower Defense \ud83c\udf3b",
+      "creator": "Garden Defenders",
+      "playing": 5519,
+      "place_id": 108533757090220
+    }
+  ],
+  "candidates": [
+    {
+      "guide_slug": "pets",
+      "name": "[\ud83d\udc36] Adopt Me!",
+      "creator": "Uplift Games",
+      "playing": 230164,
+      "place_id": 920587237
+    },
+    {
+      "guide_slug": "pets",
+      "name": "\ud83e\udd83 [TURKEY] Pet Simulator 99! \ud83c\udf41",
+      "creator": "BIG Games Pets",
+      "playing": 37158,
+      "place_id": 8737899170
+    },
+    {
+      "guide_slug": "base",
+      "name": "Steal An Egg",
+      "creator": "and Collect Rare Pets",
+      "playing": 639496,
+      "place_id": 107778070777162
+    },
+    {
+      "guide_slug": "base",
+      "name": "[\ud83d\udc80] Steal a Brainrot",
+      "creator": "BRAZILIAN SPYDER",
+      "playing": 22450,
+      "place_id": 109983668079237
+    },
+    {
+      "guide_slug": "rpg",
+      "name": "Blox Fruits",
+      "creator": "Gamer Robot Inc",
+      "playing": 252427,
+      "place_id": 2753915549
+    },
+    {
+      "guide_slug": "rpg",
+      "name": "[\ud83d\udc09UPD 11 PART 1\ud83c\udf83] King Legacy",
+      "creator": "Sea King Games",
+      "playing": 32927,
+      "place_id": 4520749081
+    },
+    {
+      "guide_slug": "round",
+      "name": "Murder Mystery 2",
+      "creator": "Nikilis",
+      "playing": 64038,
+      "place_id": 142823291
+    },
+    {
+      "guide_slug": "round",
+      "name": "\ud83c\udf83Flee the Facility\ud83c\udf41",
+      "creator": "A.W. Apps",
+      "playing": 8699,
+      "place_id": 893973440
+    },
+    {
+      "guide_slug": "survival",
+      "name": "99 Nights in the Forest \ud83d\udd26",
+      "creator": "Grandma's Favourite Games",
+      "playing": 144768,
+      "place_id": 79546208627805
+    },
+    {
+      "guide_slug": "survival",
+      "name": "Dead Rails ",
+      "creator": "RCM Games",
+      "playing": 12874,
+      "place_id": 116495829188952
+    },
+    {
+      "guide_slug": "survival",
+      "name": "DOORS \ud83d\udc41\ufe0f",
+      "creator": "LSPLASH",
+      "playing": 7926,
+      "place_id": 6516141723
+    },
+    {
+      "guide_slug": "fishing",
+      "name": "[\ud83d\udddd\ufe0fUPD] Fish It! \ud83d\udc1f",
+      "creator": "Fish Atelier",
+      "playing": 67682,
+      "place_id": 121864768012064
+    },
+    {
+      "guide_slug": "fishing",
+      "name": "Fisch \ud83e\uddf6 [FELINA]",
+      "creator": "Fisching",
+      "playing": 51900,
+      "place_id": 16732694052
+    },
+    {
+      "guide_slug": "farming",
+      "name": "[\u2696\ufe0f] Grow a Garden \ud83c\udf36\ufe0f",
+      "creator": "The Garden Game",
+      "playing": 15664,
+      "place_id": 126884695634066
+    },
+    {
+      "guide_slug": "farming",
+      "name": "Farming and Friends",
+      "creator": "Dunn Games",
+      "playing": 474,
+      "place_id": 2772610559
+    },
+    {
+      "guide_slug": "tower",
+      "name": "Vanguards: Embers of Justice",
+      "creator": "Kitawari",
+      "playing": 11555,
+      "place_id": 16146832113
+    },
+    {
+      "guide_slug": "tower",
+      "name": "Tower Defense Simulator",
+      "creator": "Paradoxum Games",
+      "playing": 8228,
+      "place_id": 3260590327
+    },
+    {
+      "guide_slug": "tower",
+      "name": "[\ud83e\ude77UPD 21.5\u26e9\ufe0f] Anime Adventures",
+      "creator": "Gomu",
+      "playing": 73364,
+      "place_id": 8304191830
+    },
+    {
+      "guide_slug": "shooter",
+      "name": "[\ud83d\udee1\ufe0f] RIVALS",
+      "creator": "Nosniy Games",
+      "playing": 91894,
+      "place_id": 17625359962
+    },
+    {
+      "guide_slug": "shooter",
+      "name": "Arsenal",
+      "creator": "ROLVe",
+      "playing": 2180,
+      "place_id": 286090429
+    },
+    {
+      "guide_slug": "obby",
+      "name": "Tower of Hell",
+      "creator": "YXceptional Studios",
+      "playing": 13570,
+      "place_id": 1962086868
+    },
+    {
+      "guide_slug": "obby",
+      "name": "Mega Easy Obby \ud83c\udf1f 825 Stages!",
+      "creator": "Authentic Creations",
+      "playing": 38,
+      "place_id": 3587619225
+    },
+    {
+      "guide_slug": "base",
+      "name": "Steal an Anime Pack",
+      "creator": "Anime Tuff Games",
+      "playing": 12456,
+      "place_id": 133151378618377
+    },
+    {
+      "guide_slug": "base",
+      "name": "[\ud83c\udf38] Steal A Pet And Ride It!",
+      "creator": "Snail Riders",
+      "playing": 6454,
+      "place_id": 95168737547508
+    },
+    {
+      "guide_slug": "base",
+      "name": "Steal A Fish",
+      "creator": "MY FISH FRIEND",
+      "playing": 307,
+      "place_id": 72212564918217
+    },
+    {
+      "guide_slug": "base",
+      "name": "[\ud83c\udf35] Steal a Latamrot",
+      "creator": "Garden Tycoon",
+      "playing": 0,
+      "place_id": 99992995237425
+    },
+    {
+      "guide_slug": "pets",
+      "name": "[\ud83c\udfae] Catch And Tame!",
+      "creator": "Manta Games",
+      "playing": 557,
+      "place_id": 96645548064314
+    },
+    {
+      "guide_slug": "pets",
+      "name": "Evomon[\ud83c\udf83S4 StarUp]",
+      "creator": "Evomon Devs",
+      "playing": 2340,
+      "place_id": 134381727982611
+    },
+    {
+      "guide_slug": "tower",
+      "name": "[\ud83d\udcabANNI P2\u26a1] Anime Crusaders X",
+      "creator": "32x",
+      "playing": 95332,
+      "place_id": 107573139811370
+    },
+    {
+      "guide_slug": "obby",
+      "name": "Escape Running Head",
+      "creator": "manato48",
+      "playing": 4365,
+      "place_id": 6205205961
+    },
+    {
+      "guide_slug": "obby",
+      "name": "[\ud83e\udd83HARVEST] Climb and Jump Tower \ud83d\uddfc",
+      "creator": "Climbing World",
+      "playing": 4066,
+      "place_id": 123921593837160
+    },
+    {
+      "guide_slug": "farming",
+      "name": "\ud83d\udc14\ud83c\udf4e My Farm [TRADE]\ud83e\udd84\ud83d\udc0c",
+      "creator": "Toya",
+      "playing": 0,
+      "place_id": 4347362871
+    },
+    {
+      "guide_slug": "farming",
+      "name": "Farmstead \ud83d\udc14",
+      "creator": "Kanga Games",
+      "playing": 34,
+      "place_id": 9903258006
+    },
+    {
+      "guide_slug": "farming",
+      "name": "[UPD\ud83e\udd8a] Grow Your Farm",
+      "creator": "BloxFarmersClub",
+      "playing": 4,
+      "place_id": 125048491328885
+    },
+    {
+      "guide_slug": "pets",
+      "name": "[GUILD WARS] Dragon Adventures \ud83d\udc09",
+      "creator": "Sonar Studios",
+      "playing": 7182,
+      "place_id": 3475397644
+    },
+    {
+      "guide_slug": "pets",
+      "name": "Collect All Pets!",
+      "creator": "TwoZoos",
+      "playing": 2683,
+      "place_id": 8884433153
+    },
+    {
+      "guide_slug": "pets",
+      "name": "\ud83d\udc3e Pet Catchers!",
+      "creator": "Rumble Studios",
+      "playing": 5,
+      "place_id": 16510724413
+    },
+    {
+      "guide_slug": "pets",
+      "name": "Pets RNG! \u2728",
+      "creator": "BIG Games Pets",
+      "playing": 111,
+      "place_id": 18901165922
+    },
+    {
+      "guide_slug": "pets",
+      "name": "Pet Simulator X! \ud83d\udc3e",
+      "creator": "BIG Games Pets",
+      "playing": 454,
+      "place_id": 6284583030
+    },
+    {
+      "guide_slug": "base",
+      "name": "Break and Steal an Egg",
+      "creator": "ILGames x Eggs",
+      "playing": 60551,
+      "place_id": 114326934417838
+    },
+    {
+      "guide_slug": "base",
+      "name": " [\ud83c\udfe2HERO] Steal Anime Cards",
+      "creator": "DoRich",
+      "playing": 120,
+      "place_id": 93212464164716
+    },
+    {
+      "guide_slug": "base",
+      "name": "Steal an Anime!",
+      "creator": "Monkey Pink Studio",
+      "playing": 11,
+      "place_id": 92235379580450
+    },
+    {
+      "guide_slug": "base",
+      "name": "Steal a Fish Egg",
+      "creator": "Low effort ccu",
+      "playing": 0,
+      "place_id": 132048525629269
+    },
+    {
+      "guide_slug": "rpg",
+      "name": "[\ud83c\udf83HALLOWEEN PT 3] Grand Piece Online",
+      "creator": "Grand Quest Games",
+      "playing": 3498,
+      "place_id": 1730877806
+    },
+    {
+      "guide_slug": "rpg",
+      "name": "Dungeon Quest Reborn",
+      "creator": "Delta Quarters OG",
+      "playing": 1140,
+      "place_id": 77649408247578
+    },
+    {
+      "guide_slug": "rpg",
+      "name": "Shindo Life [251]",
+      "creator": "RELL World",
+      "playing": 1480,
+      "place_id": 4616652839
+    },
+    {
+      "guide_slug": "round",
+      "name": "Forsaken",
+      "creator": "Forsaken Dev Team",
+      "playing": 29323,
+      "place_id": 18687417158
+    },
+    {
+      "guide_slug": "round",
+      "name": "[\ud83e\udd83] Evade",
+      "creator": "Hexagon Development Community",
+      "playing": 33929,
+      "place_id": 9872472334
+    },
+    {
+      "guide_slug": "round",
+      "name": "\ud83d\udd2aSurvive the Killer!",
+      "creator": "Slyce Entertainment",
+      "playing": 4161,
+      "place_id": 4580204640
+    },
+    {
+      "guide_slug": "survival",
+      "name": "100 Days at Sea ",
+      "creator": "Stranded Devs",
+      "playing": 17232,
+      "place_id": 70411440483149
+    },
+    {
+      "guide_slug": "survival",
+      "name": "3008 [2.75]",
+      "creator": "uglyburger0",
+      "playing": 7494,
+      "place_id": 2768379856
+    },
+    {
+      "guide_slug": "survival",
+      "name": "[UPDATE] Pressure",
+      "creator": "Urbanshade: Hadal Division",
+      "playing": 707,
+      "place_id": 12411473842
+    },
+    {
+      "guide_slug": "fishing",
+      "name": "[\ud83c\udf42] Fishing Simulator!",
+      "creator": "Cloud Entertainment",
+      "playing": 239,
+      "place_id": 2866967438
+    },
+    {
+      "guide_slug": "fishing",
+      "name": "[\ud83d\udc4aUPD] Heavyweight Fishing",
+      "creator": "Unknown Journey",
+      "playing": 9003,
+      "place_id": 98502499119821
+    },
+    {
+      "guide_slug": "fishing",
+      "name": "[\ud83c\udf85UPD ] GO FISHING \ud83d\udc1f",
+      "creator": "Fishing Forum",
+      "playing": 485,
+      "place_id": 116605585218149
+    },
+    {
+      "guide_slug": "fishing",
+      "name": "Cage Fishing \ud83d\udc1f",
+      "creator": "Pearl Point",
+      "playing": 79,
+      "place_id": 131603408057162
+    },
+    {
+      "guide_slug": "farming",
+      "name": "Chicken Farm \ud83d\udc23",
+      "creator": "Skandi Studios",
+      "playing": 3294,
+      "place_id": 137233438285284
+    },
+    {
+      "guide_slug": "farming",
+      "name": "Grow a Garden 2",
+      "creator": "Strawberreh Squad",
+      "playing": 975,
+      "place_id": 97598239454123
+    },
+    {
+      "guide_slug": "farming",
+      "name": "Greedy Growers \ud83c\udf31",
+      "creator": "Banjo Lady Games",
+      "playing": 479,
+      "place_id": 74102906764176
+    },
+    {
+      "guide_slug": "farming",
+      "name": "[\ud83c\udf3d] Build A Ring Farm",
+      "creator": "Gamecreates",
+      "playing": 67,
+      "place_id": 107646426076756
+    },
+    {
+      "guide_slug": "tower",
+      "name": "[\ud83e\udd83] Garden Tower Defense \ud83c\udf3b",
+      "creator": "Garden Defenders",
+      "playing": 5519,
+      "place_id": 108533757090220
+    },
+    {
+      "guide_slug": "tower",
+      "name": "[\u2b1b\ud83c\udf40 UPD + \ud83d\udcca x4] Anime Last Stand",
+      "creator": "[B:S] ALS Team",
+      "playing": 19,
+      "place_id": 12886143095
+    },
+    {
+      "guide_slug": "tower",
+      "name": "Anime Defenders",
+      "creator": "Small World Games x Anime Defenders",
+      "playing": 148,
+      "place_id": 17017769292
+    },
+    {
+      "guide_slug": "tower",
+      "name": "[\ud83c\udf893 YEARS] Tower Defense X: BETA",
+      "creator": "Tower Defense X",
+      "playing": 3017,
+      "place_id": 9503261072
+    },
+    {
+      "guide_slug": "tower",
+      "name": "All Star Tower Defense X",
+      "creator": "Top Down Games",
+      "playing": 14,
+      "place_id": 17687504411
+    },
+    {
+      "guide_slug": "shooter",
+      "name": "[\ud83d\udd25CLANS] Hypershot",
+      "creator": "Frosted Studio",
+      "playing": 13776,
+      "place_id": 17516596118
+    },
+    {
+      "guide_slug": "shooter",
+      "name": "[FPS] One Tap",
+      "creator": "Stringless Banjo",
+      "playing": 8774,
+      "place_id": 90568084448279
+    },
+    {
+      "guide_slug": "shooter",
+      "name": "Phantom Forces",
+      "creator": "StyLiS Studios",
+      "playing": 1483,
+      "place_id": 292439477
+    },
+    {
+      "guide_slug": "obby",
+      "name": "+1 Speed Keyboard Escape",
+      "creator": "Voldaq Studio",
+      "playing": 0,
+      "place_id": 132731652185890
+    },
+    {
+      "guide_slug": "obby",
+      "name": "[UPD] +1 Speed Keyboard Escape",
+      "creator": "XSpeed Games",
+      "playing": 0,
+      "place_id": 81245647985532
+    },
+    {
+      "guide_slug": "obby",
+      "name": "[\ud83d\ude0e] TROLL Hug Tower",
+      "creator": "HUG Entertainment",
+      "playing": 0,
+      "place_id": 125465050371107
+    },
+    {
+      "guide_slug": "obby",
+      "name": "Spiral Difficulty Chart Obby",
+      "creator": "Jindijim",
+      "playing": 2247,
+      "place_id": 123847390309161
+    },
+    {
+      "guide_slug": "obby",
+      "name": "\ud83d\udc12 +1 Speed Monkey Escape",
+      "creator": "100% ALGO SHOT",
+      "playing": 1262,
+      "place_id": 114697347887839
+    }
+  ]
+}

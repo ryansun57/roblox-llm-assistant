@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "teacher": "gpt-6.1-terra",
+  "train_records_with_reweighting": 72,
+  "val_records": 18,
+  "max_seq_length": 2048,
+  "base_model": "unsloth/Qwen2.5-Coder-3B-Instruct-bnb-4bit",
+  "adopted": false,
+  "train_file_sha256": "31ec013c048de77cc5407adc5ec2a4b673017e82a03731e40ee3662afa2b0b0b",
+  "peak_allocated_mib": 2319,
+  "peak_reserved_mib": 2352
+}

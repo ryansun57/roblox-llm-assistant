@@ -1,0 +1,34 @@
+{
+  "candidate_id": "pilot50-horror-objectives",
+  "dataset_version": "pilot50-v2",
+  "reported_date": "2026-11-23",
+  "environment": "Roblox Studio local server with two clients on user's Windows PC",
+  "evidence_type": "User-reported manual execution; setup and two-client session shown in chat screenshots",
+  "directly_executed_by_agent": false,
+  "tested_source_identity": "Code supplied in chat from v2 example; executed source checksum was not captured",
+  "tests": [
+    {
+      "scenario": "Two different players acquire one clue each",
+      "expected": "Exit becomes transparent and passable",
+      "result": "passed_user_reported"
+    },
+    {
+      "scenario": "One player attempts to acquire both clues in a fresh two-client test",
+      "expected": "Exit remains locked",
+      "result": "passed_user_reported"
+    },
+    {
+      "scenario": "Clue holder disconnects before both clues are acquired",
+      "expected": "Remaining player can acquire released clue; exit remains locked with one player",
+      "result": "passed_user_reported"
+    }
+  ],
+  "not_verified": [
+    "Automated malicious remote or prompt invocation",
+    "Wall/line-of-sight validation",
+    "Round reset and solo fallback",
+    "Other 49 pilot examples",
+    "Dataset-wide human approval or model quality improvement"
+  ],
+  "scope": "Three reported engine-behavior checks for one example only; does not promote the full dataset to quality accepted."
+}

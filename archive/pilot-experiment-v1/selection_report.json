@@ -1,0 +1,60 @@
+{
+  "eligible_candidates": 43,
+  "held": [
+    {
+      "id": "pilot50-mobile-action",
+      "reason": "Only desktop E was tested; question specifically asks mobile input"
+    },
+    {
+      "id": "pilot50-receipt-idempotency",
+      "reason": "Persistent purchase integration and failure recovery unverified"
+    },
+    {
+      "id": "pilot50-load-failure",
+      "reason": "Existing eval topic overlap; persistence integration unverified"
+    },
+    {
+      "id": "pilot50-trade-atomic",
+      "reason": "Cross-profile durable transaction/recovery unverified"
+    },
+    {
+      "id": "pilot50-streaming-client",
+      "reason": "Tag lifecycle passed; actual streaming region unload/reload unverified"
+    },
+    {
+      "id": "pilot50-autosave-budget",
+      "reason": "Real service budgets, session ownership and save scheduling unverified"
+    },
+    {
+      "id": "pilot50-loot-claim",
+      "reason": "Claim-to-durable-grant recovery unverified"
+    }
+  ],
+  "counts": {
+    "train": 39,
+    "val": 4,
+    "eval": 20
+  },
+  "genres": {
+    "공포 협동": 6,
+    "역할놀이": 6,
+    "타워 디펜스": 5,
+    "생존": 5,
+    "스포츠": 6,
+    "RNG 수집": 4,
+    "시뮬레이터": 3,
+    "타이쿤": 4,
+    "액션": 3,
+    "시장 분석": 1
+  },
+  "groups": 35,
+  "evidence_sha256": {
+    "studio_user_report_batch33.json": "c65e15d8b02f98398fa8d1eeb278f53285d469e3b928b7dbd4d437ca082cea82",
+    "studio_user_report_horror_objectives.json": "424070a10b59a824d7a526451b9f53ee67b2e457a0738e9990928bad1e4f91bf",
+    "studio_user_report_ready_vote.json": "df55099082dcaaaf10f2015cf2142e40224c8dbd892a4a348b7e193c513db8d3",
+    "studio_user_report_interaction10.json": "7dd440f6ad288b605e76ac87224c117480c995ca4288f2583cd2b3be4b634dd4",
+    "studio_agent_report_skip_dialogue_retest.json": "0d5b2ad2f54d55f2b7c85c0be564062f64fbab3ac8f11c06b4967fe57905e76a"
+  },
+  "evaluation_question_similarity_flags": 54,
+  "training_started": false
+}

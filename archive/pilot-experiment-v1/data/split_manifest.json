@@ -1,0 +1,400 @@
+{
+  "version": "pilot-experiment-v1",
+  "source_version": "pilot50-v2",
+  "split_seed": 42,
+  "source_candidates_sha256": "db3757175285a0fa5c4db5bcd7fd9a44bac3407a3b75e6f887158bcda223de9f",
+  "counts": {
+    "train": 39,
+    "val": 4,
+    "eval": 20
+  },
+  "file_sha256": {
+    "train": "ce455a4e5e035c7f5cf23361d3b55829d5d572273a6962bc54c2d52c0d372b41",
+    "val": "4f72aba2038aa02c4508f1914400640ca8d572616f0d698f811c2ed748a8ca36",
+    "eval": "9ad4980e38a18f0e838339907391bd2c924552cbc97ba0958315e4699b46d814"
+  },
+  "records": [
+    {
+      "id": "pilot50-horror-objectives",
+      "source_group_id": "proximity-interaction",
+      "split": "train",
+      "content_hash": "2361d6e5971ced1a4a07975077afe2107490b8df53edcb04a6f7d7aef619c488"
+    },
+    {
+      "id": "pilot50-tutorial-order",
+      "source_group_id": "guided-progression",
+      "split": "train",
+      "content_hash": "a1e3c7bdacdc4d5e5603454e385699cd955654fe1e0ddc3352181e83e97421a8"
+    },
+    {
+      "id": "pilot50-ready-vote",
+      "source_group_id": "lobby-coordination",
+      "split": "train",
+      "content_hash": "4fb12ca571fcb31cbabc71697daa6c5968c8b67f170d3e91fcd30b5ccb601bc9"
+    },
+    {
+      "id": "pilot50-spectator",
+      "source_group_id": "character-lifecycle",
+      "split": "train",
+      "content_hash": "d0ff926bd7da6ba30d9a3115e19d231b59ef67bdf19ce27bc90dbbf6b85412b2"
+    },
+    {
+      "id": "pilot50-round-timer",
+      "source_group_id": "round-timer",
+      "split": "train",
+      "content_hash": "da1a1bf52a6b76b53445e507dd4718454c2d0b49eecaa351e8b581259bbf6caf"
+    },
+    {
+      "id": "pilot50-revive-channel",
+      "source_group_id": "character-lifecycle",
+      "split": "train",
+      "content_hash": "8156c09a50c2a65f7a0b0236de6b1b22618f9790d0caaeda6cf3f924e4e8af79"
+    },
+    {
+      "id": "pilot50-difficulty-vote",
+      "source_group_id": "lobby-coordination",
+      "split": "train",
+      "content_hash": "db44352ec615026a69c9a1d1ec6602aee310152c69b71584af6774b0ca394a0f"
+    },
+    {
+      "id": "pilot50-skip-dialogue",
+      "source_group_id": "skip-dialogue",
+      "split": "train",
+      "content_hash": "b5562136880035c20d3d5a49a4affbef3eab504c1cd4c271822f26fca9e90521"
+    },
+    {
+      "id": "pilot50-late-join",
+      "source_group_id": "late-join",
+      "split": "train",
+      "content_hash": "57c2afb80867adfe0bc7568f6cb088704a4b8330099d83bc9ef33dd0b244f795"
+    },
+    {
+      "id": "pilot50-weighted-rng",
+      "source_group_id": "weighted-rng",
+      "split": "train",
+      "content_hash": "1df4a0d65cb59df15aa887f1bc2fca28f33b1e8377997cd9638d19ddd1bf27a0"
+    },
+    {
+      "id": "pilot50-pity-counter",
+      "source_group_id": "pity-counter",
+      "split": "train",
+      "content_hash": "d36cdce783920d47779c3d3494690dbb418c4ffb4c2abb0e8e6b1650cffe4ff4"
+    },
+    {
+      "id": "pilot50-craft-transaction",
+      "source_group_id": "craft-transaction",
+      "split": "train",
+      "content_hash": "ecc86824aa093a8ee29d11650cda3ac786904d13f2740b095993cd9775f873c6"
+    },
+    {
+      "id": "pilot50-upgrade-price",
+      "source_group_id": "upgrade-price",
+      "split": "train",
+      "content_hash": "b55caf6699634fe2b486800cdd409687e1cd318694811a4cefea2debdcabacb3"
+    },
+    {
+      "id": "pilot50-schema-migration",
+      "source_group_id": "schema-migration",
+      "split": "train",
+      "content_hash": "68bf8b21cd32051afbbb5e0f50a021295bb41032cb1444e11c7de51d93e90452"
+    },
+    {
+      "id": "pilot50-reward-cap",
+      "source_group_id": "reward-cap",
+      "split": "train",
+      "content_hash": "ce1c98ce394fbf3221588559ae3909cc3eece946e1bd9f1a1a6b6ac53cc607b3"
+    },
+    {
+      "id": "pilot50-salvage-duplicates",
+      "source_group_id": "salvage-duplicates",
+      "split": "train",
+      "content_hash": "635c4a0c165a36af56a9ea821fbfcf985b6271ff716c93f4f2cb1b58982fd11e"
+    },
+    {
+      "id": "pilot50-token-bucket",
+      "source_group_id": "token-bucket",
+      "split": "train",
+      "content_hash": "c1503a81e93a1c4422226ca1ba5a68143b49460a4e6d75dd4d59eaac87e871e5"
+    },
+    {
+      "id": "pilot50-melee-hitbox",
+      "source_group_id": "combat-authority",
+      "split": "train",
+      "content_hash": "c5fad40e4beb1e0c367cf037c5a50991b144b46179d94e1be8ef27c3b70d8c9b"
+    },
+    {
+      "id": "pilot50-raycast-shot",
+      "source_group_id": "combat-authority",
+      "split": "train",
+      "content_hash": "90fc9314d62eb524275d5fbee17be2217333e61e86754801ff46bd26cbb7ad6b"
+    },
+    {
+      "id": "pilot50-tower-placement",
+      "source_group_id": "tower-placement",
+      "split": "train",
+      "content_hash": "2ae8880c1af87ce0fdb8bff16e314e796d8310521f8c8daabdb471d687e30b66"
+    },
+    {
+      "id": "pilot50-ownership",
+      "source_group_id": "ownership",
+      "split": "train",
+      "content_hash": "50f70cacdd62d14d9eafd1a8d4c387218f99c29624d69c03874f32ff578d19fc"
+    },
+    {
+      "id": "pilot50-prompt-door",
+      "source_group_id": "proximity-interaction",
+      "split": "train",
+      "content_hash": "d7896352060dc21e242a9a99d6ee4b496a2a77ce81f65721116502606976f06f"
+    },
+    {
+      "id": "pilot50-request-dedup",
+      "source_group_id": "request-dedup",
+      "split": "train",
+      "content_hash": "de84840354e78e3f76a37028a286290e640300e1932e06b55eb9e637528f2c3e"
+    },
+    {
+      "id": "pilot50-movement-budget",
+      "source_group_id": "movement-budget",
+      "split": "train",
+      "content_hash": "d60d10db56e076769e38a615dce7f621430e96818563a515313d0a6e49b8ae4b"
+    },
+    {
+      "id": "pilot50-queue-cancel",
+      "source_group_id": "lobby-coordination",
+      "split": "train",
+      "content_hash": "65279aaab922e621b89e3b3699ffbbdabfd524eb4459481af4d96c469ab42082"
+    },
+    {
+      "id": "pilot50-bounded-pool",
+      "source_group_id": "bounded-pool",
+      "split": "train",
+      "content_hash": "875974ec45498e1d5cf40a8d1177fef35569d35dbe12e32f06bcb919e4f99126"
+    },
+    {
+      "id": "pilot50-heartbeat-budget",
+      "source_group_id": "heartbeat-budget",
+      "split": "train",
+      "content_hash": "35251cb23f38cf7a5667200ec200e3294a0d1a723c59b2d3e078654ab90cfda4"
+    },
+    {
+      "id": "pilot50-wave-completion",
+      "source_group_id": "wave-completion",
+      "split": "train",
+      "content_hash": "776e8adeb7df5bef53e4dcfa029933a0a0de2cf47fc368dde510fb813b095227"
+    },
+    {
+      "id": "pilot50-quest-progress",
+      "source_group_id": "guided-progression",
+      "split": "train",
+      "content_hash": "6f90aa59767e945cbe15cd8a95fe0a14846eb6c31a2c871d926019d19bd0098d"
+    },
+    {
+      "id": "pilot50-disconnect-grace",
+      "source_group_id": "disconnect-grace",
+      "split": "train",
+      "content_hash": "30790a3d8a4d9521b1e45960605b6fc6327699beb98549bbe003ab3bdcde8e34"
+    },
+    {
+      "id": "pilot50-respawn-bind",
+      "source_group_id": "character-lifecycle",
+      "split": "train",
+      "content_hash": "6c8a829b8c6ab92b0fb6fe9471d14f4345389d32f1a15aadcba4762d6213fe20"
+    },
+    {
+      "id": "pilot50-snapshot-evidence",
+      "source_group_id": "snapshot-evidence",
+      "split": "train",
+      "content_hash": "8b89b2fecb3d7fbacb38e8866df46118653006fd6098584739ac4b13c4b033b1"
+    },
+    {
+      "id": "pilot50-ab-assignment",
+      "source_group_id": "ab-assignment",
+      "split": "train",
+      "content_hash": "e9c9f295f761fc1d2dd822cb1f5c1a7efafa7f98440f3976afb37e3addc30afb"
+    },
+    {
+      "id": "pilot50-funnel-events",
+      "source_group_id": "guided-progression",
+      "split": "train",
+      "content_hash": "e628b256ade810d212e49b23cf5851ef9935122d25abcf8a65eef2b2a473b5ba"
+    },
+    {
+      "id": "pilot50-economy-simulation",
+      "source_group_id": "economy-simulation",
+      "split": "train",
+      "content_hash": "e3a474cd2654c194fd46bda5785fa3dcde44feaad550d2ba4fe103b04f7b96e7"
+    },
+    {
+      "id": "pilot50-session-reward",
+      "source_group_id": "session-reward",
+      "split": "train",
+      "content_hash": "6feda1dd72c100ef3744617410f61aadc4d9147346268936256c6d68b2891600"
+    },
+    {
+      "id": "pilot50-comfort-effects",
+      "source_group_id": "comfort-effects",
+      "split": "train",
+      "content_hash": "9ea0e3e6598af6c190897d907a59e1d15dbaf44904803fb979bf15aca388ab89"
+    },
+    {
+      "id": "pilot50-soft-currency-ledger",
+      "source_group_id": "soft-currency-ledger",
+      "split": "train",
+      "content_hash": "19dd364847f85057fb565379c825aec55b74a20f64f39ab0e20a230268a4ab05"
+    },
+    {
+      "id": "pilot50-round-result",
+      "source_group_id": "round-result",
+      "split": "train",
+      "content_hash": "f07e0daa5080b564f350c6e3991ebda67bb6bbafca29c5fb8863ce2e5b6a4c55"
+    },
+    {
+      "id": "pilot50-retry-backoff",
+      "source_group_id": "retry-backoff",
+      "split": "val",
+      "content_hash": "f24c0a00f3992b332fa72abae1625f81345ed9f5f8080f4d45127fc61fa007c5"
+    },
+    {
+      "id": "pilot50-finite-vector",
+      "source_group_id": "finite-vector",
+      "split": "val",
+      "content_hash": "bbabf7b7e4e1aaee79484601fc5b9944c1ad6e4d75b4c37900a0c4ab3dc7e610"
+    },
+    {
+      "id": "pilot50-connection-cleanup",
+      "source_group_id": "connection-cleanup",
+      "split": "val",
+      "content_hash": "23d8c9f5c22e9f8f0f23eeb73ddc78dd0fed707bb16a5c1c32e2fbf5c7d08e9e"
+    },
+    {
+      "id": "pilot50-inventory-pagination",
+      "source_group_id": "inventory-pagination",
+      "split": "val",
+      "content_hash": "1619305c7e1ecdab35fd86d9a90e147dc661074d04b511ee5a6ec99a47eefd26"
+    },
+    {
+      "id": "dev20-chat-filter",
+      "source_group_id": "dev20-chat-filter",
+      "split": "eval",
+      "content_hash": "d9952380d5d23e86e609b3775c1d787ed4e6ba980b613a5097d8d42a3a024b48"
+    },
+    {
+      "id": "dev20-party-teleport",
+      "source_group_id": "dev20-party-teleport",
+      "split": "eval",
+      "content_hash": "73fa0f5a7bb4b23fc09190c939325a171b688b3f64b16be6a26431cf92aa0afc"
+    },
+    {
+      "id": "dev20-npc-repath",
+      "source_group_id": "dev20-npc-repath",
+      "split": "eval",
+      "content_hash": "1ff7300d0fca58ccddbc95d19bb9cdee09ff449bffdef83a6988bb0a755a3e03"
+    },
+    {
+      "id": "dev20-ball-network-owner",
+      "source_group_id": "dev20-ball-network-owner",
+      "split": "eval",
+      "content_hash": "cc2a98e75a97ab065002b90020414752247bcf5c2c3f1cf94c639f9c1e247963"
+    },
+    {
+      "id": "dev20-badge-award",
+      "source_group_id": "dev20-badge-award",
+      "split": "eval",
+      "content_hash": "e1dddaab9657865677ff721570ce67dc54e6706431469217a18165ec0815afd0"
+    },
+    {
+      "id": "dev20-tool-equip",
+      "source_group_id": "dev20-tool-equip",
+      "split": "eval",
+      "content_hash": "2ff0d168845f228313703b28e922234441684b590ff64c8f08692804fdeb657d"
+    },
+    {
+      "id": "dev20-pet-follow",
+      "source_group_id": "dev20-pet-follow",
+      "split": "eval",
+      "content_hash": "025b04fd0233c487979ed96793817af196db15149206b1af6b91913b3f0c4647"
+    },
+    {
+      "id": "dev20-branch-choice",
+      "source_group_id": "dev20-branch-choice",
+      "split": "eval",
+      "content_hash": "ada4024abd21a088a1a7e90e6d43fd29c61e2b7208ccf463ef2d3924360d5c16"
+    },
+    {
+      "id": "dev20-audio-settings",
+      "source_group_id": "dev20-audio-settings",
+      "split": "eval",
+      "content_hash": "3320382616f4f3dbadc06398be3ec1a27a82f0b9bfd6620e65663dc4142c01bc"
+    },
+    {
+      "id": "dev20-animation-failure",
+      "source_group_id": "dev20-animation-failure",
+      "split": "eval",
+      "content_hash": "1522a52b735befe1834aad096dc623bcb6c4b0ca8ce85d69ae6f66f2608563db"
+    },
+    {
+      "id": "dev20-asset-preload",
+      "source_group_id": "dev20-asset-preload",
+      "split": "eval",
+      "content_hash": "6c911acfc892f71a78e0cb5bc530fcec415655987b6eabb0eaa3bfd446c39288"
+    },
+    {
+      "id": "dev20-safe-area-ui",
+      "source_group_id": "dev20-safe-area-ui",
+      "split": "eval",
+      "content_hash": "5de4d32af9de89e601002b149172565b686f2144aeb659ae22f9cff3752413b7"
+    },
+    {
+      "id": "dev20-server-config",
+      "source_group_id": "dev20-server-config",
+      "split": "eval",
+      "content_hash": "c03e8d8de1f7021f193f649dec35354a94aa8908b33e685ab4c5bb91921319ca"
+    },
+    {
+      "id": "dev20-leaderboard-fetch",
+      "source_group_id": "dev20-leaderboard-fetch",
+      "split": "eval",
+      "content_hash": "e3c5c28e060c3ce783c478e9748b791122b03f60e900771aaf77137e2ded8d25"
+    },
+    {
+      "id": "dev20-map-vote-weight",
+      "source_group_id": "dev20-map-vote-weight",
+      "split": "eval",
+      "content_hash": "617622f04a71d371f2d9aee62bf1f33c82462122f496beaf64295d3b5b055cca"
+    },
+    {
+      "id": "dev20-squad-spawn",
+      "source_group_id": "dev20-squad-spawn",
+      "split": "eval",
+      "content_hash": "cd0f53da29abea15f272a7d6ad9ea0c3ae8aef4d4056ad80bf4d94fc1217a2fb"
+    },
+    {
+      "id": "dev20-damage-over-time",
+      "source_group_id": "dev20-damage-over-time",
+      "split": "eval",
+      "content_hash": "1b65ff1c4230c669be8da06e9e7ea2ae778c49f7870a0c578aecf4575afd6c60"
+    },
+    {
+      "id": "dev20-touch-pickup",
+      "source_group_id": "dev20-touch-pickup",
+      "split": "eval",
+      "content_hash": "a65978e010a8893d41a3d8bf163113bf4ada4ad32a19448ff7235ad9556f3840"
+    },
+    {
+      "id": "dev20-team-invite",
+      "source_group_id": "dev20-team-invite",
+      "split": "eval",
+      "content_hash": "a503bb8f4aacc9a0f78ae7e1328fe72d75bc764ec54eae5b0a7e368b85fc7be9"
+    },
+    {
+      "id": "dev20-interaction-accessibility",
+      "source_group_id": "dev20-interaction-accessibility",
+      "split": "eval",
+      "content_hash": "6a6ce4efd293d57334aaa5e58fa31ce7dbdf4930a3f1dfaf57bbd0351b9eb4aa"
+    }
+  ],
+  "human_approved_records": 0,
+  "semantic_leakage_review": "AI grouping and question similarity review only; not independently cleared",
+  "evaluation_policy": "New fixed development challenge; no expert independent benchmark claim; rubric excluded from model input",
+  "existing_60_data_and_models_modified": false
+}

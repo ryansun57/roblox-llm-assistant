@@ -1,0 +1,272 @@
+[
+  {
+    "eval": "dev20-party-teleport",
+    "candidate": "pilot50-horror-objectives",
+    "similarity": 0.365
+  },
+  {
+    "eval": "dev20-npc-repath",
+    "candidate": "pilot50-ready-vote",
+    "similarity": 0.35
+  },
+  {
+    "eval": "dev20-npc-repath",
+    "candidate": "pilot50-revive-channel",
+    "similarity": 0.366
+  },
+  {
+    "eval": "dev20-npc-repath",
+    "candidate": "pilot50-upgrade-price",
+    "similarity": 0.359
+  },
+  {
+    "eval": "dev20-npc-repath",
+    "candidate": "pilot50-receipt-idempotency",
+    "similarity": 0.362
+  },
+  {
+    "eval": "dev20-npc-repath",
+    "candidate": "pilot50-melee-hitbox",
+    "similarity": 0.397
+  },
+  {
+    "eval": "dev20-npc-repath",
+    "candidate": "pilot50-trade-atomic",
+    "similarity": 0.368
+  },
+  {
+    "eval": "dev20-npc-repath",
+    "candidate": "pilot50-movement-budget",
+    "similarity": 0.375
+  },
+  {
+    "eval": "dev20-npc-repath",
+    "candidate": "pilot50-wave-completion",
+    "similarity": 0.351
+  },
+  {
+    "eval": "dev20-ball-network-owner",
+    "candidate": "pilot50-snapshot-evidence",
+    "similarity": 0.361
+  },
+  {
+    "eval": "dev20-badge-award",
+    "candidate": "pilot50-melee-hitbox",
+    "similarity": 0.415
+  },
+  {
+    "eval": "dev20-tool-equip",
+    "candidate": "pilot50-melee-hitbox",
+    "similarity": 0.371
+  },
+  {
+    "eval": "dev20-tool-equip",
+    "candidate": "pilot50-request-dedup",
+    "similarity": 0.395
+  },
+  {
+    "eval": "dev20-pet-follow",
+    "candidate": "pilot50-bounded-pool",
+    "similarity": 0.351
+  },
+  {
+    "eval": "dev20-branch-choice",
+    "candidate": "pilot50-ready-vote",
+    "similarity": 0.4
+  },
+  {
+    "eval": "dev20-branch-choice",
+    "candidate": "pilot50-spectator",
+    "similarity": 0.381
+  },
+  {
+    "eval": "dev20-branch-choice",
+    "candidate": "pilot50-disconnect-grace",
+    "similarity": 0.371
+  },
+  {
+    "eval": "dev20-branch-choice",
+    "candidate": "pilot50-soft-currency-ledger",
+    "similarity": 0.386
+  },
+  {
+    "eval": "dev20-audio-settings",
+    "candidate": "pilot50-ready-vote",
+    "similarity": 0.354
+  },
+  {
+    "eval": "dev20-audio-settings",
+    "candidate": "pilot50-spectator",
+    "similarity": 0.403
+  },
+  {
+    "eval": "dev20-audio-settings",
+    "candidate": "pilot50-salvage-duplicates",
+    "similarity": 0.35
+  },
+  {
+    "eval": "dev20-audio-settings",
+    "candidate": "pilot50-movement-budget",
+    "similarity": 0.362
+  },
+  {
+    "eval": "dev20-audio-settings",
+    "candidate": "pilot50-disconnect-grace",
+    "similarity": 0.379
+  },
+  {
+    "eval": "dev20-audio-settings",
+    "candidate": "pilot50-ab-assignment",
+    "similarity": 0.357
+  },
+  {
+    "eval": "dev20-animation-failure",
+    "candidate": "pilot50-tutorial-order",
+    "similarity": 0.408
+  },
+  {
+    "eval": "dev20-animation-failure",
+    "candidate": "pilot50-wave-completion",
+    "similarity": 0.378
+  },
+  {
+    "eval": "dev20-asset-preload",
+    "candidate": "pilot50-ready-vote",
+    "similarity": 0.351
+  },
+  {
+    "eval": "dev20-leaderboard-fetch",
+    "candidate": "pilot50-horror-objectives",
+    "similarity": 0.351
+  },
+  {
+    "eval": "dev20-leaderboard-fetch",
+    "candidate": "pilot50-ready-vote",
+    "similarity": 0.383
+  },
+  {
+    "eval": "dev20-leaderboard-fetch",
+    "candidate": "pilot50-craft-transaction",
+    "similarity": 0.373
+  },
+  {
+    "eval": "dev20-leaderboard-fetch",
+    "candidate": "pilot50-load-failure",
+    "similarity": 0.366
+  },
+  {
+    "eval": "dev20-leaderboard-fetch",
+    "candidate": "pilot50-connection-cleanup",
+    "similarity": 0.365
+  },
+  {
+    "eval": "dev20-map-vote-weight",
+    "candidate": "pilot50-revive-channel",
+    "similarity": 0.35
+  },
+  {
+    "eval": "dev20-map-vote-weight",
+    "candidate": "pilot50-craft-transaction",
+    "similarity": 0.368
+  },
+  {
+    "eval": "dev20-squad-spawn",
+    "candidate": "pilot50-mobile-action",
+    "similarity": 0.365
+  },
+  {
+    "eval": "dev20-squad-spawn",
+    "candidate": "pilot50-skip-dialogue",
+    "similarity": 0.373
+  },
+  {
+    "eval": "dev20-squad-spawn",
+    "candidate": "pilot50-upgrade-price",
+    "similarity": 0.354
+  },
+  {
+    "eval": "dev20-squad-spawn",
+    "candidate": "pilot50-melee-hitbox",
+    "similarity": 0.391
+  },
+  {
+    "eval": "dev20-squad-spawn",
+    "candidate": "pilot50-queue-cancel",
+    "similarity": 0.418
+  },
+  {
+    "eval": "dev20-squad-spawn",
+    "candidate": "pilot50-quest-progress",
+    "similarity": 0.362
+  },
+  {
+    "eval": "dev20-squad-spawn",
+    "candidate": "pilot50-disconnect-grace",
+    "similarity": 0.371
+  },
+  {
+    "eval": "dev20-damage-over-time",
+    "candidate": "pilot50-ready-vote",
+    "similarity": 0.356
+  },
+  {
+    "eval": "dev20-damage-over-time",
+    "candidate": "pilot50-melee-hitbox",
+    "similarity": 0.385
+  },
+  {
+    "eval": "dev20-damage-over-time",
+    "candidate": "pilot50-wave-completion",
+    "similarity": 0.357
+  },
+  {
+    "eval": "dev20-touch-pickup",
+    "candidate": "pilot50-autosave-budget",
+    "similarity": 0.373
+  },
+  {
+    "eval": "dev20-touch-pickup",
+    "candidate": "pilot50-loot-claim",
+    "similarity": 0.364
+  },
+  {
+    "eval": "dev20-team-invite",
+    "candidate": "pilot50-revive-channel",
+    "similarity": 0.385
+  },
+  {
+    "eval": "dev20-team-invite",
+    "candidate": "pilot50-craft-transaction",
+    "similarity": 0.373
+  },
+  {
+    "eval": "dev20-team-invite",
+    "candidate": "pilot50-upgrade-price",
+    "similarity": 0.364
+  },
+  {
+    "eval": "dev20-team-invite",
+    "candidate": "pilot50-retry-backoff",
+    "similarity": 0.384
+  },
+  {
+    "eval": "dev20-team-invite",
+    "candidate": "pilot50-salvage-duplicates",
+    "similarity": 0.412
+  },
+  {
+    "eval": "dev20-team-invite",
+    "candidate": "pilot50-trade-atomic",
+    "similarity": 0.371
+  },
+  {
+    "eval": "dev20-team-invite",
+    "candidate": "pilot50-loot-claim",
+    "similarity": 0.358
+  },
+  {
+    "eval": "dev20-interaction-accessibility",
+    "candidate": "pilot50-mobile-action",
+    "similarity": 0.405
+  }
+]

@@ -1,0 +1,256 @@
+{
+  "mode": "school",
+  "school_access": "campus_only",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 83,
+      "sha256": "ad85ad791eccef8257fb4282a981ee527e5c50965ac3fe0ce5d7e52c8e99b2ab"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "bytes": 5037,
+      "sha256": "af37dff551e55aa888446d6c697a8c64785eea80323a5a5873978909f103edca"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9706,
+      "sha256": "87b8aa9f45fdb6424f451519619569550f4172209c89f6ab450017b9e211cd4d"
+    },
+    {
+      "path": "config/local_system_prompt.txt",
+      "bytes": 2079,
+      "sha256": "0de793b9bd03dc1c365d812a4ed68888e4228e9519c9a2a881dc70a241bf15a2"
+    },
+    {
+      "path": "data/curated/scenarios.json",
+      "bytes": 42988,
+      "sha256": "3a1915205eed5459f75f53277480f9ab1fbd944279ccda8681e907cb4c731b5a"
+    },
+    {
+      "path": "data/processed/all_data.jsonl",
+      "bytes": 244612,
+      "sha256": "f738045c19972811de4d6896013be57197cd3e2e9872c3fa7156bb2eadf9087a"
+    },
+    {
+      "path": "data/processed/dataset_card.json",
+      "bytes": 540,
+      "sha256": "217fe0e0071523829135566ac134af567bf3c74e4037089f6b6aee0dd75c961e"
+    },
+    {
+      "path": "data/processed/eval.jsonl",
+      "bytes": 113564,
+      "sha256": "751b9636c9b1179aeeb266ca7ec2f64c0128a33c5c2f6b8baeb5fa84793c1d56"
+    },
+    {
+      "path": "data/processed/prepare_report.json",
+      "bytes": 315,
+      "sha256": "1386a23f15070557b4a137e39b48586d59c44fcc6193fec45a202b7576fd9739"
+    },
+    {
+      "path": "data/processed/train.jsonl",
+      "bytes": 205125,
+      "sha256": "cb2bc954d4fb89b892f1e16a8b33a120286a7e3d824de1fc1da843a06c4ea013"
+    },
+    {
+      "path": "data/processed/val.jsonl",
+      "bytes": 23499,
+      "sha256": "93c634848d080933673661a4ffd3f0c3f3f892ad80d1574809ad8812f3ebbaf8"
+    },
+    {
+      "path": "data/raw/roblox_games.json",
+      "bytes": 98957,
+      "sha256": "2334aa026f6d600e5740b68825801dbdc5c4e7be9cfd1bcbfcc98c4d3e8fb66d"
+    },
+    {
+      "path": "data/raw/roblox_games_collection_report.json",
+      "bytes": 2560,
+      "sha256": "e2332fb39c66b576b69e8892275bbc8b352c74e417b8923c84fd66e168444431"
+    },
+    {
+      "path": "docs/CAMPUS_WORKFLOW.md",
+      "bytes": 10021,
+      "sha256": "4ffa13b5b435c08ba1130dedeb44774b23661b6c54495dbdb2b4caf7fe7569d0"
+    },
+    {
+      "path": "docs/DATASET_CARD.md",
+      "bytes": 3566,
+      "sha256": "f0c882023f67f485d6aab65fef4646cc556f33841332ca9f2c9f7bff2c41e6f0"
+    },
+    {
+      "path": "docs/DESKTOP_PROMPTS.md",
+      "bytes": 16192,
+      "sha256": "eb8855160e94017a97922c210e9f87af3192abf8a46203942053ffac61f28668"
+    },
+    {
+      "path": "examples/luau/README.md",
+      "bytes": 1759,
+      "sha256": "300d5e76e6b4de3d8679e7a44705f7573b85cf94067abf2ac15146cccd2ab0ae"
+    },
+    {
+      "path": "examples/luau/checkpoint/Client.client.luau",
+      "bytes": 486,
+      "sha256": "cdacef9f26c7a37880c9c5d613d7886fe281c94d62bb3f19b84572be1cda4ea2"
+    },
+    {
+      "path": "examples/luau/checkpoint/Server.server.luau",
+      "bytes": 1398,
+      "sha256": "e867546d2e2167fe03c0dbcd2a75f494cedd4759a7ea67a2bacfd2bce32c2ace"
+    },
+    {
+      "path": "examples/luau/cosmetic/Client.client.luau",
+      "bytes": 445,
+      "sha256": "2e711baca5565a7047cf0666e240562345f9c48fb0e072994d31c87ec42f399c"
+    },
+    {
+      "path": "examples/luau/cosmetic/Server.server.luau",
+      "bytes": 1055,
+      "sha256": "b1055c6d76e7617f23f6cc0a9a7367b1c800a1ed5d9bc2691805edfb7b8ef36e"
+    },
+    {
+      "path": "examples/luau/round/Client.client.luau",
+      "bytes": 479,
+      "sha256": "34e3c64e3cbe6f48b36ebaf6426ba51f8393141f1b4b69fe6b7176f9c2d194b2"
+    },
+    {
+      "path": "examples/luau/round/Server.server.luau",
+      "bytes": 989,
+      "sha256": "fb1241bbe3ee2fe98c3ca0f58dbb002c43356349e4123a8f03ef2a5bbc81306b"
+    },
+    {
+      "path": "examples/luau/shop/Client.client.luau",
+      "bytes": 494,
+      "sha256": "975bdefcfd873685c0f6e4f6aea73f7bc83f9c75af4bb35c555c2f22a0aaa664"
+    },
+    {
+      "path": "examples/luau/shop/Server.server.luau",
+      "bytes": 1240,
+      "sha256": "d5ec6f3c6673ccacaf4c7deeedab10cd66b389e13a53dc88dc51b27d26bcad9f"
+    },
+    {
+      "path": "outputs/dataset_audit_3b.json",
+      "bytes": 645,
+      "sha256": "045f5b357b33f8f939fed6b58795e1034b70a1d5bb42e250444a34db44882459"
+    },
+    {
+      "path": "outputs/dataset_audit_7b.json",
+      "bytes": 646,
+      "sha256": "8263e2b68153dba6fb42ff4c0e0c9d0bec80dc1777be952d336c6fe12302bb7e"
+    },
+    {
+      "path": "outputs/dataset_build_report.json",
+      "bytes": 540,
+      "sha256": "217fe0e0071523829135566ac134af567bf3c74e4037089f6b6aee0dd75c961e"
+    },
+    {
+      "path": "outputs/dataset_review.md",
+      "bytes": 210782,
+      "sha256": "c1be352dc855d151a742c292e5cd5358fb00c5372aa74108abe7956d385b27b0"
+    },
+    {
+      "path": "outputs/laptop_validation.json",
+      "bytes": 4988,
+      "sha256": "3a0195794e6eaa0882cdf46f45d7126a19926354d1f438ec1d49b45bfd39a41d"
+    },
+    {
+      "path": "outputs/tokenizer_transformers_check.json",
+      "bytes": 521,
+      "sha256": "c750826f63d2ea9fc67c55ad006c02843d353db1ab0026a8b645fde1b8e1791a"
+    },
+    {
+      "path": "outputs/validation_tool_sources.json",
+      "bytes": 1461,
+      "sha256": "dba28fe07dfb06c7af250d54fa422ca4b88f41e822a2e549d016bea84a0750ef"
+    },
+    {
+      "path": "requirements-gpu.txt",
+      "bytes": 230,
+      "sha256": "0097a595b2e906bfb4cc8e32effe09d54c9652953900a8adfff954be1b268d39"
+    },
+    {
+      "path": "requirements-local-check.txt",
+      "bytes": 121,
+      "sha256": "b12b19fa86d2ebccc047deb58da522a64bdfff2f979e2cc1d0c09945c9596bee"
+    },
+    {
+      "path": "scripts/fetch_validation_tools.py",
+      "bytes": 2870,
+      "sha256": "d073416efc2d69bc91c75796ca92f1b0bc881374873642ddf41fb2f4d45ea0dc"
+    },
+    {
+      "path": "scripts/setup_server.sh",
+      "bytes": 1335,
+      "sha256": "7ce6fa9cc04434e3f691950699b049ccd21863d3974626c394e997b1a3ed075e"
+    },
+    {
+      "path": "scripts/validate_laptop.py",
+      "bytes": 2401,
+      "sha256": "6f49bc6fc5472815a9c29d947d08d3ae81da8dd7dd24822fa126aa9602827d5c"
+    },
+    {
+      "path": "src/build_bootstrap.py",
+      "bytes": 7039,
+      "sha256": "4414c69aec70e8dc684b89194e941db81e91b763974a9998d4704900e427e6cc"
+    },
+    {
+      "path": "src/check_dataset.py",
+      "bytes": 5458,
+      "sha256": "16708871e9ff67353c46be88d000bed11f67ea3e371ccc6721db0a9028411de5"
+    },
+    {
+      "path": "src/collect_seed.py",
+      "bytes": 7130,
+      "sha256": "cb26745a18d3254631d7d236eb9bd1ac4e1fe7511fb09b4b30eb86986dd55367"
+    },
+    {
+      "path": "src/evaluate.py",
+      "bytes": 7338,
+      "sha256": "317750013bb552beab58277d165ac38a990365684bb0c6252c714319972b712a"
+    },
+    {
+      "path": "src/export_gguf.py",
+      "bytes": 3116,
+      "sha256": "a89a9e20be6b192c258d437e8ac4eb425e295cf09317f6b975a8041a751efeee"
+    },
+    {
+      "path": "src/local_chat.py",
+      "bytes": 2111,
+      "sha256": "21c2646200cf527423dc6d97fd99e82e82f6e9051156a8d09b774d373eabd251"
+    },
+    {
+      "path": "src/package_project.py",
+      "bytes": 5046,
+      "sha256": "ad8761cc0dc2b4ac8c6b32de15e930c229e7c329b0cf5d1e4beaa3539c62f884"
+    },
+    {
+      "path": "src/prepare_data.py",
+      "bytes": 6394,
+      "sha256": "a1dfd886e64aa78e35424f743ea8089463198c20845bbf4ddabf4ebe8cf7a025"
+    },
+    {
+      "path": "src/prompts.py",
+      "bytes": 2323,
+      "sha256": "9e78d502eaa215620af77c92671451cb49c562d98e1ba0979a76ef18cc51033f"
+    },
+    {
+      "path": "src/server_tools.py",
+      "bytes": 7399,
+      "sha256": "85c7c274e727d52bfb35b132a710d63bf2bf81b1356b4aea5c7e64038d8590c6"
+    },
+    {
+      "path": "src/train.py",
+      "bytes": 11013,
+      "sha256": "e37766d15bcadc71e38e152d1201780e321586c1b77f9badbf7d3f0a55730644"
+    },
+    {
+      "path": "tests/test_gpu_scripts.py",
+      "bytes": 4050,
+      "sha256": "27929587e1268f8cf6ef2272f948dba5b38de3e835811c22f9e9eede14f94694"
+    },
+    {
+      "path": "tests/test_laptop_workflow.py",
+      "bytes": 3858,
+      "sha256": "858eed452b9f40d082eca14ae53487548f84455faa3a0baf4bd714b0608149c1"
+    }
+  ]
+}

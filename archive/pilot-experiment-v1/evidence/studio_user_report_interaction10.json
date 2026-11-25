@@ -1,0 +1,15 @@
+{
+  "dataset_version": "pilot50-v2",
+  "fixture": "Pilot50_Interaction_Test.rbxlx",
+  "reported_date": "2026-11-23",
+  "evidence_type": "User-supplied screenshot of final interaction suite summary",
+  "screenshot": "codex-clipboard-6995dc62-e994-4c4a-99c4-688e26ded5ac.png",
+  "passed_scoped_case_groups": 9,
+  "failed_scoped_case_groups": 1,
+  "failed_cases": ["skip-dialogue"],
+  "failure_detail": null,
+  "diagnosis": "Pending runtime Detail attribute; do not infer a code defect or input timeout from summary alone.",
+  "directly_executed_by_agent": false,
+  "not_verified": ["Touchscreen input", "Actual streaming region unload/reload", "Persistence", "Whole-dataset quality approval"],
+  "whole_dataset_quality_accepted": false
+}

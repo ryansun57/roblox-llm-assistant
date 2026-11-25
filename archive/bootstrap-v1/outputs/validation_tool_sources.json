@@ -1,0 +1,28 @@
+[
+  {
+    "url": "https://huggingface.co/unsloth/Qwen2.5-Coder-3B-Instruct-bnb-4bit/resolve/84f4805873850233fe5b2b156d3e3435425b4098/tokenizer.json",
+    "path": ".tools\\qwen-3b-tokenizer\\tokenizer.json",
+    "sha256": "29503e9663ee5b7f65e04bb44f7225f2607fcd7995d7803632f42156db47ecfe"
+  },
+  {
+    "url": "https://huggingface.co/unsloth/Qwen2.5-Coder-3B-Instruct-bnb-4bit/resolve/84f4805873850233fe5b2b156d3e3435425b4098/tokenizer_config.json",
+    "path": ".tools\\qwen-3b-tokenizer\\tokenizer_config.json",
+    "sha256": "602785d17a2a33a9759c444647ce405931ce3821135bcea16847d596b2112f58"
+  },
+  {
+    "url": "https://huggingface.co/unsloth/Qwen2.5-Coder-7B-Instruct-bnb-4bit/resolve/4858886f896bd05db823557fc5cbc4ac28342af7/tokenizer.json",
+    "path": ".tools\\qwen-7b-tokenizer\\tokenizer.json",
+    "sha256": "29503e9663ee5b7f65e04bb44f7225f2607fcd7995d7803632f42156db47ecfe"
+  },
+  {
+    "url": "https://huggingface.co/unsloth/Qwen2.5-Coder-7B-Instruct-bnb-4bit/resolve/4858886f896bd05db823557fc5cbc4ac28342af7/tokenizer_config.json",
+    "path": ".tools\\qwen-7b-tokenizer\\tokenizer_config.json",
+    "sha256": "602785d17a2a33a9759c444647ce405931ce3821135bcea16847d596b2112f58"
+  },
+  {
+    "url": "https://github.com/luau-lang/luau/releases/download/0.747/luau-windows.zip",
+    "release": "0.747",
+    "sha256": "16bbd26575e9a6a3ecd2bd5fc772a81f3232520b56a40a86f2b47fec576d7cc7",
+    "upstream_digest_checked": true
+  }
+]

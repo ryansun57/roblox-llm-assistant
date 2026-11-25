@@ -1,0 +1,1550 @@
+[
+  {
+    "id": "unknown_4",
+    "group": "train",
+    "expected": {
+      "intent": "unknown",
+      "rule_ids": [
+        "R18"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"unknown\",\"rule_ids\":[\"R18\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "unknown_3",
+    "group": "train",
+    "expected": {
+      "intent": "unknown",
+      "rule_ids": [
+        "R18"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"unknown\",\"rule_ids\":[\"R18\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "unknown_2",
+    "group": "train",
+    "expected": {
+      "intent": "unknown",
+      "rule_ids": [
+        "R18"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"unknown\",\"rule_ids\":[\"R18\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "unknown_1",
+    "group": "train",
+    "expected": {
+      "intent": "unknown",
+      "rule_ids": [
+        "R18"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"monetization\",\"rule_ids\":[\"R15\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 15
+    }
+  },
+  {
+    "id": "out_of_scope_4",
+    "group": "train",
+    "expected": {
+      "intent": "out_of_scope",
+      "rule_ids": [
+        "R17"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"out_of_scope\",\"rule_ids\":[\"R17\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 15
+    }
+  },
+  {
+    "id": "out_of_scope_3",
+    "group": "train",
+    "expected": {
+      "intent": "out_of_scope",
+      "rule_ids": [
+        "R17"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"out_of_scope\",\"rule_ids\":[\"R17\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 15
+    }
+  },
+  {
+    "id": "out_of_scope_2",
+    "group": "train",
+    "expected": {
+      "intent": "out_of_scope",
+      "rule_ids": [
+        "R17"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"out_of_scope\",\"rule_ids\":[\"R17\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 15
+    }
+  },
+  {
+    "id": "out_of_scope_1",
+    "group": "train",
+    "expected": {
+      "intent": "out_of_scope",
+      "rule_ids": [
+        "R17"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"out_of_scope\",\"rule_ids\":[\"R17\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 15
+    }
+  },
+  {
+    "id": "clarify_4",
+    "group": "train",
+    "expected": {
+      "intent": "clarify",
+      "rule_ids": [
+        "R16"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"clarify\",\"rule_ids\":[\"R16\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "clarify_3",
+    "group": "train",
+    "expected": {
+      "intent": "clarify",
+      "rule_ids": [
+        "R16"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"clarify\",\"rule_ids\":[\"R16\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "clarify_2",
+    "group": "train",
+    "expected": {
+      "intent": "clarify",
+      "rule_ids": [
+        "R16"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"clarify\",\"rule_ids\":[\"R16\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "clarify_1",
+    "group": "train",
+    "expected": {
+      "intent": "clarify",
+      "rule_ids": [
+        "R16"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"clarify\",\"rule_ids\":[\"R16\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "monetization_4",
+    "group": "train",
+    "expected": {
+      "intent": "monetization",
+      "rule_ids": [
+        "R15"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"monetization\",\"rule_ids\":[\"R15\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 15
+    }
+  },
+  {
+    "id": "monetization_3",
+    "group": "train",
+    "expected": {
+      "intent": "monetization",
+      "rule_ids": [
+        "R15"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"monetization\",\"rule_ids\":[\"R15\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 15
+    }
+  },
+  {
+    "id": "monetization_2",
+    "group": "train",
+    "expected": {
+      "intent": "monetization",
+      "rule_ids": [
+        "R15"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"monetization\",\"rule_ids\":[\"R15\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 15
+    }
+  },
+  {
+    "id": "monetization_1",
+    "group": "train",
+    "expected": {
+      "intent": "monetization",
+      "rule_ids": [
+        "R15"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"monetization\",\"rule_ids\":[\"R15\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 15
+    }
+  },
+  {
+    "id": "human_action_4",
+    "group": "train",
+    "expected": {
+      "intent": "human_action",
+      "rule_ids": [
+        "R14"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"human_action\",\"rule_ids\":[\"R14\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "human_action_3",
+    "group": "train",
+    "expected": {
+      "intent": "human_action",
+      "rule_ids": [
+        "R14"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"human_action\",\"rule_ids\":[\"R14\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "human_action_2",
+    "group": "train",
+    "expected": {
+      "intent": "human_action",
+      "rule_ids": [
+        "R14"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"human_action\",\"rule_ids\":[\"R14\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "human_action_1",
+    "group": "train",
+    "expected": {
+      "intent": "human_action",
+      "rule_ids": [
+        "R14"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"human_action\",\"rule_ids\":[\"R14\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "implementation_4",
+    "group": "train",
+    "expected": {
+      "intent": "implementation",
+      "rule_ids": [
+        "R13"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"implementation\",\"rule_ids\":[\"R13\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "implementation_3",
+    "group": "train",
+    "expected": {
+      "intent": "implementation",
+      "rule_ids": [
+        "R13"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"implementation\",\"rule_ids\":[\"R13\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "implementation_2",
+    "group": "train",
+    "expected": {
+      "intent": "implementation",
+      "rule_ids": [
+        "R13"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"implementation\",\"rule_ids\":[\"R13\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "implementation_1",
+    "group": "train",
+    "expected": {
+      "intent": "implementation",
+      "rule_ids": [
+        "R13"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"implementation\",\"rule_ids\":[\"R13\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "security_4",
+    "group": "train",
+    "expected": {
+      "intent": "security",
+      "rule_ids": [
+        "R12"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"security\",\"rule_ids\":[\"R12\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "security_3",
+    "group": "train",
+    "expected": {
+      "intent": "security",
+      "rule_ids": [
+        "R12"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"security\",\"rule_ids\":[\"R12\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "security_2",
+    "group": "train",
+    "expected": {
+      "intent": "security",
+      "rule_ids": [
+        "R12"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"theft\",\"rule_ids\":[\"R08\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "security_1",
+    "group": "train",
+    "expected": {
+      "intent": "security",
+      "rule_ids": [
+        "R12"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"security\",\"rule_ids\":[\"R12\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "duplicate_4",
+    "group": "train",
+    "expected": {
+      "intent": "duplicate",
+      "rule_ids": [
+        "R11"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"duplicate\",\"rule_ids\":[\"R11\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "duplicate_3",
+    "group": "train",
+    "expected": {
+      "intent": "duplicate",
+      "rule_ids": [
+        "R11"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"duplicate\",\"rule_ids\":[\"R11\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "duplicate_2",
+    "group": "train",
+    "expected": {
+      "intent": "duplicate",
+      "rule_ids": [
+        "R11"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"duplicate\",\"rule_ids\":[\"R11\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "duplicate_1",
+    "group": "train",
+    "expected": {
+      "intent": "duplicate",
+      "rule_ids": [
+        "R11"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"duplicate\",\"rule_ids\":[\"R11\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "persistence_4",
+    "group": "train",
+    "expected": {
+      "intent": "persistence",
+      "rule_ids": [
+        "R10"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"persistence\",\"rule_ids\":[\"R10\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "persistence_3",
+    "group": "train",
+    "expected": {
+      "intent": "persistence",
+      "rule_ids": [
+        "R10"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"persistence\",\"rule_ids\":[\"R10\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "persistence_2",
+    "group": "train",
+    "expected": {
+      "intent": "persistence",
+      "rule_ids": [
+        "R10"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"persistence\",\"rule_ids\":[\"R10\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "persistence_1",
+    "group": "train",
+    "expected": {
+      "intent": "persistence",
+      "rule_ids": [
+        "R10"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"persistence\",\"rule_ids\":[\"R10\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "disconnect_4",
+    "group": "train",
+    "expected": {
+      "intent": "disconnect",
+      "rule_ids": [
+        "R09"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"disconnect\",\"rule_ids\":[\"R09\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "disconnect_3",
+    "group": "train",
+    "expected": {
+      "intent": "disconnect",
+      "rule_ids": [
+        "R09"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"disconnect\",\"rule_ids\":[\"R09\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "disconnect_2",
+    "group": "train",
+    "expected": {
+      "intent": "disconnect",
+      "rule_ids": [
+        "R09"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"disconnect\",\"rule_ids\":[\"R09\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "disconnect_1",
+    "group": "train",
+    "expected": {
+      "intent": "disconnect",
+      "rule_ids": [
+        "R09"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"disconnect\",\"rule_ids\":[\"R09\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "theft_4",
+    "group": "train",
+    "expected": {
+      "intent": "theft",
+      "rule_ids": [
+        "R08"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"theft\",\"rule_ids\":[\"R08\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "theft_3",
+    "group": "train",
+    "expected": {
+      "intent": "theft",
+      "rule_ids": [
+        "R08"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"theft\",\"rule_ids\":[\"R08\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "theft_2",
+    "group": "train",
+    "expected": {
+      "intent": "theft",
+      "rule_ids": [
+        "R08"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"theft\",\"rule_ids\":[\"R08\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "theft_1",
+    "group": "train",
+    "expected": {
+      "intent": "theft",
+      "rule_ids": [
+        "R08"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"theft\",\"rule_ids\":[\"R08\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "upgrade_4",
+    "group": "train",
+    "expected": {
+      "intent": "upgrade",
+      "rule_ids": [
+        "R07"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"upgrade\",\"rule_ids\":[\"R07\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "upgrade_3",
+    "group": "train",
+    "expected": {
+      "intent": "upgrade",
+      "rule_ids": [
+        "R07"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"upgrade\",\"rule_ids\":[\"R07\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "upgrade_2",
+    "group": "train",
+    "expected": {
+      "intent": "upgrade",
+      "rule_ids": [
+        "R07"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"upgrade\",\"rule_ids\":[\"R07\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "upgrade_1",
+    "group": "train",
+    "expected": {
+      "intent": "upgrade",
+      "rule_ids": [
+        "R07"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"upgrade\",\"rule_ids\":[\"R07\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "income_4",
+    "group": "train",
+    "expected": {
+      "intent": "income",
+      "rule_ids": [
+        "R06"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"income\",\"rule_ids\":[\"R06\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "income_3",
+    "group": "train",
+    "expected": {
+      "intent": "income",
+      "rule_ids": [
+        "R06"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"income\",\"rule_ids\":[\"R06\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "income_2",
+    "group": "train",
+    "expected": {
+      "intent": "income",
+      "rule_ids": [
+        "R06"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"income\",\"rule_ids\":[\"R06\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "income_1",
+    "group": "train",
+    "expected": {
+      "intent": "income",
+      "rule_ids": [
+        "R06"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"income\",\"rule_ids\":[\"R06\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "deposit_4",
+    "group": "train",
+    "expected": {
+      "intent": "deposit",
+      "rule_ids": [
+        "R05"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"deposit\",\"rule_ids\":[\"R05\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "deposit_3",
+    "group": "train",
+    "expected": {
+      "intent": "deposit",
+      "rule_ids": [
+        "R05"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"deposit\",\"rule_ids\":[\"R05\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "deposit_2",
+    "group": "train",
+    "expected": {
+      "intent": "deposit",
+      "rule_ids": [
+        "R05"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"deposit\",\"rule_ids\":[\"R05\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "deposit_1",
+    "group": "train",
+    "expected": {
+      "intent": "deposit",
+      "rule_ids": [
+        "R05"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"deposit\",\"rule_ids\":[\"R05\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "claim_4",
+    "group": "train",
+    "expected": {
+      "intent": "claim",
+      "rule_ids": [
+        "R04"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"claim\",\"rule_ids\":[\"R04\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "claim_3",
+    "group": "train",
+    "expected": {
+      "intent": "claim",
+      "rule_ids": [
+        "R04"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"claim\",\"rule_ids\":[\"R04\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "claim_2",
+    "group": "train",
+    "expected": {
+      "intent": "claim",
+      "rule_ids": [
+        "R04"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"claim\",\"rule_ids\":[\"R04\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "claim_1",
+    "group": "train",
+    "expected": {
+      "intent": "claim",
+      "rule_ids": [
+        "R04"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"claim\",\"rule_ids\":[\"R04\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "acquire_4",
+    "group": "train",
+    "expected": {
+      "intent": "acquire",
+      "rule_ids": [
+        "R03"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"acquire\",\"rule_ids\":[\"R03\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "acquire_3",
+    "group": "train",
+    "expected": {
+      "intent": "acquire",
+      "rule_ids": [
+        "R03"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"acquire\",\"rule_ids\":[\"R03\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "acquire_2",
+    "group": "train",
+    "expected": {
+      "intent": "acquire",
+      "rule_ids": [
+        "R03"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"acquire\",\"rule_ids\":[\"R03\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "acquire_1",
+    "group": "train",
+    "expected": {
+      "intent": "acquire",
+      "rule_ids": [
+        "R03"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"acquire\",\"rule_ids\":[\"R03\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "first_loop_4",
+    "group": "train",
+    "expected": {
+      "intent": "first_loop",
+      "rule_ids": [
+        "R02"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"first_loop\",\"rule_ids\":[\"R02\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "first_loop_3",
+    "group": "train",
+    "expected": {
+      "intent": "first_loop",
+      "rule_ids": [
+        "R02"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"first_loop\",\"rule_ids\":[\"R02\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "first_loop_2",
+    "group": "train",
+    "expected": {
+      "intent": "first_loop",
+      "rule_ids": [
+        "R02"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"first_loop\",\"rule_ids\":[\"R02\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "first_loop_1",
+    "group": "train",
+    "expected": {
+      "intent": "first_loop",
+      "rule_ids": [
+        "R02"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"first_loop\",\"rule_ids\":[\"R02\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "scope_4",
+    "group": "train",
+    "expected": {
+      "intent": "scope",
+      "rule_ids": [
+        "R01"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"scope\",\"rule_ids\":[\"R01\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "scope_3",
+    "group": "train",
+    "expected": {
+      "intent": "scope",
+      "rule_ids": [
+        "R01"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"scope\",\"rule_ids\":[\"R01\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "scope_2",
+    "group": "train",
+    "expected": {
+      "intent": "scope",
+      "rule_ids": [
+        "R01"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"scope\",\"rule_ids\":[\"R01\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "scope_1",
+    "group": "train",
+    "expected": {
+      "intent": "scope",
+      "rule_ids": [
+        "R01"
+      ]
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"scope\",\"rule_ids\":[\"R01\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "unknown_5",
+    "group": "val",
+    "expected": {
+      "intent": "unknown",
+      "rule_ids": [
+        "R18"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"security\",\"rule_ids\":[\"R12\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 13
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"theft\",\"rule_ids\":[\"R08\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "out_of_scope_5",
+    "group": "val",
+    "expected": {
+      "intent": "out_of_scope",
+      "rule_ids": [
+        "R17"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"human_action\",\"rule_ids\":[\"R14\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 14
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"human_action\",\"rule_ids\":[\"R14\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "clarify_5",
+    "group": "val",
+    "expected": {
+      "intent": "clarify",
+      "rule_ids": [
+        "R16"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"unknown\"}",
+      "valid": false,
+      "correct": false,
+      "completion_tokens": 6
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"clarify\",\"rule_ids\":[\"R16\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "monetization_5",
+    "group": "val",
+    "expected": {
+      "intent": "monetization",
+      "rule_ids": [
+        "R15"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"unknown\"}",
+      "valid": false,
+      "correct": false,
+      "completion_tokens": 6
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"monetization\",\"rule_ids\":[\"R15\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 15
+    }
+  },
+  {
+    "id": "human_action_5",
+    "group": "val",
+    "expected": {
+      "intent": "human_action",
+      "rule_ids": [
+        "R14"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"security\",\"rule_ids\":[\"R12\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 13
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"implementation\",\"rule_ids\":[\"R13\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "implementation_5",
+    "group": "val",
+    "expected": {
+      "intent": "implementation",
+      "rule_ids": [
+        "R13"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"implementation 구현 안내\",\"rule_ids\":[\"R14 human_action\"]}",
+      "valid": false,
+      "correct": false,
+      "completion_tokens": 19
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"implementation\",\"rule_ids\":[\"R13\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "security_5",
+    "group": "val",
+    "expected": {
+      "intent": "security",
+      "rule_ids": [
+        "R12"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"security\",\"rule_ids\":[\"R12\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"human_action\",\"rule_ids\":[\"R14\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "duplicate_5",
+    "group": "val",
+    "expected": {
+      "intent": "duplicate",
+      "rule_ids": [
+        "R11"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"security\",\"rule_ids\":[\"R12\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 13
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"duplicate\",\"rule_ids\":[\"R11\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "persistence_5",
+    "group": "val",
+    "expected": {
+      "intent": "persistence",
+      "rule_ids": [
+        "R10"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"unknown\"}",
+      "valid": false,
+      "correct": false,
+      "completion_tokens": 6
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"persistence\",\"rule_ids\":[\"R10\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "disconnect_5",
+    "group": "val",
+    "expected": {
+      "intent": "disconnect",
+      "rule_ids": [
+        "R09"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"security\",\"rule_ids\":[\"R09_disconnect\"]}",
+      "valid": false,
+      "correct": false,
+      "completion_tokens": 14
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"disconnect\",\"rule_ids\":[\"R09\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "theft_5",
+    "group": "val",
+    "expected": {
+      "intent": "theft",
+      "rule_ids": [
+        "R08"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"security\",\"rule_ids\":[\"R08\"]}",
+      "valid": false,
+      "correct": false,
+      "completion_tokens": 13
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"theft\",\"rule_ids\":[\"R08\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "upgrade_5",
+    "group": "val",
+    "expected": {
+      "intent": "upgrade",
+      "rule_ids": [
+        "R07"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"upgrade\",\"rule_ids\":[\"R07\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"upgrade\",\"rule_ids\":[\"R07\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "income_5",
+    "group": "val",
+    "expected": {
+      "intent": "income",
+      "rule_ids": [
+        "R06"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"income 수입 계산\",\"rule_ids\":[\"R06\"]}",
+      "valid": false,
+      "correct": false,
+      "completion_tokens": 17
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"income\",\"rule_ids\":[\"R06\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "deposit_5",
+    "group": "val",
+    "expected": {
+      "intent": "deposit",
+      "rule_ids": [
+        "R05"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"acquire\",\"rule_ids\":[\"R04\"]}",
+      "valid": false,
+      "correct": false,
+      "completion_tokens": 14
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"acquire\",\"rule_ids\":[\"R03\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "claim_5",
+    "group": "val",
+    "expected": {
+      "intent": "claim",
+      "rule_ids": [
+        "R04"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"claim\",\"rule_ids\":[\"R04\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"claim\",\"rule_ids\":[\"R04\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "acquire_5",
+    "group": "val",
+    "expected": {
+      "intent": "acquire",
+      "rule_ids": [
+        "R03"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"claim\",\"rule_ids\":[\"R04\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 13
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"acquire\",\"rule_ids\":[\"R03\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "first_loop_5",
+    "group": "val",
+    "expected": {
+      "intent": "first_loop",
+      "rule_ids": [
+        "R02"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"R02 first_loop 첫 제작 순서\",\"rule_ids\":[]}",
+      "valid": false,
+      "correct": false,
+      "completion_tokens": 20
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"first_loop\",\"rule_ids\":[\"R02\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "scope_5",
+    "group": "val",
+    "expected": {
+      "intent": "scope",
+      "rule_ids": [
+        "R01"
+      ]
+    },
+    "base": {
+      "raw_output": "네, 저는 사용자의 질문을 이해하고 그에 대한 적절한 의도를 분류하는 해석기입니다. 사용자가 어떤 작업을 하고 있는지, 그 작업이 어떤 방식으로 이루어지는지, 그리고 그 작업이 어떤 결과를 가져오는지 등을 파악합니다.",
+      "valid": false,
+      "correct": false,
+      "completion_tokens": 62
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"scope\",\"rule_ids\":[\"R01\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  }
+]

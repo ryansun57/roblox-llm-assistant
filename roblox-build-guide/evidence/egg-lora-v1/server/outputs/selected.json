@@ -1,0 +1,32 @@
+{
+  "adapter": "/home/REDACTED_USER/roblox-pd/egg-rule-lora-v1/outputs/round-01/adapter",
+  "accepted": false,
+  "validation": {
+    "round": 1,
+    "directory": "/home/REDACTED_USER/roblox-pd/egg-rule-lora-v1/outputs/round-01",
+    "base": {
+      "correct": 3,
+      "valid": 8,
+      "count": 18
+    },
+    "finetuned": {
+      "correct": 13,
+      "valid": 18,
+      "count": 18
+    }
+  },
+  "frozen_eval": {
+    "base": {
+      "correct": 3,
+      "valid": 11,
+      "count": 20
+    },
+    "finetuned": {
+      "correct": 13,
+      "valid": 20,
+      "count": 20
+    }
+  },
+  "scope": "internal 20-question classification evaluation; no original-game fidelity or Studio validation",
+  "method": "bounded supervised hard-case reweighting, not autonomous discovery of correct rules"
+}

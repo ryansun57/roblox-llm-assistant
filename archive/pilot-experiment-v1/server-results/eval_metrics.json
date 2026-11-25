@@ -1,0 +1,17 @@
+{
+  "count": 20,
+  "max_new_tokens": 1536,
+  "max_seq_length": 4096,
+  "summary": {
+    "base": {
+      "sections_ok": 85.0,
+      "luau_block": 80.0,
+      "hit_token_limit": 50.0
+    },
+    "finetuned": {
+      "sections_ok": 50.0,
+      "luau_block": 45.0,
+      "hit_token_limit": 70.0
+    }
+  }
+}

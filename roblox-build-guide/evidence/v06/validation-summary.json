@@ -1,0 +1,45 @@
+{
+  "version": "0.6.0",
+  "date_kst": "2026-11-24",
+  "automated_checks": {
+    "director_api_and_grounding": 14,
+    "ui_contract": 3,
+    "guide_core": 8,
+    "name_lookup": 12,
+    "all_passed": true
+  },
+  "actual_inference": "Five sequential probes saved in live-conversation.json; additional browser critique/BM/code requests checked. Successful generation is not a quality pass.",
+  "quality_findings": [
+    "Critique can reverse cause/effect or offer vague remedies.",
+    "BM can confuse free-player impact and invent unrequested prices/revenue; numerical/subscription flags added, quick prompt narrowed.",
+    "Browser code probe called undefined setup; rejection check added so known pet contract falls back to labelled pre-authored code."
+  ],
+  "code_checks": {
+    "luau_version": "0.748",
+    "reference_compile": true,
+    "reference_mock_assertions": 8,
+    "saved_model_code_compile": true,
+    "saved_model_code_mock_assertions": 8,
+    "scope": "Only saved code artifacts, not every subsequent response; no Studio execution."
+  },
+  "removed_ui": [
+    "idea",
+    "progress",
+    "help",
+    "settings"
+  ],
+  "training": "No weight update; 50 grounded reference records with shared type hypotheses.",
+  "limitations": [
+    "No actual retention or sales measurement.",
+    "No professional-quality guarantee for the small 3B model.",
+    "No automatic full game implementation."
+  ],
+  "browser_checks": [
+    "3 navigation items only",
+    "Actual freeform critique then contextual BM and code generation",
+    "Known pet undefined setup draft rejected with explicitly labelled reference code",
+    "Sources page retains 50 official game links and documentation",
+    "Home card to stage guide to detailed prompt",
+    "Model connection status visible; no console errors observed"
+  ]
+}

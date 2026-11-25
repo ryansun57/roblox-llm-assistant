@@ -1,0 +1,14 @@
+{
+  "frozen_eval": {
+    "base": {
+      "correct": 3,
+      "valid": 11,
+      "count": 20
+    },
+    "finetuned": {
+      "correct": 13,
+      "valid": 20,
+      "count": 20
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "request": {
+    "question": "이 게임의 트렌드와 초기 몰입을 분석해 줘. 첫 5분에 무엇을 해야 할까?",
+    "guide_id": "petcollect",
+    "reference_place_ids": [
+      8737899170
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "펫과 몬스터를 잡는 게임을 만들고 싶어."
+      },
+      {
+        "role": "assistant",
+        "content": "게임패스는 유료 사용자에게 게임의 재미를 증가시키는 데 도움이 됩니다. 유료 사용자에게는 다양한 펫 종류와 역할을 제공합니다."
+      }
+    ],
+    "previous_intent": "bm"
+  },
+  "response": {
+    "answer": "이 게임의 트렌드는 유료 사용자에게 다양한 펫 종류와 역할을 제공하는 게임 패스를 통해 재방문 동기를 증가시키는 것입니다. 이 패스는 유료 사용자에게 펫을 수집하고 파괴물을 파괴하는 것을 통해 재방문 동기를 증가시킬 수 있습니다.\n\n첫 5분에 해야 할 것은 다음과 같습니다:\n\n1. **첫 30초에 기본 펫 선택**: 유료 사용자가 게임을 시작하면 가장 먼저 선택해야 할 것은 기본 펫입니다. 유료 사용자는 다양한 펫 종류를 선택할 수 있으며, 각 펫에는 특별한 역할과 효과가 있습니다. 유료 사용자는 이 펫을 선택하고, 그 펫의 특별한 효과를 이해하고 활용할 수 있어야 합니다.\n\n2. **1분 안에 한 번의 돌봄 또는 전투**: 유료 사용자는 기본 펫을 선택한 후, 1분 안에 한 번의 돌봄 또는 전투를 진행해야 합니다. 이는 유료 사용자가 펫을 파괴하고, 다른 펫과 상호작용하는 데 도움이 됩니다. 유료 사용자는 이 돌봄 또는 전투를 통해 펫의 능력을 향상시키고, 다른 펫과의 관계를 형성할 수 있어야 합니다.\n\n3. **3분 안에 외형/레벨 변화**: 유료 사용자는 3분 안에 펫의 외형과 레벨 변화를 확인해야 합니다. 이는 유료 사용자가 펫의 성장을 확인하고, 그 펫의 능력을 향상시키는 데 도움이 됩니다. 유료 사용자는 이 외형/레벨 변화를 통해 펫의 성장을 확인하고, 그 펫의 능력을 향상시키는 데 도움이 됩니다.\n\n4. **5분 안에 다음 목표 선택**: 유료 사용자는 5분 안에 다음 목표를 선택해야 합니다. 이는 유료 사용자가 게임을 계속 진행하고, 새로운 펫을 수집하고 파괴물을 파괴하는 데 도움이 됩니다. 유료 사용자는 이 다음 목표를 선택하고, 그 목표를 달성하기 위해 필요한 펫과 파괴물을 수집하고 파괴하는 데 도움이 됩니다.\n\n이렇게 하면 유료 사용자는 게임을 처음부터 끝까지 즐길 수 있을 것입니다. 유료 사용자는 펫을 수집하고 파괴물을 파괴하는 데 도움이 되는 다양한 기능을 이용하여 게임을 계속 진행할 수 있습니다.",
+    "source": "local_llm_generation",
+    "discarded_draft_flags": [],
+    "intent": "trend",
+    "guide_id": "petcollect",
+    "reference_place_ids": [
+      8737899170
+    ],
+    "sources": [
+      {
+        "title": "🦃 [TURKEY] Pet Simulator 99! 🍁",
+        "url": "https://www.roblox.com/games/8737899170",
+        "kind": "game",
+        "playing": 37158,
+        "observed_utc": "2026-11-24T06:46:04.947563+00:00"
+      }
+    ],
+    "checks": {
+      "truncated": false,
+      "unclosed_code_fence": false,
+      "code_block_present": false,
+      "code_request_without_code": false,
+      "review_flags": [],
+      "studio_execution": "not_verified",
+      "analysis_validity": "not_measured"
+    },
+    "usage": {
+      "prompt_tokens": 804,
+      "completion_tokens": 607,
+      "total_tokens": 1411
+    },
+    "seconds": 4.6,
+    "finish_reason": "stop",
+    "context_compacted": false,
+    "mode": "base",
+    "generated_utc": "2026-11-24T23:36:42.795791+00:00"
+  }
+}

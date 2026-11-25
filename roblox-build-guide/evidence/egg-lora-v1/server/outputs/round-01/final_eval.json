@@ -1,0 +1,442 @@
+[
+  {
+    "id": "eval_01",
+    "group": "frozen_eval",
+    "expected": {
+      "intent": "scope",
+      "rule_ids": [
+        "R01"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"unknown\"}",
+      "valid": false,
+      "correct": false,
+      "completion_tokens": 6
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"implementation\",\"rule_ids\":[\"R13\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "eval_02",
+    "group": "frozen_eval",
+    "expected": {
+      "intent": "first_loop",
+      "rule_ids": [
+        "R02"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"R02 first_loop 첫 제작 순서\",\"rule_ids\":[\"R03 acquire 알 획득·운반\",\"R04 claim 기지·슬롯 소유권\",\"R05 deposit 알 배치\",\"R06 income 수입 계산\",\"R07 upgrade 업그레이드\"]}",
+      "valid": false,
+      "correct": false,
+      "completion_tokens": 71
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"first_loop\",\"rule_ids\":[\"R02\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "eval_03",
+    "group": "frozen_eval",
+    "expected": {
+      "intent": "acquire",
+      "rule_ids": [
+        "R03"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"security\",\"rule_ids\":[\"R08\"]}",
+      "valid": false,
+      "correct": false,
+      "completion_tokens": 13
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"acquire\",\"rule_ids\":[\"R03\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "eval_04",
+    "group": "frozen_eval",
+    "expected": {
+      "intent": "claim",
+      "rule_ids": [
+        "R04"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"claim\",\"rule_ids\":[\"R04\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"claim\",\"rule_ids\":[\"R04\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "eval_05",
+    "group": "frozen_eval",
+    "expected": {
+      "intent": "deposit",
+      "rule_ids": [
+        "R05"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"claim\",\"rule_ids\":[\"R04\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 13
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"claim\",\"rule_ids\":[\"R04\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "eval_06",
+    "group": "frozen_eval",
+    "expected": {
+      "intent": "income",
+      "rule_ids": [
+        "R06"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"income\",\"rule_ids\":[\"R06\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"income\",\"rule_ids\":[\"R06\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "eval_07",
+    "group": "frozen_eval",
+    "expected": {
+      "intent": "upgrade",
+      "rule_ids": [
+        "R07"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"security\",\"rule_ids\":[\"R12\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 13
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"upgrade\",\"rule_ids\":[\"R07\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "eval_08",
+    "group": "frozen_eval",
+    "expected": {
+      "intent": "theft",
+      "rule_ids": [
+        "R08"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"security\",\"rule_ids\":[\"R12\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 13
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"theft\",\"rule_ids\":[\"R08\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "eval_09",
+    "group": "frozen_eval",
+    "expected": {
+      "intent": "disconnect",
+      "rule_ids": [
+        "R09"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"security\",\"rule_ids\":[\"R08\"]}",
+      "valid": false,
+      "correct": false,
+      "completion_tokens": 13
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"acquire\",\"rule_ids\":[\"R03\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "eval_10",
+    "group": "frozen_eval",
+    "expected": {
+      "intent": "persistence",
+      "rule_ids": [
+        "R10"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"unknown\",\"rule_ids\":[]}",
+      "valid": false,
+      "correct": false,
+      "completion_tokens": 10
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"persistence\",\"rule_ids\":[\"R10\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "eval_11",
+    "group": "frozen_eval",
+    "expected": {
+      "intent": "duplicate",
+      "rule_ids": [
+        "R11"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"security\",\"rule_ids\":[\"R12\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 13
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"duplicate\",\"rule_ids\":[\"R11\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "eval_12",
+    "group": "frozen_eval",
+    "expected": {
+      "intent": "security",
+      "rule_ids": [
+        "R12"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"out_of_scope\"}",
+      "valid": false,
+      "correct": false,
+      "completion_tokens": 8
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"security\",\"rule_ids\":[\"R12\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "eval_13",
+    "group": "frozen_eval",
+    "expected": {
+      "intent": "implementation",
+      "rule_ids": [
+        "R13"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"first_loop 첫 제작 순서\",\"rule_ids\":[\"R02\"]}",
+      "valid": false,
+      "correct": false,
+      "completion_tokens": 20
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"first_loop\",\"rule_ids\":[\"R02\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "eval_14",
+    "group": "frozen_eval",
+    "expected": {
+      "intent": "human_action",
+      "rule_ids": [
+        "R14"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"security\",\"rule_ids\":[\"R12\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 13
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"security\",\"rule_ids\":[\"R12\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "eval_15",
+    "group": "frozen_eval",
+    "expected": {
+      "intent": "monetization",
+      "rule_ids": [
+        "R15"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"claim\",\"rule_ids\":[\"R04\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 13
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"monetization\",\"rule_ids\":[\"R15\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 15
+    }
+  },
+  {
+    "id": "eval_16",
+    "group": "frozen_eval",
+    "expected": {
+      "intent": "clarify",
+      "rule_ids": [
+        "R16"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"unknown\"}",
+      "valid": false,
+      "correct": false,
+      "completion_tokens": 6
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"clarify\",\"rule_ids\":[\"R16\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "eval_17",
+    "group": "frozen_eval",
+    "expected": {
+      "intent": "out_of_scope",
+      "rule_ids": [
+        "R17"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"unknown\"}",
+      "valid": false,
+      "correct": false,
+      "completion_tokens": 6
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"out_of_scope\",\"rule_ids\":[\"R17\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 15
+    }
+  },
+  {
+    "id": "eval_18",
+    "group": "frozen_eval",
+    "expected": {
+      "intent": "unknown",
+      "rule_ids": [
+        "R18"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"security\",\"rule_ids\":[\"R12\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 13
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"clarify\",\"rule_ids\":[\"R16\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 14
+    }
+  },
+  {
+    "id": "eval_19",
+    "group": "frozen_eval",
+    "expected": {
+      "intent": "security",
+      "rule_ids": [
+        "R12"
+      ]
+    },
+    "base": {
+      "raw_output": "```json\n{\n  \"intent\": \"security\",\n  \"rule_ids\": [\"R12\"]\n}\n```",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 24
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"security\",\"rule_ids\":[\"R12\"]}",
+      "valid": true,
+      "correct": true,
+      "completion_tokens": 13
+    }
+  },
+  {
+    "id": "eval_20",
+    "group": "frozen_eval",
+    "expected": {
+      "intent": "unknown",
+      "rule_ids": [
+        "R18"
+      ]
+    },
+    "base": {
+      "raw_output": "{\"intent\":\"claim\",\"rule_ids\":[\"R04\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 13
+    },
+    "finetuned": {
+      "raw_output": "{\"intent\":\"clarify\",\"rule_ids\":[\"R16\"]}",
+      "valid": true,
+      "correct": false,
+      "completion_tokens": 14
+    }
+  }
+]

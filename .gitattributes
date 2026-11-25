@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.json -text
+*.jsonl -text
+*.png -text
+*.jpg -text
+*.jpeg -text

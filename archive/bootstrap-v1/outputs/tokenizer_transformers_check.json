@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "transformers_tokenizer_checks": [
+    {
+      "model_size": "3b",
+      "tokenizer_class": "Qwen2Tokenizer",
+      "examples": 60,
+      "max_tokens": 1728,
+      "masking_verified": true
+    },
+    {
+      "model_size": "7b",
+      "tokenizer_class": "Qwen2Tokenizer",
+      "examples": 60,
+      "max_tokens": 1728,
+      "masking_verified": true
+    }
+  ],
+  "local_ram_gib": 31.6,
+  "note": "No model weights loaded. RAM alone does not establish speed or GPU support."
+}

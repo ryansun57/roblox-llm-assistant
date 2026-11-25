@@ -1,0 +1,9 @@
+{
+  "failed_training_ids": [
+    "security_2",
+    "unknown_1"
+  ],
+  "method": "upweight previously reviewed training cases only",
+  "new_codex_generated_examples": false,
+  "frozen_eval_used_for_mining": false
+}

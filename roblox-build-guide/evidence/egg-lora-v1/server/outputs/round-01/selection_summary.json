@@ -1,0 +1,21 @@
+{
+  "train": {
+    "finetuned": {
+      "correct": 59,
+      "valid": 72,
+      "count": 72
+    }
+  },
+  "val": {
+    "base": {
+      "correct": 3,
+      "valid": 8,
+      "count": 18
+    },
+    "finetuned": {
+      "correct": 13,
+      "valid": 18,
+      "count": 18
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "candidate_id": "pilot50-ready-vote",
+  "dataset_version": "pilot50-v2",
+  "reported_date": "2026-11-23",
+  "fixture": "Pilot50_Ready_Test.rbxlx",
+  "environment": "Roblox Studio local server with two real test clients",
+  "evidence_type": "User-supplied screenshot showing Player1, Player2 and PASS: Ready Vote - 6 checks passed",
+  "directly_executed_by_agent": false,
+  "result": "passed_screenshot_observed",
+  "checks": [
+    "Both initial participants can join",
+    "One ready participant does not start the round",
+    "Duplicate join is rejected",
+    "Duplicate join preserves first participant readiness, allowing the second ready participant to start",
+    "Repeated readiness does not start twice",
+    "Join after start is rejected"
+  ],
+  "not_verified": [
+    "Four-player capacity and fifth-player rejection in a live five-client test",
+    "Disconnect-driven StartWave notification",
+    "Remote request validation and rate limits",
+    "Lobby reset and actual wave spawning",
+    "Other pilot examples or model quality improvement"
+  ],
+  "scope": "Six automated assertions for one module in a real Studio session. This is not whole-dataset approval."
+}

@@ -1,0 +1,19 @@
+{
+  "candidate_id": "pilot50-skip-dialogue",
+  "dataset_version": "pilot50-v2",
+  "reported_date": "2026-11-23",
+  "environment": "Existing Roblox Studio local test client, primary player",
+  "directly_executed_by_agent": true,
+  "execution_method": "Computer Use via @oai/sky: Roblox Studio Luau command bar created a transient isolated UI and cloned the existing ReplicatedStorage/PilotTemplates/skip-dialogue LocalScript without editing its source; agent clicked the real Next button twice.",
+  "original_result": "Original interaction suite remains FAIL 9/10; runtime Detail ended in click not observed, matching the fixture's first-click timeout message.",
+  "retest_result": "PASS observed in live Studio client",
+  "checks": [
+    "Original script populated first sentence containing 환영",
+    "First real mouse click displayed second sentence containing 지도",
+    "Second real mouse click set the dialogue ScreenGui Enabled=false"
+  ],
+  "candidate_code_changed": false,
+  "scope": "Separate desktop mouse UI retest only; not a rerun of the whole 10-case suite and not a mobile-touch test.",
+  "whole_dataset_quality_accepted": false,
+  "screenshots": "Live screenshots returned by sky.get_window_state during this chat; no separate screenshot file exported."
+}

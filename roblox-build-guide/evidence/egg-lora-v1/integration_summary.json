@@ -1,0 +1,34 @@
+{
+  "version": "0.8.0",
+  "scope": "Original-site integration and completed v1 error analysis only",
+  "catalog_preserved": {
+    "types": 10,
+    "games": 50
+  },
+  "rule_mode_integrated": true,
+  "rule_roadmap_steps": 10,
+  "server_json_files_retrieved": 14,
+  "real_base_model_integration_probe": "duplicate question answered using rule DB",
+  "quality_status": "held_adapter_not_enabled",
+  "frozen_eval_accuracy": {
+    "base": "3/20",
+    "lora": "13/20"
+  },
+  "validation_accuracy": {
+    "round1": "13/18",
+    "round2": "13/18"
+  },
+  "train_accuracy": {
+    "round1": "59/72",
+    "round2": "70/72"
+  },
+  "new_training_started": false,
+  "checks": {
+    "rule_api_contracts": 3,
+    "existing_director_api": 14,
+    "ui_contract": 3,
+    "guide_core": 8,
+    "name_lookup": 12,
+    "browser": "Existing catalog, rule-mode entry, actual response, mode switch and aligned demo guide checked"
+  }
+}

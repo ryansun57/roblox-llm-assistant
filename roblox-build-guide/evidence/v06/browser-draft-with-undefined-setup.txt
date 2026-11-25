@@ -1,0 +1,72 @@
+BUILD MATE · LLM 응답 · Luau 코드 초안
+펫 소유권·장착 코드 초안
+
+ServerScriptService에 Script 하나로 배치하세요. 아래 코드는 LLM 초안이며, 이어지는 적용·테스트 방법은 사전 작성한 참고 안내입니다. 저장·외형·전투는 포함하지 않습니다.
+
+
+-- ServerScriptService/PetEquipServer (Script)
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local remote = Instance.new("RemoteEvent")
+remote.Name = "EquipPetRequest"
+remote.Parent = ReplicatedStorage
+
+-- 서버 테이블 생성
+local petDatabase = {}
+local lastRequest = {}
+
+-- 플레이어 등록 및 초기화
+Players.PlayerAdded:Connect(function(player)
+    local petId = tostring(player.UserId) .. ":starter"
+    petDatabase[player] = {owned = {[petId] = true}}
+end)
+
+for _, player in Players:GetPlayers() do
+    setup(player)
+end
+
+Players.PlayerRemoving:Connect(function(player)
+    petDatabase[player] = nil
+    lastRequest[player] = nil
+end)
+
+-- RemoteEvent 처리
+remote.OnServerEvent:Connect(function(player, petId)
+    if typeof(petId) ~= "string" or #petId > 80 then return end
+    local profile = petDatabase[player]
+    if not profile or not profile.owned[petId] then return end
+    local now = os.clock()
+    if now - (lastRequest[player] or -math.huge) < 0.3 then return end
+    lastRequest[player] = now
+    profile.equipped = petId
+    player:SetAttribute("EquippedPetId", petId)
+end)
+
+
+
+
+클라이언트에서 요청해 보기
+
+Play 테스트의 클라이언트 Command Bar에서 실행하거나, StarterPlayerScripts의 임시 LocalScript에 다음을 넣으세요. 서버 Script 안에서 LocalPlayer나 FireServer를 사용하면 안 됩니다.
+
+
+local player = game:GetService("Players").LocalPlayer
+local remote = game:GetService("ReplicatedStorage"):WaitForChild("EquipPetRequest")
+remote:FireServer(tostring(player.UserId) .. ":starter")
+
+
+
+1. 본인 id:starter를 요청하면 서버의 Player.EquippedPetId Attribute에 같은 값이 생겨야 합니다.
+2. 다른 플레이어의 id:starter나 숫자를 요청하면 장착 값이 바뀌지 않아야 합니다. 요청 간격이 0.3초 미만이면 무시합니다.
+Studio 실제 실행은 별도 확인이 필요합니다. 이 최소 예제를 확장할 때 소유권·타입·요청 간격 검사를 유지하세요.
+
+생성 코드 초안 · Studio 실행 미검증. 배치 후 직접 테스트하세요.
+
+4.8초 · 입력 1091 / 출력 625 토큰
+답변 복사
+코드 1 복사
+코드 2 복사
+관련 제작 가이드
+[🐶] Adopt Me! · 관측 230,164명 · 2026. 11. 24. 오후 3:46:04
+클라이언트·서버 요청 검증
+데이터 저장

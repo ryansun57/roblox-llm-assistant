@@ -1,0 +1,28 @@
+{
+  "counts": {
+    "train": 39,
+    "val": 4,
+    "eval": 20
+  },
+  "group_and_hash_checks": true,
+  "tokenizer_checked": true,
+  "human_approved": false,
+  "training_started": false,
+  "errors": [],
+  "tokens": {
+    "train_val": {
+      "min": 1008,
+      "max": 1426,
+      "mean": 1112.9767441860465,
+      "limit": 2048
+    },
+    "eval_prompts": {
+      "min": 657,
+      "max": 693,
+      "max_new_tokens": 1536,
+      "context": 4096
+    }
+  },
+  "manifest_version": "pilot-experiment-v1",
+  "status": "passed"
+}

@@ -1,0 +1,1716 @@
+{
+  "checkpoint": "2026-11-25",
+  "created_utc": "2026-11-25T08:25:13.037455+00:00",
+  "status": "presentation prototype checkpoint, not a final release",
+  "redaction": "School SSH destination, remote account home paths and local workspace path are redacted. Metrics and model answers are preserved. Tokenizer/model/adapter weights, credential files and connection logs are excluded.",
+  "redacted_files": [
+    "roblox-build-guide/evidence/egg-lora-v1/server/outputs/selected.json",
+    "roblox-build-guide/evidence/egg-lora-v1/server/pipeline_status.json",
+    "roblox-build-guide/fetch_egg_results.py",
+    "roblox-build-guide/model-bridge/connect_model.py",
+    "roblox-build-guide/model-bridge/start_model.sh",
+    "egg-rule-lora-v1/connect_auto.py",
+    "egg-rule-lora-v1/start_rule_model.sh",
+    "archive/pilot-experiment-v1/start_trial_on_server.sh"
+  ],
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 83,
+      "sha256": "6b85407eccb40fe03f93006800589fbea3cae776e4d3076926cfa83f0f0fe073"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 294,
+      "sha256": "33e2133d5658678e163deafc1b06fa0f5c8e8384362a1e2c2ff23127592a3945"
+    },
+    {
+      "path": "archive/bootstrap-v1/config/local_system_prompt.txt",
+      "bytes": 2052,
+      "sha256": "d94eb3a96c74188708ed69136eca3e84dad84e7c29c34a9e3279ace596c5bb4b"
+    },
+    {
+      "path": "archive/bootstrap-v1/data/curated/scenarios.json",
+      "bytes": 42988,
+      "sha256": "3a1915205eed5459f75f53277480f9ab1fbd944279ccda8681e907cb4c731b5a"
+    },
+    {
+      "path": "archive/bootstrap-v1/data/processed/all_data.jsonl",
+      "bytes": 244612,
+      "sha256": "f738045c19972811de4d6896013be57197cd3e2e9872c3fa7156bb2eadf9087a"
+    },
+    {
+      "path": "archive/bootstrap-v1/data/processed/dataset_card.json",
+      "bytes": 540,
+      "sha256": "217fe0e0071523829135566ac134af567bf3c74e4037089f6b6aee0dd75c961e"
+    },
+    {
+      "path": "archive/bootstrap-v1/data/processed/eval.jsonl",
+      "bytes": 113564,
+      "sha256": "751b9636c9b1179aeeb266ca7ec2f64c0128a33c5c2f6b8baeb5fa84793c1d56"
+    },
+    {
+      "path": "archive/bootstrap-v1/data/processed/prepare_report.json",
+      "bytes": 315,
+      "sha256": "1386a23f15070557b4a137e39b48586d59c44fcc6193fec45a202b7576fd9739"
+    },
+    {
+      "path": "archive/bootstrap-v1/data/processed/train.jsonl",
+      "bytes": 205125,
+      "sha256": "cb2bc954d4fb89b892f1e16a8b33a120286a7e3d824de1fc1da843a06c4ea013"
+    },
+    {
+      "path": "archive/bootstrap-v1/data/processed/val.jsonl",
+      "bytes": 23499,
+      "sha256": "93c634848d080933673661a4ffd3f0c3f3f892ad80d1574809ad8812f3ebbaf8"
+    },
+    {
+      "path": "archive/bootstrap-v1/data/raw/roblox_games.json",
+      "bytes": 98957,
+      "sha256": "2334aa026f6d600e5740b68825801dbdc5c4e7be9cfd1bcbfcc98c4d3e8fb66d"
+    },
+    {
+      "path": "archive/bootstrap-v1/data/raw/roblox_games_collection_report.json",
+      "bytes": 2560,
+      "sha256": "e2332fb39c66b576b69e8892275bbc8b352c74e417b8923c84fd66e168444431"
+    },
+    {
+      "path": "archive/bootstrap-v1/docs/CAMPUS_WORKFLOW.md",
+      "bytes": 10021,
+      "sha256": "4ffa13b5b435c08ba1130dedeb44774b23661b6c54495dbdb2b4caf7fe7569d0"
+    },
+    {
+      "path": "archive/bootstrap-v1/docs/DATASET_CARD.md",
+      "bytes": 3566,
+      "sha256": "f0c882023f67f485d6aab65fef4646cc556f33841332ca9f2c9f7bff2c41e6f0"
+    },
+    {
+      "path": "archive/bootstrap-v1/docs/DESKTOP_PROMPTS.md",
+      "bytes": 16192,
+      "sha256": "eb8855160e94017a97922c210e9f87af3192abf8a46203942053ffac61f28668"
+    },
+    {
+      "path": "archive/bootstrap-v1/examples/luau/README.md",
+      "bytes": 1759,
+      "sha256": "300d5e76e6b4de3d8679e7a44705f7573b85cf94067abf2ac15146cccd2ab0ae"
+    },
+    {
+      "path": "archive/bootstrap-v1/outputs/dataset_audit_3b.json",
+      "bytes": 645,
+      "sha256": "045f5b357b33f8f939fed6b58795e1034b70a1d5bb42e250444a34db44882459"
+    },
+    {
+      "path": "archive/bootstrap-v1/outputs/dataset_audit_7b.json",
+      "bytes": 646,
+      "sha256": "8263e2b68153dba6fb42ff4c0e0c9d0bec80dc1777be952d336c6fe12302bb7e"
+    },
+    {
+      "path": "archive/bootstrap-v1/outputs/dataset_build_report.json",
+      "bytes": 540,
+      "sha256": "217fe0e0071523829135566ac134af567bf3c74e4037089f6b6aee0dd75c961e"
+    },
+    {
+      "path": "archive/bootstrap-v1/outputs/dataset_review.md",
+      "bytes": 206886,
+      "sha256": "f07fad30ed69397ec3a90886ee16f24474e090f4ce4da7420a9a3892b8b22c2f"
+    },
+    {
+      "path": "archive/bootstrap-v1/outputs/laptop_validation.json",
+      "bytes": 4988,
+      "sha256": "3a0195794e6eaa0882cdf46f45d7126a19926354d1f438ec1d49b45bfd39a41d"
+    },
+    {
+      "path": "archive/bootstrap-v1/outputs/tokenizer_transformers_check.json",
+      "bytes": 521,
+      "sha256": "c750826f63d2ea9fc67c55ad006c02843d353db1ab0026a8b645fde1b8e1791a"
+    },
+    {
+      "path": "archive/bootstrap-v1/outputs/validation_tool_sources.json",
+      "bytes": 1461,
+      "sha256": "dba28fe07dfb06c7af250d54fa422ca4b88f41e822a2e549d016bea84a0750ef"
+    },
+    {
+      "path": "archive/bootstrap-v1/PACKAGE_MANIFEST.json",
+      "bytes": 8166,
+      "sha256": "badc765d2ccee3b7cce50edf7adcb4ea90d6ce084c41305678d504a239218b6f"
+    },
+    {
+      "path": "archive/bootstrap-v1/PROJECT_STATUS.md",
+      "bytes": 5037,
+      "sha256": "af37dff551e55aa888446d6c697a8c64785eea80323a5a5873978909f103edca"
+    },
+    {
+      "path": "archive/bootstrap-v1/README.md",
+      "bytes": 9706,
+      "sha256": "87b8aa9f45fdb6424f451519619569550f4172209c89f6ab450017b9e211cd4d"
+    },
+    {
+      "path": "archive/bootstrap-v1/requirements-gpu.txt",
+      "bytes": 230,
+      "sha256": "0097a595b2e906bfb4cc8e32effe09d54c9652953900a8adfff954be1b268d39"
+    },
+    {
+      "path": "archive/bootstrap-v1/requirements-local-check.txt",
+      "bytes": 121,
+      "sha256": "b12b19fa86d2ebccc047deb58da522a64bdfff2f979e2cc1d0c09945c9596bee"
+    },
+    {
+      "path": "archive/bootstrap-v1/scripts/fetch_validation_tools.py",
+      "bytes": 2870,
+      "sha256": "d073416efc2d69bc91c75796ca92f1b0bc881374873642ddf41fb2f4d45ea0dc"
+    },
+    {
+      "path": "archive/bootstrap-v1/scripts/setup_server.sh",
+      "bytes": 1335,
+      "sha256": "7ce6fa9cc04434e3f691950699b049ccd21863d3974626c394e997b1a3ed075e"
+    },
+    {
+      "path": "archive/bootstrap-v1/scripts/validate_laptop.py",
+      "bytes": 2401,
+      "sha256": "6f49bc6fc5472815a9c29d947d08d3ae81da8dd7dd24822fa126aa9602827d5c"
+    },
+    {
+      "path": "archive/bootstrap-v1/src/build_bootstrap.py",
+      "bytes": 7039,
+      "sha256": "4414c69aec70e8dc684b89194e941db81e91b763974a9998d4704900e427e6cc"
+    },
+    {
+      "path": "archive/bootstrap-v1/src/check_dataset.py",
+      "bytes": 5458,
+      "sha256": "16708871e9ff67353c46be88d000bed11f67ea3e371ccc6721db0a9028411de5"
+    },
+    {
+      "path": "archive/bootstrap-v1/src/collect_seed.py",
+      "bytes": 7130,
+      "sha256": "cb26745a18d3254631d7d236eb9bd1ac4e1fe7511fb09b4b30eb86986dd55367"
+    },
+    {
+      "path": "archive/bootstrap-v1/src/evaluate.py",
+      "bytes": 7338,
+      "sha256": "317750013bb552beab58277d165ac38a990365684bb0c6252c714319972b712a"
+    },
+    {
+      "path": "archive/bootstrap-v1/src/export_gguf.py",
+      "bytes": 3116,
+      "sha256": "a89a9e20be6b192c258d437e8ac4eb425e295cf09317f6b975a8041a751efeee"
+    },
+    {
+      "path": "archive/bootstrap-v1/src/local_chat.py",
+      "bytes": 2111,
+      "sha256": "21c2646200cf527423dc6d97fd99e82e82f6e9051156a8d09b774d373eabd251"
+    },
+    {
+      "path": "archive/bootstrap-v1/src/package_project.py",
+      "bytes": 5046,
+      "sha256": "ad8761cc0dc2b4ac8c6b32de15e930c229e7c329b0cf5d1e4beaa3539c62f884"
+    },
+    {
+      "path": "archive/bootstrap-v1/src/prepare_data.py",
+      "bytes": 6394,
+      "sha256": "a1dfd886e64aa78e35424f743ea8089463198c20845bbf4ddabf4ebe8cf7a025"
+    },
+    {
+      "path": "archive/bootstrap-v1/src/prompts.py",
+      "bytes": 2323,
+      "sha256": "9e78d502eaa215620af77c92671451cb49c562d98e1ba0979a76ef18cc51033f"
+    },
+    {
+      "path": "archive/bootstrap-v1/src/server_tools.py",
+      "bytes": 7399,
+      "sha256": "85c7c274e727d52bfb35b132a710d63bf2bf81b1356b4aea5c7e64038d8590c6"
+    },
+    {
+      "path": "archive/bootstrap-v1/src/train.py",
+      "bytes": 11013,
+      "sha256": "e37766d15bcadc71e38e152d1201780e321586c1b77f9badbf7d3f0a55730644"
+    },
+    {
+      "path": "archive/bootstrap-v1/tests/test_gpu_scripts.py",
+      "bytes": 4050,
+      "sha256": "27929587e1268f8cf6ef2272f948dba5b38de3e835811c22f9e9eede14f94694"
+    },
+    {
+      "path": "archive/bootstrap-v1/tests/test_laptop_workflow.py",
+      "bytes": 3858,
+      "sha256": "858eed452b9f40d082eca14ae53487548f84455faa3a0baf4bd714b0608149c1"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/analysis/report.md",
+      "bytes": 3358,
+      "sha256": "c7cde966d6ca181484a76418a07f4df6c14b00818dd961cc2804802e5dd0a648"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/analysis/verification.json",
+      "bytes": 667,
+      "sha256": "bfb142de3f3f3afa4c9e2ba228b89b6af31aa88f3e38d2257c00a9b1118a9c03"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/analyze_results.py",
+      "bytes": 2190,
+      "sha256": "a5143d0dd57d7de37df8487d484062d881ab344d593e8cf1df802cb16a118e55"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/check_experiment.py",
+      "bytes": 2954,
+      "sha256": "8c65801bc542bd14312dce3d0c740c4f40cb6c34368f018ad754906416dd2eba"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/data/dataset_card.json",
+      "bytes": 419,
+      "sha256": "b7c4e147b4ecb69b058bf8cbfaf61054dd1bf4f738e91606188162282aee9b0d"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/data/eval.jsonl",
+      "bytes": 14486,
+      "sha256": "9ad4980e38a18f0e838339907391bd2c924552cbc97ba0958315e4699b46d814"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/data/excluded.json",
+      "bytes": 893,
+      "sha256": "f35e9eeb0b1a67c5e66c2cdcc3dabdbcd6f85c7662fda147735222f4d1dfa7d3"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/data/selected_candidates.jsonl",
+      "bytes": 138610,
+      "sha256": "80526668ab5207b8a18dee0027de77d56b7ed17062bec3497b12ec697caf097e"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/data/similarity_review.json",
+      "bytes": 6246,
+      "sha256": "1fd5d621c0e5eee8f5a0271ef78d94592925d3f2d00ee4059eaaefdc3f0e1fb6"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/data/similarity_review_decisions.json",
+      "bytes": 24934,
+      "sha256": "42719addedc6d9b3c398d2da69e0dbd89bffce1acbb947893f1b8fd95e706658"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/data/split_manifest.json",
+      "bytes": 14389,
+      "sha256": "f8898b1709fa49f9848bd81c418b8dbf066a135ad1ee5b0070947c63baa4200f"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/data/train.jsonl",
+      "bytes": 155975,
+      "sha256": "ce455a4e5e035c7f5cf23361d3b55829d5d572273a6962bc54c2d52c0d372b41"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/data/val.jsonl",
+      "bytes": 14842,
+      "sha256": "4f72aba2038aa02c4508f1914400640ca8d572616f0d698f811c2ed748a8ca36"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/evidence/studio_agent_report_skip_dialogue_retest.json",
+      "bytes": 1276,
+      "sha256": "0d5b2ad2f54d55f2b7c85c0be564062f64fbab3ac8f11c06b4967fe57905e76a"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/evidence/studio_user_report_batch33.json",
+      "bytes": 1065,
+      "sha256": "c65e15d8b02f98398fa8d1eeb278f53285d469e3b928b7dbd4d437ca082cea82"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/evidence/studio_user_report_horror_objectives.json",
+      "bytes": 1445,
+      "sha256": "424070a10b59a824d7a526451b9f53ee67b2e457a0738e9990928bad1e4f91bf"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/evidence/studio_user_report_interaction10.json",
+      "bytes": 736,
+      "sha256": "7dd440f6ad288b605e76ac87224c117480c995ca4288f2583cd2b3be4b634dd4"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/evidence/studio_user_report_ready_vote.json",
+      "bytes": 1177,
+      "sha256": "df55099082dcaaaf10f2015cf2142e40224c8dbd892a4a348b7e193c513db8d3"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/make_quality_scorecard.py",
+      "bytes": 1668,
+      "sha256": "9baede0f000138ef0835ff0eb58dd76953751a263c1a52257551dd130aa96ff0"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/package_experiment.py",
+      "bytes": 1578,
+      "sha256": "8e3bd61bd8089aaf64545226dfd0461642660763fd2b111fbc3a6b59bfd0ca34"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/preflight_report.json",
+      "bytes": 550,
+      "sha256": "d49c10fe87172a8f3c47862daa47d2f62b670c82fa4da9f2b2d195a7671a51ff"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/README.md",
+      "bytes": 4012,
+      "sha256": "8d45fcd4ad715aad9c024b674bd400f22556ebd4aa5a98affd2020d50071173a"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/review_similarity.py",
+      "bytes": 3644,
+      "sha256": "36da99fa5d2f412eb1db8664616eb3c25f337e966adf50b6d3239c90b0398760"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/run_pipeline.py",
+      "bytes": 1997,
+      "sha256": "6fe54eef9f8923ffa415293e6b35c5943d441d8a850205ce2a8fb22fa1ccaf02"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/selection_report.json",
+      "bytes": 2012,
+      "sha256": "ba8b3307979acb55fca8f4c43825393449546773da604ae4bf7508ae80eb53aa"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/server-results/eval_generations.json",
+      "bytes": 250361,
+      "sha256": "8f75e31935750ca3efe83c3d12820542046f1191dd74550b2e01b04a54f77a6d"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/server-results/eval_metrics.json",
+      "bytes": 302,
+      "sha256": "910611ebb0ff9629be8c8f5811f51cf035868c0ac16c33f46c4aee1a10f8b757"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/server-results/loss_history.json",
+      "bytes": 3227,
+      "sha256": "ae85178132fed13805f86790cdf61f9a18110bed514147c56b40edda6735d2a9"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/server-results/quality_scorecard.json",
+      "bytes": 218541,
+      "sha256": "907815c450603fdec977721ecb4c250dcff376473dc381760c2d53a225801987"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/server-results/training_manifest.json",
+      "bytes": 12493,
+      "sha256": "b3fd8161c67afe8ea1b2ce9a1b2c38acc8ed3758b0777b3d4233c122042efdcb"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/src/evaluate.py",
+      "bytes": 7472,
+      "sha256": "be5409728ddcd4220d23ecf7f403a5f555fa1082d93b410bf8c5e75ed76f8ac1"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/src/experiment_support.py",
+      "bytes": 2223,
+      "sha256": "36f6a5d3281908387f3d51a43b92bdc7215550eb0b3835f31a5ac9298fe4e990"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/src/prepare_data.py",
+      "bytes": 6394,
+      "sha256": "a1dfd886e64aa78e35424f743ea8089463198c20845bbf4ddabf4ebe8cf7a025"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/src/prompts.py",
+      "bytes": 2323,
+      "sha256": "9e78d502eaa215620af77c92671451cb49c562d98e1ba0979a76ef18cc51033f"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/src/train.py",
+      "bytes": 11191,
+      "sha256": "5f37a89eb90bc34681bdd47dede9e0287bc6048c97d047d3953afc50e830a606"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/start_trial_on_server.sh",
+      "bytes": 2509,
+      "sha256": "7b72b3de015910131893c40d3a8f12a51b62af2c7c2f1a0980f73b6e379d97b8"
+    },
+    {
+      "path": "archive/pilot-experiment-v1/test_experiment.py",
+      "bytes": 2574,
+      "sha256": "c3ad6f339764b889e31c2feaadc50cfa7a97302d062acab85f0e1c1746172287"
+    },
+    {
+      "path": "docs/EVIDENCE.md",
+      "bytes": 1748,
+      "sha256": "0924473db39c1bdb4cc8113cab2bf96b444cb3debfd483134bca375c2821f5ee"
+    },
+    {
+      "path": "docs/REPRODUCIBILITY.md",
+      "bytes": 3628,
+      "sha256": "fce0ea9976ab99c1a5bf18e3e072f58cbd2d96f260a476ce60ba67874afce618"
+    },
+    {
+      "path": "docs/THIRD_PARTY_NOTICES.md",
+      "bytes": 931,
+      "sha256": "59e554c5e57e89bfaaf52bb15748ffc72fe951cf8d1dec57d73cd522dc7f479b"
+    },
+    {
+      "path": "egg-rule-lora-v1/auto_run.py",
+      "bytes": 8309,
+      "sha256": "14952eb01705a92810aefecfa6bdda5c1e3ce53eeb659fee0912ca428eb39c24"
+    },
+    {
+      "path": "egg-rule-lora-v1/build_web.py",
+      "bytes": 1412,
+      "sha256": "185d6a010756d12870c6d2bfd8845279ba715d3f19394e4ca701b49ff3d13202"
+    },
+    {
+      "path": "egg-rule-lora-v1/connect_auto.py",
+      "bytes": 5486,
+      "sha256": "b50d0a27e4da2e7e21783bad8df9744e4345150ba80aac82743bac5a6e8b9c4f"
+    },
+    {
+      "path": "egg-rule-lora-v1/curriculum_egg.py",
+      "bytes": 7784,
+      "sha256": "486c8b2c4f6d7eb5c2f462a8cb64da1fb7eee96f963c3021e3a189b770681f7d"
+    },
+    {
+      "path": "egg-rule-lora-v1/data/frozen_eval.json",
+      "bytes": 6409,
+      "sha256": "e79cc5882fcd30d12c7999ec6a4f80f9db36c1da6a6e657593a04067370615cf"
+    },
+    {
+      "path": "egg-rule-lora-v1/data/quality_review.json",
+      "bytes": 1070,
+      "sha256": "6938bb2302f0615bf57174a015e8eb59bc98df3a17639cd7c2c4689470e02e94"
+    },
+    {
+      "path": "egg-rule-lora-v1/data/reference_game.json",
+      "bytes": 559448,
+      "sha256": "e81495d2a50c5ba2d0bb0fb547ff40fccd356606d3330b5f84f8e6e2beb41f48"
+    },
+    {
+      "path": "egg-rule-lora-v1/data/rules.json",
+      "bytes": 11066,
+      "sha256": "1dd4ecb3264c317d764be11bb7bfc112c0746e5c7fa1cc4a2c76767ff533c1b9"
+    },
+    {
+      "path": "egg-rule-lora-v1/data/teacher_cases.jsonl",
+      "bytes": 29801,
+      "sha256": "b82314cd480768d822aa9478ca151e1056da0af409969a883c6fa172ce96ab91"
+    },
+    {
+      "path": "egg-rule-lora-v1/data/token_audit.json",
+      "bytes": 353,
+      "sha256": "b4193bc8c6bc73c7a246e5991eff0ebc8a7e3718ece31df19ee5d427644fa315"
+    },
+    {
+      "path": "egg-rule-lora-v1/data/train.jsonl",
+      "bytes": 141112,
+      "sha256": "c5f50736e9446d595e86f39f35d64f7ab00567e3fe9c8da4e598d9ccb414fab2"
+    },
+    {
+      "path": "egg-rule-lora-v1/data/val.jsonl",
+      "bytes": 35464,
+      "sha256": "c8085e1f62db44ea9da717ca05aa8a7edcc22e971e992cfbc8219d7be3e590c4"
+    },
+    {
+      "path": "egg-rule-lora-v1/evaluate_round.py",
+      "bytes": 2657,
+      "sha256": "08c3079f73a12c8bb768ed11fed5b76323e89dd10e652425e7c6e60fae891e47"
+    },
+    {
+      "path": "egg-rule-lora-v1/interpreter.py",
+      "bytes": 3969,
+      "sha256": "53bb7ed6e3d523b931bb21672df72652bffc34643fdeef18d57484fa74405f8a"
+    },
+    {
+      "path": "egg-rule-lora-v1/package_project.py",
+      "bytes": 1376,
+      "sha256": "b82fdeafe3dec55f32a7a11588dfbcab07f0c500586a2e576babe2722a485cac"
+    },
+    {
+      "path": "egg-rule-lora-v1/prepare_data.py",
+      "bytes": 2754,
+      "sha256": "7a827d140a3e1224704996543a75f9916d30209e4ddaae41c4aead3d57d7afbe"
+    },
+    {
+      "path": "egg-rule-lora-v1/README.md",
+      "bytes": 5607,
+      "sha256": "8112f9f920fe777c93c6f03239481b0efb677cf56bbda1b1a0e310c31f8f7e8b"
+    },
+    {
+      "path": "egg-rule-lora-v1/review_round.py",
+      "bytes": 1850,
+      "sha256": "a82d040e982d05c0ed44f775c2eb0b7c9bf5236210a9054bc6b8e311f4992f72"
+    },
+    {
+      "path": "egg-rule-lora-v1/rule_model_server.py",
+      "bytes": 3916,
+      "sha256": "33ac36bc7b855f402c15e077ce496167bf07255a7a173364de05546c4950e95d"
+    },
+    {
+      "path": "egg-rule-lora-v1/START_AUTO.cmd",
+      "bytes": 75,
+      "sha256": "26d0cea87a188ef6f6d00346c8c50489cc57f3f6dca2dfaa7b70fdd83bba90e2"
+    },
+    {
+      "path": "egg-rule-lora-v1/START_EGG_APP.cmd",
+      "bytes": 73,
+      "sha256": "4f8f0dff877db016d98a24bf79f460dba018c347ececc7a8aabeee133eddd890"
+    },
+    {
+      "path": "egg-rule-lora-v1/start_rule_model.sh",
+      "bytes": 714,
+      "sha256": "a952210104a7a1c7ed5fab0cc7dbe2c595fe58efeb8e0e7a235a98d263884706"
+    },
+    {
+      "path": "egg-rule-lora-v1/status_server.py",
+      "bytes": 706,
+      "sha256": "8cfaf59068d2db29aeddb3b30f022b5667a947c95b56e1d2f8a82928c6420624"
+    },
+    {
+      "path": "egg-rule-lora-v1/test_auto.py",
+      "bytes": 1710,
+      "sha256": "3799ce5971ce4106f6adaa5121757d622fb6b881aae17840905adc2877482e3c"
+    },
+    {
+      "path": "egg-rule-lora-v1/test_interpreter.py",
+      "bytes": 2191,
+      "sha256": "643d2c1714d4465a4d821bb35ee24ead02a1f92ce116a51ac820d15cbd825c11"
+    },
+    {
+      "path": "egg-rule-lora-v1/test_web.py",
+      "bytes": 2046,
+      "sha256": "8782e55cd9b877e4e59a44b8775094a06258b152e8b3021cd65795bad2f19fe0"
+    },
+    {
+      "path": "egg-rule-lora-v1/train_round.py",
+      "bytes": 4007,
+      "sha256": "9cb6a1d8ff1d5f0a7d9218351d7f13edf0e8ce98c9dce5933d031e7df502d04b"
+    },
+    {
+      "path": "egg-rule-lora-v1/training_plan.json",
+      "bytes": 574,
+      "sha256": "4e58ffdbbedd56aa4dd84684d287d0b0f7d1cc3b5c4bc39228ede01c596772c4"
+    },
+    {
+      "path": "egg-rule-lora-v1/vendor/guide-core.js",
+      "bytes": 8379,
+      "sha256": "9f0fd96c50666645cf5e1172f3a5b30665c341206d739bec48c52aa5f60f6b98"
+    },
+    {
+      "path": "egg-rule-lora-v1/web.html",
+      "bytes": 13508,
+      "sha256": "a8ec4e6782e2ff204cd42b403fa54380f9d81f559eac6c15b4c3cf964ba5e779"
+    },
+    {
+      "path": "egg-rule-lora-v1/web_server.py",
+      "bytes": 3731,
+      "sha256": "d4602c061fe521c0e36458319400d0baf8aacbd815da406fe515024810f6d2b1"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7227,
+      "sha256": "6bbd580bc073874ba2b845fe44739cc5f765a761b6ac102804195a1088304fe0"
+    },
+    {
+      "path": "roblox-build-guide/app-v06.js",
+      "bytes": 7612,
+      "sha256": "ef23e413cad4ac49374ebf1dd4d0b95de7dba7ff8aa692e015a45043506d2a95"
+    },
+    {
+      "path": "roblox-build-guide/assets/base.png",
+      "bytes": 397928,
+      "sha256": "8efa1862fd5b457a5ed13839dd0bac0261c888b213f87319f348a4d167170bc7"
+    },
+    {
+      "path": "roblox-build-guide/assets/farming.png",
+      "bytes": 360262,
+      "sha256": "7e4c1c2e873179e4e1c8583a74cfba9ff7bf3c6e59b1788ed6855d9d5b73d1e5"
+    },
+    {
+      "path": "roblox-build-guide/assets/fishing.png",
+      "bytes": 368694,
+      "sha256": "7660ef2b98b29e41677d535a52ea562cbd67e5be078d68fe0bd002f4883af934"
+    },
+    {
+      "path": "roblox-build-guide/assets/obby.png",
+      "bytes": 125549,
+      "sha256": "833e4c18a8a2aebf5d2eef0a58465a8310b6bc1d94bfd0ee29e09fa2c175d139"
+    },
+    {
+      "path": "roblox-build-guide/assets/petcollect.png",
+      "bytes": 228349,
+      "sha256": "b604a082152f7050b9b09cb6b3f9238b18aecb39e4e9ad0965509eaca14e49d4"
+    },
+    {
+      "path": "roblox-build-guide/assets/pets.png",
+      "bytes": 285115,
+      "sha256": "d3a07043261ee54636b182dc3f6b41e998b8b81daf5fff96fbd4bc6cab676743"
+    },
+    {
+      "path": "roblox-build-guide/assets/round.png",
+      "bytes": 62891,
+      "sha256": "930444ead04c28543e80f96abecaa383786980bfdf62a836a3a13d81b5a80344"
+    },
+    {
+      "path": "roblox-build-guide/assets/rpg.png",
+      "bytes": 407773,
+      "sha256": "5c10ba377b805e8e17fce3ecf6a75253568cff6d245affcfa509dd0f854665e3"
+    },
+    {
+      "path": "roblox-build-guide/assets/shooter.png",
+      "bytes": 506884,
+      "sha256": "7512de57f7d3060f387c0b244417ab55de11e769b5af582df0391589c22bf808"
+    },
+    {
+      "path": "roblox-build-guide/assets/survival.png",
+      "bytes": 152638,
+      "sha256": "39ca0a9a2afda705f5990b9d82ddf6f94483c856e295faed5abf83dbc14aa483"
+    },
+    {
+      "path": "roblox-build-guide/assets/tower.png",
+      "bytes": 499906,
+      "sha256": "f56433be5f42d72e1e061ebe800aa67db81d526e2e1b363dc335b433f55ccde4"
+    },
+    {
+      "path": "roblox-build-guide/audit_current_site.py",
+      "bytes": 2964,
+      "sha256": "b66c22d6ba680e99503c1bb821e67fd3b04d9ccd12b954b85f036024948aede5"
+    },
+    {
+      "path": "roblox-build-guide/build.py",
+      "bytes": 3848,
+      "sha256": "f18575f161bea0117079ed3513e43cc7217f96414614b7ae8116f69bf41aa138"
+    },
+    {
+      "path": "roblox-build-guide/catalog_config.py",
+      "bytes": 12248,
+      "sha256": "ea4ced2869e95be814247fd91bf78844dfd6f6315fd8270a0c32b61122984df1"
+    },
+    {
+      "path": "roblox-build-guide/chat-engine.js",
+      "bytes": 12252,
+      "sha256": "034f67c731a9171f1f622803d8090bf57f6dfb5e1b0f88fa739793261c255b04"
+    },
+    {
+      "path": "roblox-build-guide/chat_server.py",
+      "bytes": 10930,
+      "sha256": "d982193b2849d225568899830142bc9f061fc9bf186029b2935bea7bd1673369"
+    },
+    {
+      "path": "roblox-build-guide/code_examples.py",
+      "bytes": 3463,
+      "sha256": "7f2228c14737ec702e2ce47bee6bc7447d4152230ddad2f4366daf755af45050"
+    },
+    {
+      "path": "roblox-build-guide/CONNECT_MODEL.cmd",
+      "bytes": 123,
+      "sha256": "6cdbba4ba0f71973bbff9b96372f07c323485e8eaaf1543a7cd5cf97c753faa0"
+    },
+    {
+      "path": "roblox-build-guide/conversation-ui.js",
+      "bytes": 15615,
+      "sha256": "e4c129fbc32e6ad46e5f891a929b93ec7f3e4da6ccd433ac426d8736306ba126"
+    },
+    {
+      "path": "roblox-build-guide/curriculum.py",
+      "bytes": 69816,
+      "sha256": "42170b4956364cdaf2b3b4f0a51bc28581deea4cae719fba99b00692b52c3ad7"
+    },
+    {
+      "path": "roblox-build-guide/curriculum_extra.py",
+      "bytes": 39750,
+      "sha256": "471df155c1d7f2d59e321302f2b95122ff9381f490c9622dbfa18f3daa9982db"
+    },
+    {
+      "path": "roblox-build-guide/curriculum_variants.py",
+      "bytes": 6043,
+      "sha256": "a89a7a37b6069e697e2c0f12238813b5b6d1bd235a30fcd9bf23f365028a12af"
+    },
+    {
+      "path": "roblox-build-guide/data/candidate_discovery.json",
+      "bytes": 78193,
+      "sha256": "d09e7ace409eca41530e6cadb707118a54b5cf900ebc4fabb6828da94b43a383"
+    },
+    {
+      "path": "roblox-build-guide/data/candidate_selection_audit.json",
+      "bytes": 80285,
+      "sha256": "2811d3939652e5245e7cf6413ed99bde50d64f4fdae1ca1bd9ce91e449c58d14"
+    },
+    {
+      "path": "roblox-build-guide/data/catalog_refresh_result.json",
+      "bytes": 23138,
+      "sha256": "28b4333962464df77adf18e9d33f5faca2babc1536d0115dd44b85ac5234737f"
+    },
+    {
+      "path": "roblox-build-guide/data/director_knowledge.jsonl",
+      "bytes": 68627,
+      "sha256": "9bb8a42250ab14b831bc6a2396bd6e09e2a55f86c35d567bfd2c4a6044a90a04"
+    },
+    {
+      "path": "roblox-build-guide/data/discovered_chart_candidates.json",
+      "bytes": 64,
+      "sha256": "4ebef4a433e1386c01f9bf2142dda89a7dc615e7cec0b600bad120c1c11fe5b6"
+    },
+    {
+      "path": "roblox-build-guide/data/egg_evaluation.json",
+      "bytes": 5943,
+      "sha256": "70e58fabe94f47a1ba4637e7d43c3a7829b1f0656e7d1dd245329bd613f99008"
+    },
+    {
+      "path": "roblox-build-guide/data/game_knowledge.jsonl",
+      "bytes": 50746,
+      "sha256": "cab2621d009306606874b84c306f68c9565149e6f3da50a2956b2c865c6fb97c"
+    },
+    {
+      "path": "roblox-build-guide/data/guides.json",
+      "bytes": 5432434,
+      "sha256": "bae72a5816f020954b14475b7e40f862ef6977d3ded625ce8d91a37cb3459633"
+    },
+    {
+      "path": "roblox-build-guide/data/popular_snapshot.json",
+      "bytes": 73028,
+      "sha256": "b4b445bb0089ea3bf504473b709a7297820ca00988f1160ac12c97c3cdb86698"
+    },
+    {
+      "path": "roblox-build-guide/data/raw_game_details.json",
+      "bytes": 135589,
+      "sha256": "6d7728b26ce480182260ae31758d11247fa8a3b0ad4b700b391c6faf5ca292fa"
+    },
+    {
+      "path": "roblox-build-guide/data/raw_thumbnails.json",
+      "bytes": 17276,
+      "sha256": "6a4897794a3a7350ca267dda6fbbf52c478b35dcc02fff967b3786c5609be5f5"
+    },
+    {
+      "path": "roblox-build-guide/data/universe_id_cache.json",
+      "bytes": 2387,
+      "sha256": "2d81f586baaac0390f31ad321fdac6684c0e747cea4af4321d5c69d3de9b230b"
+    },
+    {
+      "path": "roblox-build-guide/director_chat.py",
+      "bytes": 12302,
+      "sha256": "cfd7f675c4f9cd5043edf5d581d991e161ffcc7af721e27bc49ea93f442123db"
+    },
+    {
+      "path": "roblox-build-guide/director_knowledge.py",
+      "bytes": 14087,
+      "sha256": "bf97cb65ce7ca2d82f6c027c847ab214ac253c89a4879f2243bb447cd5a460ff"
+    },
+    {
+      "path": "roblox-build-guide/evidence/egg-lora-v1/error_analysis.json",
+      "bytes": 3971,
+      "sha256": "fe9d312fb4f6271d0779f2c8133cfcd2c79f9d6a1fa943425f494c49cd44e772"
+    },
+    {
+      "path": "roblox-build-guide/evidence/egg-lora-v1/ERROR_ANALYSIS.md",
+      "bytes": 2762,
+      "sha256": "537716741588cea44812d2a0826d4e6e1ad09192660edbfbfb9afd0362679ee6"
+    },
+    {
+      "path": "roblox-build-guide/evidence/egg-lora-v1/integrated-live-probe.json",
+      "bytes": 1197,
+      "sha256": "a2a07cf2d7d22b29397727d5c50bdc0518d665d8cfece543da2a6c15478922a3"
+    },
+    {
+      "path": "roblox-build-guide/evidence/egg-lora-v1/integration_summary.json",
+      "bytes": 942,
+      "sha256": "c3cfe3c235d3948d2bba8ce8cedd16c1f99cf99b0768176082d87f9b3f6830ba"
+    },
+    {
+      "path": "roblox-build-guide/evidence/egg-lora-v1/server/outputs/round-01/final_eval.json",
+      "bytes": 9977,
+      "sha256": "8512657e048e55af1c4630fd1b56adecf279c060c879250d694865c7a112442a"
+    },
+    {
+      "path": "roblox-build-guide/evidence/egg-lora-v1/server/outputs/round-01/final_summary.json",
+      "bytes": 188,
+      "sha256": "586d7a683aa83b48cbca46453ed47437287dae82654b7696ecdc8a89a2f38c0d"
+    },
+    {
+      "path": "roblox-build-guide/evidence/egg-lora-v1/server/outputs/round-01/hard_case_review.json",
+      "bytes": 429,
+      "sha256": "ce70082d4e3098f47de2b020b65a602768127758312763593e20b442d2097d60"
+    },
+    {
+      "path": "roblox-build-guide/evidence/egg-lora-v1/server/outputs/round-01/loss_history.json",
+      "bytes": 9881,
+      "sha256": "7108b2795fda35106e88fc65e2e8d4b6662d61239edc0731e16cae62184ce3f0"
+    },
+    {
+      "path": "roblox-build-guide/evidence/egg-lora-v1/server/outputs/round-01/manifest.json",
+      "bytes": 376,
+      "sha256": "9c61809046fc0f791d4db8795866a982f3d7ccc4753ca8657f20575e268cfa2c"
+    },
+    {
+      "path": "roblox-build-guide/evidence/egg-lora-v1/server/outputs/round-01/selection_eval.json",
+      "bytes": 32289,
+      "sha256": "ef51c82f0081eb15faa9fe4d2001a709adfe5d395b1158456f515743d456b870"
+    },
+    {
+      "path": "roblox-build-guide/evidence/egg-lora-v1/server/outputs/round-01/selection_summary.json",
+      "bytes": 280,
+      "sha256": "f9f5e8fe79b144bc74712b054a6cd644c7e938bc7b327da7e2773f47e2331e14"
+    },
+    {
+      "path": "roblox-build-guide/evidence/egg-lora-v1/server/outputs/round-02/hard_case_review.json",
+      "bytes": 214,
+      "sha256": "dab76e953e14eb710ea2f8dc790e66b88455ec6c69198e6b3f199e4bbe016521"
+    },
+    {
+      "path": "roblox-build-guide/evidence/egg-lora-v1/server/outputs/round-02/loss_history.json",
+      "bytes": 13531,
+      "sha256": "5a3162aece5ff879bd7b7d280fa7b615c07f3569b1ac6656fcaca7f4b1fb3e53"
+    },
+    {
+      "path": "roblox-build-guide/evidence/egg-lora-v1/server/outputs/round-02/manifest.json",
+      "bytes": 376,
+      "sha256": "429b028c5a6ac94a00a0cbf452aeca7698f37562c6b9ecdbc896007a1d90d173"
+    },
+    {
+      "path": "roblox-build-guide/evidence/egg-lora-v1/server/outputs/round-02/selection_eval.json",
+      "bytes": 32294,
+      "sha256": "1d5d2821bf0502351b0477bb63e466f0d1829f88aaf4c6c3ceefc4e1ea4c7b11"
+    },
+    {
+      "path": "roblox-build-guide/evidence/egg-lora-v1/server/outputs/round-02/selection_summary.json",
+      "bytes": 280,
+      "sha256": "4147c209005b899485a8df8f516941c49a0d95d24bf6409cd303d9557fd40508"
+    },
+    {
+      "path": "roblox-build-guide/evidence/egg-lora-v1/server/outputs/selected.json",
+      "bytes": 788,
+      "sha256": "2bf49313adf968b61c5fab131586bf7f77feb60453bab70cb195bad915112d2a"
+    },
+    {
+      "path": "roblox-build-guide/evidence/egg-lora-v1/server/pipeline_status.json",
+      "bytes": 1043,
+      "sha256": "6f3364409c3874b98d42e5f737ab472d22f4852f5f197f4cf24703d97bd2fc48"
+    },
+    {
+      "path": "roblox-build-guide/evidence/site-audit-20261125/AUDIT.md",
+      "bytes": 4299,
+      "sha256": "cd137d13fee27c92dd3a8447e84e8c2a060e00502da07d5237adb3ec7017a0ff"
+    },
+    {
+      "path": "roblox-build-guide/evidence/site-audit-20261125/before-trend.json",
+      "bytes": 4007,
+      "sha256": "19fedf8620cca391500e74c95cded8036540ce935cf8401802e0dcdbb7550962"
+    },
+    {
+      "path": "roblox-build-guide/evidence/site-audit-20261125/initial-live-probes.json",
+      "bytes": 25044,
+      "sha256": "8f50c2046576d221ddb37884b0586ccdfa23698a5db676bc16d0ecf341370461"
+    },
+    {
+      "path": "roblox-build-guide/evidence/site-audit-20261125/intermediate-live-probes.json",
+      "bytes": 25595,
+      "sha256": "fc9529db72717baa93e7fd8c92e182453f6914aaad8fbebbde27e6acc143cd2c"
+    },
+    {
+      "path": "roblox-build-guide/evidence/site-audit-20261125/live-probes.json",
+      "bytes": 20971,
+      "sha256": "7ff67d9e5e3d841a8285e62141504e382c98ed765cee08fd3fcd972b099a3753"
+    },
+    {
+      "path": "roblox-build-guide/evidence/v06/browser-draft-with-undefined-setup.txt",
+      "bytes": 2697,
+      "sha256": "0bc76931b5e3230caa14707a8618566f31e82bd2269cdcf3790e8d81051c39d6"
+    },
+    {
+      "path": "roblox-build-guide/evidence/v06/browser-final-code-response.txt",
+      "bytes": 2847,
+      "sha256": "66e8b81fbf02011fe7cce3f0f55e627c030793875420f92882f79787c96c6bcb"
+    },
+    {
+      "path": "roblox-build-guide/evidence/v06/code-provenance.json",
+      "bytes": 272,
+      "sha256": "e07b14b1ae40b44d193098b23c2c4f2edc5d86b01ad9cc2005bb6131893d9aa6"
+    },
+    {
+      "path": "roblox-build-guide/evidence/v06/initial-live-critique.json",
+      "bytes": 6629,
+      "sha256": "628c202f37c3348a65e67c880b522d34074f2fa640612da9a4b69fbbb3649774"
+    },
+    {
+      "path": "roblox-build-guide/evidence/v06/live-conversation.json",
+      "bytes": 37212,
+      "sha256": "db6fca38eccedc514172ae09a7c7d3f8788c60cbb86f951c51c24dcd83c35b63"
+    },
+    {
+      "path": "roblox-build-guide/evidence/v06/model-pet-bytecode.txt",
+      "bytes": 3478,
+      "sha256": "c64a8a0db563aedc980f81a6f39bcf804fe8d4d02a73c3357a10ac6e50cf79f7"
+    },
+    {
+      "path": "roblox-build-guide/evidence/v06/model-pet-equip.luau",
+      "bytes": 1177,
+      "sha256": "9475f3b40b370c671776ab6be0d7f2a83827240f7c39c62166abdfb444350397"
+    },
+    {
+      "path": "roblox-build-guide/evidence/v06/model-pet-logic-test.txt",
+      "bytes": 100,
+      "sha256": "b323629f37ad23f330bbd09886da504ee9133d8ee345a0e1048b4e02fff9d4d9"
+    },
+    {
+      "path": "roblox-build-guide/evidence/v06/pet-equip-bytecode.txt",
+      "bytes": 3470,
+      "sha256": "76891daafe76e0bb7aeede1c31ef26d5a04cbe70106b3d553cabc640eacabf70"
+    },
+    {
+      "path": "roblox-build-guide/evidence/v06/pet-equip-logic-test.txt",
+      "bytes": 100,
+      "sha256": "b323629f37ad23f330bbd09886da504ee9133d8ee345a0e1048b4e02fff9d4d9"
+    },
+    {
+      "path": "roblox-build-guide/evidence/v06/pet-equip-reference.luau",
+      "bytes": 1074,
+      "sha256": "175b3bb2cc57817db07743a1be4df4c09109226fdb972b3130f7b1a4b528133e"
+    },
+    {
+      "path": "roblox-build-guide/evidence/v06/test-model-pet-equip.luau",
+      "bytes": 3081,
+      "sha256": "a1fdc7c2852534f5a602252d73da75e24df3fdde253e1760d11d9908a3e22964"
+    },
+    {
+      "path": "roblox-build-guide/evidence/v06/test-pet-equip.luau",
+      "bytes": 2978,
+      "sha256": "7249bbe19cf4eed94c333c71730f17deec5cd5774d4effa096efa4ebe07fcb1f"
+    },
+    {
+      "path": "roblox-build-guide/evidence/v06/validation-summary.json",
+      "bytes": 1856,
+      "sha256": "008288a7ce23c5a69d73712ed8db6b9f8024f7d1ea073a4fa8ee41efa7b5f8aa"
+    },
+    {
+      "path": "roblox-build-guide/export-prompts.cjs",
+      "bytes": 891,
+      "sha256": "96473f8a562d2b0678900cbbba1808210d0efa4767b254418f6f56f7ec97c56a"
+    },
+    {
+      "path": "roblox-build-guide/fetch_catalog.py",
+      "bytes": 7171,
+      "sha256": "de33010a5259f1b74c2a207e24f44b30bdb5c192886ea455b9fc46a28debcddb"
+    },
+    {
+      "path": "roblox-build-guide/FETCH_EGG_RESULTS.cmd",
+      "bytes": 64,
+      "sha256": "fb67bb82f7441c0b964d92cf32c2dbf88a3d7e96d972a4d536258833a6d6e6d0"
+    },
+    {
+      "path": "roblox-build-guide/fetch_egg_results.py",
+      "bytes": 2123,
+      "sha256": "150f0fc387d61b9943d5001f6e0397e6a489fef3776626d394d065aa881e02c2"
+    },
+    {
+      "path": "roblox-build-guide/fetch_public.py",
+      "bytes": 3572,
+      "sha256": "2ba978c323f7d08d083ac56d68b7d12b6ac1daa46b2b047124da1c24f41377d1"
+    },
+    {
+      "path": "roblox-build-guide/full-guides/base.md",
+      "bytes": 54697,
+      "sha256": "51807f54ffd492333c449a73336e04ab085b74ac737ce8ae493e0fec7007688d"
+    },
+    {
+      "path": "roblox-build-guide/full-guides/farming.md",
+      "bytes": 48426,
+      "sha256": "e5e9351570cf2953f11bfd7d9555e6cd30abe1e8ba0906b23a3012f781dabeea"
+    },
+    {
+      "path": "roblox-build-guide/full-guides/fishing.md",
+      "bytes": 49153,
+      "sha256": "779ca26d825554c4ee5aa663d2d0251a01c56ac50d055cfaa9d99b7c33df2a3d"
+    },
+    {
+      "path": "roblox-build-guide/full-guides/obby.md",
+      "bytes": 43794,
+      "sha256": "4496e192f240c237ddee6615207a78830dd9f283fd68d431135db8104f550f78"
+    },
+    {
+      "path": "roblox-build-guide/full-guides/petcollect.md",
+      "bytes": 50804,
+      "sha256": "94b84e125a680da87c704845ba894450c355d52d378a3e25b871d2cb1b7439a9"
+    },
+    {
+      "path": "roblox-build-guide/full-guides/pets.md",
+      "bytes": 52275,
+      "sha256": "f63655c72b81256cc8283ec8d4066d120179555c6a6d5337eae30db196a240a5"
+    },
+    {
+      "path": "roblox-build-guide/full-guides/round.md",
+      "bytes": 50719,
+      "sha256": "a97c2686008221d0e6d2d008143cc361ff83d548cd2f5895f5ab5ec1cf1f0e45"
+    },
+    {
+      "path": "roblox-build-guide/full-guides/rpg.md",
+      "bytes": 51165,
+      "sha256": "93f011d66328053752108045da4d220b902c3cfdfc0ee8afce64514ea1e23ac4"
+    },
+    {
+      "path": "roblox-build-guide/full-guides/shooter.md",
+      "bytes": 48220,
+      "sha256": "c008eafdc0a28c44641b501b6cde0cc4954d5228f995c07e2513b2b8bbc14a89"
+    },
+    {
+      "path": "roblox-build-guide/full-guides/survival.md",
+      "bytes": 49520,
+      "sha256": "020836fb681a3a1c232f7f9b3a35251011327e12ff9726c44c49553ac2c234e4"
+    },
+    {
+      "path": "roblox-build-guide/full-guides/tower.md",
+      "bytes": 48937,
+      "sha256": "895a25bb98faab9e600b979960191a921bec73520475544d0e5398dc014c5792"
+    },
+    {
+      "path": "roblox-build-guide/guide-core.js",
+      "bytes": 8379,
+      "sha256": "9f0fd96c50666645cf5e1172f3a5b30665c341206d739bec48c52aa5f60f6b98"
+    },
+    {
+      "path": "roblox-build-guide/index.html",
+      "bytes": 5443556,
+      "sha256": "77dfa618b9f6e5239214296a565e311479f03f4e1d0d726b872a4d5426fbb405"
+    },
+    {
+      "path": "roblox-build-guide/live_conversation_probe.py",
+      "bytes": 2552,
+      "sha256": "d5c802c20d5cf0df19111595e2120e39f74b9dd342a9aab298d145324c62f1f4"
+    },
+    {
+      "path": "roblox-build-guide/model-bridge/connect_model.py",
+      "bytes": 3990,
+      "sha256": "1f4084a3e9af33d970112763f6833c620d5636c82ba7f3715d76c1479cc1a7c6"
+    },
+    {
+      "path": "roblox-build-guide/model-bridge/remote_model_server.py",
+      "bytes": 4764,
+      "sha256": "5eb2cb327c31654a2919e7d0a8de0f1872502a994c38944a73995d62c2ac08f7"
+    },
+    {
+      "path": "roblox-build-guide/model-bridge/serve.py",
+      "bytes": 5831,
+      "sha256": "3a72ee0c1f961c5ca0442cdd7ef2c3fa45956917255e989dd778b47426611e21"
+    },
+    {
+      "path": "roblox-build-guide/model-bridge/start_model.sh",
+      "bytes": 1764,
+      "sha256": "014ec5d799747083c66ec492c898a04e61172a469397079477e6b518bdbf6deb"
+    },
+    {
+      "path": "roblox-build-guide/package_guide.py",
+      "bytes": 3950,
+      "sha256": "520a2f04ac5f8a8712468bdbdf0abc9ef49a581b21a9a7d8ff40ed028c6d33f1"
+    },
+    {
+      "path": "roblox-build-guide/prompts/base/01-scope.txt",
+      "bytes": 5188,
+      "sha256": "01b2d2114d1394ce1fedee4b743cbdc7eb2c5ca6933ea191ca16fd2bf920c051"
+    },
+    {
+      "path": "roblox-build-guide/prompts/base/02-structure.txt",
+      "bytes": 5230,
+      "sha256": "4559ebf73af950eb7bc83f28fd6e8db8fb4d159f11b72fb9808d806c49eab8fa"
+    },
+    {
+      "path": "roblox-build-guide/prompts/base/03-plots.txt",
+      "bytes": 4689,
+      "sha256": "3658159331b775dc572ddf5d2c1b9305c119637cf150596749c51831240f161f"
+    },
+    {
+      "path": "roblox-build-guide/prompts/base/04-carry.txt",
+      "bytes": 4809,
+      "sha256": "fbdca6d3ac5fdababdbc521cc7385cb943314566e7fd4c6cca07d153805e8f09"
+    },
+    {
+      "path": "roblox-build-guide/prompts/base/05-hatch.txt",
+      "bytes": 4783,
+      "sha256": "eb68a47735e085fbbcbb5c423651b6e4a1eeadaae699ce1b4fe91d6306a98d84"
+    },
+    {
+      "path": "roblox-build-guide/prompts/base/06-income.txt",
+      "bytes": 4905,
+      "sha256": "3a790e8238c060c3dc5d30357e60efab1fa98108b5cc02725653c6ff984108e1"
+    },
+    {
+      "path": "roblox-build-guide/prompts/base/07-steal.txt",
+      "bytes": 5239,
+      "sha256": "7a7a31893d236c900c85618d8cc0a3576568af8a8b9a08677b23c8115199d442"
+    },
+    {
+      "path": "roblox-build-guide/prompts/base/08-hud.txt",
+      "bytes": 4570,
+      "sha256": "532b59694d3c3ae8ecc7b3491d56deb4166436c29fa49e91a70eb9e92f34269f"
+    },
+    {
+      "path": "roblox-build-guide/prompts/base/09-reset.txt",
+      "bytes": 4760,
+      "sha256": "1f24b32e722c4efe4f196e657e8829f5916cade06cd84f3544574414c6d4ef77"
+    },
+    {
+      "path": "roblox-build-guide/prompts/base/10-test.txt",
+      "bytes": 5680,
+      "sha256": "b9659c3db07f5d043a24d7854c55460773522fb09379da9ab89bba654db20fe4"
+    },
+    {
+      "path": "roblox-build-guide/prompts/farming/01-scope.txt",
+      "bytes": 5093,
+      "sha256": "b312b4ecc5b40741b14c8f898abc7ef38c796295b7f804eb669d1959e5dcfb39"
+    },
+    {
+      "path": "roblox-build-guide/prompts/farming/02-structure.txt",
+      "bytes": 5184,
+      "sha256": "e06b450e85d3b5ca672426694bb82881aa16c3f207baa519fd75fb61f5248c31"
+    },
+    {
+      "path": "roblox-build-guide/prompts/farming/03-plot.txt",
+      "bytes": 4465,
+      "sha256": "fb86cdb484bd84909bdcaeaa3b68c98855588edc5dff14ea16f4ce039a680c35"
+    },
+    {
+      "path": "roblox-build-guide/prompts/farming/04-plant.txt",
+      "bytes": 4514,
+      "sha256": "bd22584e4c74fe213d6ce748865d684ed9fecb3d9f27b748a09087c8d0145903"
+    },
+    {
+      "path": "roblox-build-guide/prompts/farming/05-harvest.txt",
+      "bytes": 4360,
+      "sha256": "2a26b002b80cf7aee4a8891eb6fe3df0a73550167effec95b9b10822826b171c"
+    },
+    {
+      "path": "roblox-build-guide/prompts/farming/06-sell.txt",
+      "bytes": 4324,
+      "sha256": "e0470db0b8340860cfd07a5e3da56a2728a259a592a134cb6b48aa72ed0c7d3b"
+    },
+    {
+      "path": "roblox-build-guide/prompts/farming/07-hud.txt",
+      "bytes": 4290,
+      "sha256": "070b55476f0aa91660b760990f0dd07c549a771e67e8d1de3facc4677ed3d502"
+    },
+    {
+      "path": "roblox-build-guide/prompts/farming/08-save.txt",
+      "bytes": 6190,
+      "sha256": "8770310962a530b0b1c5bb0b1906571f1011dc49b37effc83b5b22bee89dc0c9"
+    },
+    {
+      "path": "roblox-build-guide/prompts/farming/09-test.txt",
+      "bytes": 5533,
+      "sha256": "45f5ef771d3366659f8e51ef15ed8a4385524ad070e65a9a3e200c2f2b70850b"
+    },
+    {
+      "path": "roblox-build-guide/prompts/fishing/01-scope.txt",
+      "bytes": 5125,
+      "sha256": "3b4ad9b1638f389d14d078ad730dee0060897619e6c29c6f9be3589f7f3c8c60"
+    },
+    {
+      "path": "roblox-build-guide/prompts/fishing/02-structure.txt",
+      "bytes": 5188,
+      "sha256": "34cf2ee79db07eec84c02a935ccd99aa2758bf61622b5b0f5d5d69f9a37f1a51"
+    },
+    {
+      "path": "roblox-build-guide/prompts/fishing/03-cast.txt",
+      "bytes": 4572,
+      "sha256": "b4d3e34dd2eb0e185eaf640e9a7840292b9cc0cb1aa70bfd77248c95e95592d2"
+    },
+    {
+      "path": "roblox-build-guide/prompts/fishing/04-reel.txt",
+      "bytes": 4683,
+      "sha256": "2d2ee9a37617faa8bfca9691c22834225066d4bb106f277714287656cdd5235d"
+    },
+    {
+      "path": "roblox-build-guide/prompts/fishing/05-catch.txt",
+      "bytes": 4532,
+      "sha256": "2426ff41ac328523aa3dfb158a0842c288a747f97f4d286b2bb74f8c266a3994"
+    },
+    {
+      "path": "roblox-build-guide/prompts/fishing/06-sell.txt",
+      "bytes": 4370,
+      "sha256": "2e00dfa7aa0edb5da293971a55600badb9747e417206d10c2420f02fc64372b8"
+    },
+    {
+      "path": "roblox-build-guide/prompts/fishing/07-hud.txt",
+      "bytes": 4408,
+      "sha256": "cb088fd5c2b0fe6c6860b4c4fc01dc09f98e096fb9eed3cb05ebacd01f8e7f77"
+    },
+    {
+      "path": "roblox-build-guide/prompts/fishing/08-save.txt",
+      "bytes": 6183,
+      "sha256": "bdbcfdada1fb545f7eb1703e5e868ef496d1728be0d9c4fa569a145e734f7ebd"
+    },
+    {
+      "path": "roblox-build-guide/prompts/fishing/09-test.txt",
+      "bytes": 5556,
+      "sha256": "433e0068ef74d91200f3d3a9591fce6dcffb75ca41dd14b940752661e5d17215"
+    },
+    {
+      "path": "roblox-build-guide/prompts/obby/01-scope.txt",
+      "bytes": 5074,
+      "sha256": "b8a3bbe9436763bda52646d5569807823d78b988d344c102367fdd0a152344f9"
+    },
+    {
+      "path": "roblox-build-guide/prompts/obby/02-structure.txt",
+      "bytes": 5157,
+      "sha256": "aece85e4bd5127d3eb23c7e633346388a356f67e21c8dc1bbdbb195075d24a67"
+    },
+    {
+      "path": "roblox-build-guide/prompts/obby/03-course.txt",
+      "bytes": 4428,
+      "sha256": "805090c724c38f77ef7e7abbd243943031a9b0268d6c61e70f677f98bed01f8b"
+    },
+    {
+      "path": "roblox-build-guide/prompts/obby/04-gates.txt",
+      "bytes": 4592,
+      "sha256": "bbafe8f2cf6b6d00b7142b2755c82ae75a1bdb770294abee78c09b417b2b24cc"
+    },
+    {
+      "path": "roblox-build-guide/prompts/obby/05-finish.txt",
+      "bytes": 4396,
+      "sha256": "b6ccb5877c67b4c8f963e5a281d43f6c0577238614130e8c17f2dda9d7abc63b"
+    },
+    {
+      "path": "roblox-build-guide/prompts/obby/06-hud.txt",
+      "bytes": 4346,
+      "sha256": "234c03d9868e9cc013d8efc586027ee4c1b0bc4cd168c8b12cee6204af221b02"
+    },
+    {
+      "path": "roblox-build-guide/prompts/obby/07-save.txt",
+      "bytes": 6167,
+      "sha256": "563484e2c26135c30f26704b4691009b99f6f04523307ef7e0d25835a42a7bc7"
+    },
+    {
+      "path": "roblox-build-guide/prompts/obby/08-test.txt",
+      "bytes": 5524,
+      "sha256": "791d8fc92ba16855b22682f7fecadecce8d1e0df5e94babc304ed008363e0044"
+    },
+    {
+      "path": "roblox-build-guide/prompts/petcollect/01-scope.txt",
+      "bytes": 5134,
+      "sha256": "1323b67f847c7ebe112be9a9cfb983061c7d15786ff7e9b2298d9c4c1c40ffa6"
+    },
+    {
+      "path": "roblox-build-guide/prompts/petcollect/02-structure.txt",
+      "bytes": 5188,
+      "sha256": "0e343b0b327021701376ee8b5674235f80b973f1c064c6ba4e2dace304406e0c"
+    },
+    {
+      "path": "roblox-build-guide/prompts/petcollect/03-ownership.txt",
+      "bytes": 5082,
+      "sha256": "baee8c88c6bf96a8d42067e63c2d6fc7d21a214c995b9aa14f83fa9b5f4095e0"
+    },
+    {
+      "path": "roblox-build-guide/prompts/petcollect/04-follow.txt",
+      "bytes": 5424,
+      "sha256": "a8921b3191bbc3f19b5c2e3a8ebfc1979008867c68566b0c6e1f73a2946f5ca8"
+    },
+    {
+      "path": "roblox-build-guide/prompts/petcollect/05-targets.txt",
+      "bytes": 4665,
+      "sha256": "9357ef1bc0ae0c3c95d1aa32f8b8ffcf2c73093af2bebc853d511ed8d91d2a21"
+    },
+    {
+      "path": "roblox-build-guide/prompts/petcollect/06-eggs.txt",
+      "bytes": 4459,
+      "sha256": "16140ba182bd909ce2f9b7554693bc2d672133b62eb7d19135a0268e97a020cb"
+    },
+    {
+      "path": "roblox-build-guide/prompts/petcollect/07-zones-ui.txt",
+      "bytes": 4495,
+      "sha256": "53876a733c791b5d94c39adc0de55d4fe60e4d486e098b8bb2987701fcb258eb"
+    },
+    {
+      "path": "roblox-build-guide/prompts/petcollect/08-save.txt",
+      "bytes": 6202,
+      "sha256": "62a13b8b07cc58302358b14217e1cd0e67f1da7592a678633bc244cbef48971a"
+    },
+    {
+      "path": "roblox-build-guide/prompts/petcollect/09-test.txt",
+      "bytes": 5587,
+      "sha256": "b1cb5c997228348bbacb519d79389ed5b3123c634e16e457195d2274210d8c5a"
+    },
+    {
+      "path": "roblox-build-guide/prompts/pets/01-scope.txt",
+      "bytes": 5134,
+      "sha256": "1effe14401abf5628938fb545c5e75378503fd8bf3fb288b8e5e1fe9bbff4a0f"
+    },
+    {
+      "path": "roblox-build-guide/prompts/pets/02-structure.txt",
+      "bytes": 5212,
+      "sha256": "33ba50857343466fe707f418084cc19118eb73bd9e7a4b63481e544aab86d436"
+    },
+    {
+      "path": "roblox-build-guide/prompts/pets/03-ownership.txt",
+      "bytes": 5062,
+      "sha256": "d61c93faf1a679075c89e08c8bf2f48d3dba433cdba37576a434e847dd65427a"
+    },
+    {
+      "path": "roblox-build-guide/prompts/pets/04-follow.txt",
+      "bytes": 5413,
+      "sha256": "1abeb72162747b5c21731c6841edee638e8814a96b42c8f1d746c743f6e8a64b"
+    },
+    {
+      "path": "roblox-build-guide/prompts/pets/05-care.txt",
+      "bytes": 5103,
+      "sha256": "6a8165747e459536e088ddaa2fe307f27dbb2c95b671b8a17470b0a887205b10"
+    },
+    {
+      "path": "roblox-build-guide/prompts/pets/06-growth.txt",
+      "bytes": 4863,
+      "sha256": "4f35053bcdd9cc54fcee6228b22bea287b4ce9730bdfbf57c3309105efe7c08e"
+    },
+    {
+      "path": "roblox-build-guide/prompts/pets/07-hud.txt",
+      "bytes": 4923,
+      "sha256": "7beb310f65e45eb2813bee852bf05030ec60cd3618d3a1ce6901e8ad50db3674"
+    },
+    {
+      "path": "roblox-build-guide/prompts/pets/08-save.txt",
+      "bytes": 6179,
+      "sha256": "41ef882e37929e720c6f0af09cc66d7a55686cc5c1b3d60e9a5841cce2c780a1"
+    },
+    {
+      "path": "roblox-build-guide/prompts/pets/09-test.txt",
+      "bytes": 5609,
+      "sha256": "adb614a1565643f0501d46e1b4ec569cd8a4574e91bb80398c0b404a50776b40"
+    },
+    {
+      "path": "roblox-build-guide/prompts/round/01-scope.txt",
+      "bytes": 5171,
+      "sha256": "820168d0e76f72ca846ec0c7b17890412fbb58c95d8761826185a0e976beacf5"
+    },
+    {
+      "path": "roblox-build-guide/prompts/round/02-structure.txt",
+      "bytes": 5219,
+      "sha256": "64e1ec5dae6855ab1416507fe5d18a2f9d3615074b84911dd2ac5cd3627544ad"
+    },
+    {
+      "path": "roblox-build-guide/prompts/round/03-rounds.txt",
+      "bytes": 4682,
+      "sha256": "5de5094c20a79c8a4b49340392aa8e8f9926435e65f752f44de6e57a41f0a8a2"
+    },
+    {
+      "path": "roblox-build-guide/prompts/round/04-roles.txt",
+      "bytes": 4719,
+      "sha256": "d2b18e506329c3221cdf8585480d12cb8a22dcd6cf702fe16be318f8fe0d0cba"
+    },
+    {
+      "path": "roblox-build-guide/prompts/round/05-actions.txt",
+      "bytes": 4857,
+      "sha256": "eaf046e5abf1db2a8aad4d9ffa6acfc836a53add0f6b6a971a80debbc4d442e1"
+    },
+    {
+      "path": "roblox-build-guide/prompts/round/06-results.txt",
+      "bytes": 4806,
+      "sha256": "f32db43a79310f6985382aaed2df3f28cf08cb12002d4314f7a21a409515aeea"
+    },
+    {
+      "path": "roblox-build-guide/prompts/round/07-hud.txt",
+      "bytes": 4672,
+      "sha256": "edb815c428616a70f828393b851f69c2dc6f731739e4ad40be50b416a463a308"
+    },
+    {
+      "path": "roblox-build-guide/prompts/round/08-save.txt",
+      "bytes": 6250,
+      "sha256": "4aa64a7ce028a8c2a0b69ec1d8b2c2eedcda903b7cc49cc5439a0d5b4b50b971"
+    },
+    {
+      "path": "roblox-build-guide/prompts/round/09-test.txt",
+      "bytes": 5601,
+      "sha256": "d108b04590062bc8033cba818da37f5c6933b1142b51d41fb3ffbac315316628"
+    },
+    {
+      "path": "roblox-build-guide/prompts/rpg/01-scope.txt",
+      "bytes": 5159,
+      "sha256": "6bbdfff04290f1615904c475b16427ac6e8acfe769d3de9c480bdf99b42e04cd"
+    },
+    {
+      "path": "roblox-build-guide/prompts/rpg/02-structure.txt",
+      "bytes": 5248,
+      "sha256": "48efed7f57d27e3c524c4c64600c67f1ef52567b0e6dd9cf815d4fbdc45e0ed3"
+    },
+    {
+      "path": "roblox-build-guide/prompts/rpg/03-enemies.txt",
+      "bytes": 4750,
+      "sha256": "63c5dcd7d3d2bddbb83cb431cb76041889c6de14ae00be3dab0c37a4e2d98a44"
+    },
+    {
+      "path": "roblox-build-guide/prompts/rpg/04-combat.txt",
+      "bytes": 5042,
+      "sha256": "90439ca294bc9e17988458a083c5ab9245c60263686300ca96aa0d49e60b96bd"
+    },
+    {
+      "path": "roblox-build-guide/prompts/rpg/05-progress.txt",
+      "bytes": 4919,
+      "sha256": "053b7598b4ccea0b842bc3389b5215b821f41a4c5806fdcaf58d92e86f264491"
+    },
+    {
+      "path": "roblox-build-guide/prompts/rpg/06-quest.txt",
+      "bytes": 4702,
+      "sha256": "548cca79539acdd5ce60f1f07a1466170456c53174ea707f73708887fb1b361d"
+    },
+    {
+      "path": "roblox-build-guide/prompts/rpg/07-hud.txt",
+      "bytes": 4616,
+      "sha256": "fd917f9d726d7cb01c27a192fd25ea7276672a747b13ed15ef23eca2a885e9bd"
+    },
+    {
+      "path": "roblox-build-guide/prompts/rpg/08-save.txt",
+      "bytes": 6262,
+      "sha256": "8531863de792edd77d191d23f224c5c103489b3a6f3d7c8bec2ac2a788560347"
+    },
+    {
+      "path": "roblox-build-guide/prompts/rpg/09-test.txt",
+      "bytes": 5629,
+      "sha256": "8e3055d4d5a645c3c5f4a234273913e4691fc071034786434485335e15cfab32"
+    },
+    {
+      "path": "roblox-build-guide/prompts/shooter/01-scope.txt",
+      "bytes": 5089,
+      "sha256": "6530fa267da8693f3f3003adc37bd146ef4a4046e8d93d1b1bc08970fcf30578"
+    },
+    {
+      "path": "roblox-build-guide/prompts/shooter/02-structure.txt",
+      "bytes": 5141,
+      "sha256": "5c25504a2ca50f8335e514adf2ada419974aa2eac0af1e44f6e8c46d8cf4bc28"
+    },
+    {
+      "path": "roblox-build-guide/prompts/shooter/03-loadout.txt",
+      "bytes": 4459,
+      "sha256": "f64195838758adbd31bae905dd32978a7f52d1b09248eabec095de6d54603715"
+    },
+    {
+      "path": "roblox-build-guide/prompts/shooter/04-shots.txt",
+      "bytes": 4533,
+      "sha256": "90619fc5f21fc0e5b8a27d5486c8527793fdb462fba002ae513333d374a8fb59"
+    },
+    {
+      "path": "roblox-build-guide/prompts/shooter/05-damage.txt",
+      "bytes": 4358,
+      "sha256": "2516bee4eb8376104a9ffe71ebff9e9883d511539b5c20c5862fa14c1ca7d5da"
+    },
+    {
+      "path": "roblox-build-guide/prompts/shooter/06-results.txt",
+      "bytes": 4348,
+      "sha256": "d164ba6e2c7d4203acd6ca840bd002366dd71ada227c07e5184f718a7f13c885"
+    },
+    {
+      "path": "roblox-build-guide/prompts/shooter/07-hud.txt",
+      "bytes": 4314,
+      "sha256": "708a1d1d4d4df2bc28734d1c36ec931fdf613a1c3a8155cf90268039d7aa0301"
+    },
+    {
+      "path": "roblox-build-guide/prompts/shooter/08-save.txt",
+      "bytes": 6154,
+      "sha256": "4988aafefeb67cfcee4bba7578c4fe1d1cb9fc35eea98bb3f4facacb83bf6c8e"
+    },
+    {
+      "path": "roblox-build-guide/prompts/shooter/09-test.txt",
+      "bytes": 5504,
+      "sha256": "53f63e28caf6687dcb740fa1133ac2445d1bac08bf84e5383233973cc1dbcf11"
+    },
+    {
+      "path": "roblox-build-guide/prompts/survival/01-scope.txt",
+      "bytes": 5207,
+      "sha256": "779d30dc1bc5130947c252c79297d756acaf24110a68721ee5463b8fed219442"
+    },
+    {
+      "path": "roblox-build-guide/prompts/survival/02-structure.txt",
+      "bytes": 5300,
+      "sha256": "18e4522c160907fb4e6df6c679b907d7a8e4a97c21a9fb07572753d15f3fe398"
+    },
+    {
+      "path": "roblox-build-guide/prompts/survival/03-clock.txt",
+      "bytes": 4793,
+      "sha256": "54747ee0ca4845e1227a4e4ed9a41a7799c49d4197561de820841549dec8e107"
+    },
+    {
+      "path": "roblox-build-guide/prompts/survival/04-gather.txt",
+      "bytes": 4790,
+      "sha256": "9711c858f2b9c9c030ac25b1e0b7c5d6396fd17817baf861c2dec6cb965fb8b6"
+    },
+    {
+      "path": "roblox-build-guide/prompts/survival/05-camp.txt",
+      "bytes": 5034,
+      "sha256": "2a4981ce241e322f7aef13549ee01c9b0be93f7f5ef89d799c743fa7151c780e"
+    },
+    {
+      "path": "roblox-build-guide/prompts/survival/06-enemy.txt",
+      "bytes": 4882,
+      "sha256": "1cb3b0e4dbb2c0a849dac861dca3bc99bb9797ce7f6fa4d0ad57794696d310b3"
+    },
+    {
+      "path": "roblox-build-guide/prompts/survival/07-hud.txt",
+      "bytes": 4673,
+      "sha256": "b671f792c75484bb7b58fe1d6f2c1eef207b7cbcaf6c95f1b8e0c1cef56398a8"
+    },
+    {
+      "path": "roblox-build-guide/prompts/survival/08-finish.txt",
+      "bytes": 4722,
+      "sha256": "c1b7bf04b96ece5611fe4eaa9827f4da250ddb3eb0474dfc659dd75c58563467"
+    },
+    {
+      "path": "roblox-build-guide/prompts/survival/09-test.txt",
+      "bytes": 5650,
+      "sha256": "885bf412dac61a1ca572821730d804ed6b391a37b65be0891e8d6059a30f1c45"
+    },
+    {
+      "path": "roblox-build-guide/prompts/tower/01-scope.txt",
+      "bytes": 5088,
+      "sha256": "eae51399aa528017c3db7636494463eb9aac437a5236ff9ef4bcdd25c5850643"
+    },
+    {
+      "path": "roblox-build-guide/prompts/tower/02-structure.txt",
+      "bytes": 5211,
+      "sha256": "6c1e189cbe945db0d280f8e39c2a2ceaa617773e5ef5f520ab85b4c169c3d3a5"
+    },
+    {
+      "path": "roblox-build-guide/prompts/tower/03-path.txt",
+      "bytes": 4423,
+      "sha256": "d9b63cde61f9d0511296c4182e239a54d40f882c0d129aab5d6bb02c810d48f4"
+    },
+    {
+      "path": "roblox-build-guide/prompts/tower/04-placement.txt",
+      "bytes": 4495,
+      "sha256": "4932fbb296f79eb6d8ce5a101ccef5a70b1e0c4e65e5b9b24e2ffc5c77d245d1"
+    },
+    {
+      "path": "roblox-build-guide/prompts/tower/05-attack.txt",
+      "bytes": 4504,
+      "sha256": "def8505023600bd3222e63cc757c9f929eaf6dd6dcacd178fe5072dac983e661"
+    },
+    {
+      "path": "roblox-build-guide/prompts/tower/06-waves.txt",
+      "bytes": 4514,
+      "sha256": "e4b7843bc45def8d608b78e25ddb59e9a50c0b4f9de01e5693bed6f9e6aa0f68"
+    },
+    {
+      "path": "roblox-build-guide/prompts/tower/07-upgrade-ui.txt",
+      "bytes": 4511,
+      "sha256": "188402419f56cde4385ac8f2784f42e94f1abf7a92509952abbd26d7eea76933"
+    },
+    {
+      "path": "roblox-build-guide/prompts/tower/08-save.txt",
+      "bytes": 6175,
+      "sha256": "f16228d1dca6a5f1cb13579f278bcc81f798cda755a561c27641fd36efdc4ce2"
+    },
+    {
+      "path": "roblox-build-guide/prompts/tower/09-test.txt",
+      "bytes": 5560,
+      "sha256": "de64f48ce246cd24822bcf7d058ccdc238c28f5c70b661fe83c1fd4a6903d861"
+    },
+    {
+      "path": "roblox-build-guide/README.md",
+      "bytes": 9381,
+      "sha256": "10e430331686fc164c1b639c2f5b3e8df20d1c29c87c02163efbee4b3be5bfc7"
+    },
+    {
+      "path": "roblox-build-guide/response-text.js",
+      "bytes": 1144,
+      "sha256": "18a80e8fd054c67802957c26dba2e222f4ab4ba2c0522398d54b82b06a6fe359"
+    },
+    {
+      "path": "roblox-build-guide/response_text.py",
+      "bytes": 1509,
+      "sha256": "8178191e3ea578d9bc108dded58a3193936018dfe49cbb0c96a30ff06264bd46"
+    },
+    {
+      "path": "roblox-build-guide/rule_support/curriculum.py",
+      "bytes": 7784,
+      "sha256": "486c8b2c4f6d7eb5c2f462a8cb64da1fb7eee96f963c3021e3a189b770681f7d"
+    },
+    {
+      "path": "roblox-build-guide/rule_support/data/rules.json",
+      "bytes": 11066,
+      "sha256": "1dd4ecb3264c317d764be11bb7bfc112c0746e5c7fa1cc4a2c76767ff533c1b9"
+    },
+    {
+      "path": "roblox-build-guide/rule_support/interpreter.py",
+      "bytes": 4714,
+      "sha256": "19eb4f8cfd8284c35270ae18ba20fbfc1edea67127385c320a95f6446afc3e92"
+    },
+    {
+      "path": "roblox-build-guide/screenshots/v06/01-conversation.jpg",
+      "bytes": 77929,
+      "sha256": "67cb589e926f5d7f3002de400730b92131a2ea94d86836d99dc758643f026ce5"
+    },
+    {
+      "path": "roblox-build-guide/screenshots/v06/02-home.jpg",
+      "bytes": 96335,
+      "sha256": "b2a8e675427c3f4114c6810089fab5b86794f6dd4ffcc3be5c2f00b1db647971"
+    },
+    {
+      "path": "roblox-build-guide/screenshots/v06/03-stage-prompt.jpg",
+      "bytes": 67461,
+      "sha256": "8012bcf9c10e4d168b30edebf9612010d2b2099b383664852828b7ff596697a9"
+    },
+    {
+      "path": "roblox-build-guide/screenshots/v08/01-integrated-rules.jpg",
+      "bytes": 80272,
+      "sha256": "70257296b54bfa068a2c74ef3a2428f2c02b463af5f37748b959967c6cef3409"
+    },
+    {
+      "path": "roblox-build-guide/serve.py",
+      "bytes": 893,
+      "sha256": "a3d754a81566c515fc78c0eccb466b8adcfea0fa078cb8d904bd037795cbffba"
+    },
+    {
+      "path": "roblox-build-guide/START_APP.cmd",
+      "bytes": 101,
+      "sha256": "b69b26965eb00bdce7104ebf2098aac712ac1ee6ebfc08c1c58fac52fb0bf99f"
+    },
+    {
+      "path": "roblox-build-guide/START_GUIDE.cmd",
+      "bytes": 37,
+      "sha256": "c369a077a253e26e89b85071fb50bb426ab159e49027572d5f1f18497386f266"
+    },
+    {
+      "path": "roblox-build-guide/style.css",
+      "bytes": 23631,
+      "sha256": "92a7f4f57c97069b9f63bc0fab8f8471cd2b3d4a3e0356e4b55e1583fca9dff7"
+    },
+    {
+      "path": "roblox-build-guide/template.html",
+      "bytes": 8553,
+      "sha256": "f9c8cb7801d1a199a1d1aa330af930aae662e7f02bc8c182225ac283a870d1f8"
+    },
+    {
+      "path": "roblox-build-guide/test_chat.cjs",
+      "bytes": 5415,
+      "sha256": "e294015d9ebd48f385a4dcf0006d7b9f7a02e5113043f58f908e06ddc6d71286"
+    },
+    {
+      "path": "roblox-build-guide/test_director.py",
+      "bytes": 9941,
+      "sha256": "e91640a9ec0e7b1743f39dbf7d689b2f871d9f31a0de69b07befb16e3670280b"
+    },
+    {
+      "path": "roblox-build-guide/test_guide.cjs",
+      "bytes": 4562,
+      "sha256": "577778cffb88a87632f3f23fe2a9ee36bab39ff7f2e57d5c06178abb6df26414"
+    },
+    {
+      "path": "roblox-build-guide/test_response_text.cjs",
+      "bytes": 771,
+      "sha256": "925e35bbd010590a682731a21a5f774c2c6dc51d36d5fcbbbd546dd8e1002f35"
+    },
+    {
+      "path": "roblox-build-guide/test_response_text.py",
+      "bytes": 891,
+      "sha256": "ab8ba94a8a4acc518118ae714bacc9c7bc8a3b1d3b5fd98839c67c9136e3db50"
+    },
+    {
+      "path": "roblox-build-guide/test_rule_integration.py",
+      "bytes": 2356,
+      "sha256": "ea2f3da486db45b748d69c980a0f1880993102ddea1a24a693ba81c76e53fca7"
+    },
+    {
+      "path": "roblox-build-guide/test_ui_contract.py",
+      "bytes": 1688,
+      "sha256": "966e204e85bdd098fcb08c53d396dd8fa4c7847a8f8e39e5c42b0537fa8d7e0a"
+    },
+    {
+      "path": "roblox-build-guide/UPDATE_TRENDS.cmd",
+      "bytes": 347,
+      "sha256": "2626352fe1236dfdffd5ca7267488a16cd8072e33bc41a9fc3c28474d8f591e1"
+    },
+    {
+      "path": "RUN_CHECKS.cmd",
+      "bytes": 64,
+      "sha256": "489e8e51508503090ed9ddbcbf996af28387597f5d6056cb05248bf500b6dee8"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 899,
+      "sha256": "cbe736d036cc458b1590cc334a9dc5268098511bc72738cce8eb9db96d9734a7"
+    }
+  ],
+  "validation": {
+    "cpu_contract_tests_passed": 63,
+    "live_gpu_inference_in_this_export": false,
+    "training_review_hashes_verified": true,
+    "credential_pattern_scan_matches": 0,
+    "school_endpoint_pattern_scan_matches": 0,
+    "not_a_comprehensive_secret_detector": true
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "tested_utc": "2026-11-24T07:25:03.559885+00:00",
+  "scope": "Actual local inference and response content review; no Studio execution or measured retention.",
+  "cases": [
+    {
+      "case": "critique",
+      "request": {
+        "question": "펫과 함께 몬스터를 잡는 게임을 만들고 싶어. 코어 루프를 제안하고 초반 지루함과 재화 인플레이션을 비평해 줘.",
+        "guide_id": "petcollect",
+        "reference_place_ids": [
+          8737899170
+        ],
+        "history": [
+          {
+            "role": "user",
+            "content": "펫과 함께 몬스터를 잡는 게임을 만들고 싶어. 코어 루프를 제안하고 초반 지루함과 재화 인플레이션을 비평해 줘."
+          },
+          {
+            "role": "assistant",
+            "content": "[코어 루프]\n1. 사용자가 펫을 선택하고, 해당 펫이 몬스터를 잡는 방식으로 게임을 시작합니다.\n\n[위험 1]\n1. 펫이 자동으로 몬스터를 잡아서 플레이어가 기다리지 않게 할 경우, 플레이어가 몬스터를 잡는 방법을 명확히 알려주어야 합니다. 예를 들어, 몬스터의 위치를 표시하거나, 펫이 몬스터를 잡을 때마다 몬스터의 상태를 업데이트해야 합니다.\n\n[위험 2]\n1. 몬스터의 보상이 플레이어의 코인과 경험치를 크게 증가시키는 경우, 플레이어가 코인과 경험치를 얼마나 많이 얻을지 계산하는 기능을 추가해야 합니다. 또한, 플레이어가 코인과 경험치를 얼마나 많이 소비할지 계산하는 기능도 추가해야 합니다.\n\n[첫 버전]\n1. 게임의 첫 버전에는 펫이 몬스터를 잡는 방식과 몬스터의 상태를 표시하는 기능만 포함되어 있습니다.\n\n2. 게임의 첫 버전에는 코인과 경험치를 얻는 기능도 포함되어 있습니다. 하지만, 코인과 경험치의 양은 몬스터의 크기와 종류에 따라 달라질 수 있습니다.\n\n3. 게임의 첫 버전에는 몬스터의 보상이 플레이어의 코인과 경험치를 크게 증가시키는 경우, 플레이어가 코인과 경험치를 얼마나 많이 얻을지 계산하는 기능도 포함되어 있습니다."
+          },
+          {
+            "role": "user",
+            "content": "이 게임의 첫 5분 몰입 장치를 구체적으로 제안하고 실제로 확인할 방법을 알려줘."
+          },
+          {
+            "role": "assistant",
+            "content": "[첫 5분 몇 가지 몰입 장치를 제안하고 실제 확인할 방법을 알려주세요.]\n\n1. **Pet Selection and Initial Exploration:**\n   - **Action:** Allow players to select their pet from a variety of options, each with unique abilities and appearances.\n   - **Feedback:** Display the pet's stats (e.g., health, attack, defense) and let players see how it interacts with the environment.\n   - **Observation Method:** Record player interactions with pets and their initial exploration patterns.\n\n2. **Initial Game Mechanics:**\n   - **Action:** Implement basic game mechanics such as pet movement, interaction with objects, and basic combat.\n   - **Feedback:** Monitor how players navigate the game world and interact with objects.\n   - **Observation Method:** Track player movements, interactions, and any immediate challenges they face.\n\n3. **Immediate Rewards and Feedback:**\n   - **Action:** Provide immediate rewards for successful actions, such as coins or experience points.\n   - **Feedback:** Measure the impact of these rewards on player engagement and satisfaction.\n   - **Observation Method:** Collect data on player behavior after receiving rewards and observe changes in player motivation.\n\n4. **Visual Feedback and Progression:**\n "
+          },
+          {
+            "role": "user",
+            "content": "이 게임에 맞는 게임패스 2개를 제안해 줘. 무료 이용자의 진행에 주는 영향과 제안할 시점도 설명해 줘."
+          },
+          {
+            "role": "assistant",
+            "content": "1. **Pet Appearance Enhancer Pass**\n   - **상품/구매 종류:** 게임패스\n   - **가치:** 펫의 외형을 더욱 아름답게 만들 수 있다. 특히 펫의 머리, 몸, 발 등 다양한 부분을 커스텀할 수 있어 더욱 개인화된 경험을 제공한다.\n   - **노출 시점:** 게임 시작 시나 유료 이용자들이 펫을 처음 사용할 때\n   - **무료 이용자 영향:** 펫의 외형을 변경하면 유료 이용자들이 펫을 더 좋아하게 되며, 이를 통해 게임의 재미를 높이고 유료 이용자를 확보할 수 있다.\n   - **테스트:** 유료 이용자와 무료 이용자의 펫 외형 변경 전후의 게임 진행을 비교해 본다. 특히 펫의 공격력, 경험치, 지역 획득량 등을 확인한다.\n\n2. **Pet Name Tag Enhancer Pass**\n   - **상품/구매 종류:** 게임패스\n   - **가치:** 펫의 이름표를 더욱 아름답게 만들 수 있다. 이름표에는 펫의 특징, 이름, 그리고 게임의 특징을 포함시킬 수 있어 펫의 특성을 더욱 강조할 수 있다.\n   - **노출 시점:** 게임 시작 시나 유료 이용자들이 펫을 처음 사용할 때\n   - **무료 이용자 영향:** 펫의 이름표를 변경하면 유료 이용자들이 펫을 더 좋아하게 되며, 이를 통해 게임의 재미를 높이고 유료 이용자를 확보할 수 있다.\n   - **테스트:** 유료 이용자와 무료 이용자의 펫 이름표 변경 전후의 게임 진행을 비교해 본다. 특히 펫의 공격력, 경험치, 지역 획득량 등을 확인한다.\n\n이 두 패스는 유료 이용자와 무료 이용자 모두에게 게임의 재미를 높이고, 게임의 성공을 증진시키는 데 도움이 될 것으로 예상됩니다."
+          },
+          {
+            "role": "user",
+            "content": "펫 소유 목록을 서버 테이블로 만들고 자기 소유 petId만 장착할 수 있는 RemoteEvent 처리 코드를 작성해 줘. ServerScriptService의 Script 하나로 테스트 가능하게 해 줘."
+          },
+          {
+            "role": "assistant",
+            "content": "## 펫 소유권·장착 코드 초안\nServerScriptService에 Script 하나로 배치하세요. 아래 코드는 LLM 초안이며, 이어지는 적용·테스트 방법은 사전 작성한 참고 안내입니다. 저장·외형·전투는 포함하지 않습니다.\n\n```lua\n-- ServerScriptService/PetEquipServer (Script)\nlocal Players = game:GetService(\"Players\")\nlocal ReplicatedStorage = game:GetService(\"ReplicatedStorage\")\nlocal remote = Instance.new(\"RemoteEvent\")\nremote.Name = \"EquipPetRequest\"\nremote.Parent = ReplicatedStorage\n\n-- 서버 테이블 생성\nlocal petDatabase = {}\nlocal lastRequest = {}\n\n-- 서버 메모리 소유권 및 장착 상태만 관리\nlocal function setup(player)\n    local petId = tostring(player.UserId) .. \":starter\"\n    petDatabase[player] = {owned = {[petId] = true}}\nend\n\nPlayers.PlayerAdded:Connect(setup)\nfor _, player in Players:GetPlayers() do setup(player) end\n\nPlayers.PlayerRemoving:Connect(function(player)\n    petDatabase[player] = nil\n    lastRequest[player] = nil\nend)\n\nremote.OnServerEvent:Connect(function(player, petId)\n    if typeof(petId) ~= \"string\" or #petId > 80 then return end\n    local profile = petDatabase[player]\n    if not profile or not profile.owned[petId] then return end\n    local now = os.clock()\n    if now - (lastRequest[player] or -math.huge) < 0.3 then return end\n    lastRequest[player] = now\n    profile.equ"
+          }
+        ]
+      },
+      "response": {
+        "answer": "[코어 루프]\n1. 사용자가 펫을 선택하고, 해당 펫이 몬스터를 잡는 방식으로 게임을 시작합니다.\n\n[위험 1]\n1. 펫이 자동으로 몬스터를 잡아서 플레이어가 기다리지 않게 할 경우, 플레이어가 몬스터를 잡는 방법을 명확히 알려주어야 합니다. 예를 들어, 몬스터의 위치를 표시하거나, 펫이 몬스터를 잡을 때마다 몬스터의 상태를 업데이트해야 합니다.\n\n[위험 2]\n1. 몬스터의 보상이 플레이어의 코인과 경험치를 크게 증가시키는 경우, 플레이어가 코인과 경험치를 얼마나 많이 얻을지 계산하는 기능을 추가해야 합니다. 또한, 플레이어가 코인과 경험치를 얼마나 많이 소비할지 계산하는 기능도 추가해야 합니다.\n\n[첫 버전]\n1. 게임의 첫 버전에는 펫이 몬스터를 잡는 방식과 몬스터의 상태를 표시하는 기능만 포함되어 있습니다.\n\n2. 게임의 첫 버전에는 코인과 경험치를 얻는 기능도 포함되어 있습니다. 하지만, 코인과 경험치의 양은 몬스터의 크기와 종류에 따라 달라질 수 있습니다.\n\n3. 게임의 첫 버전에는 몬스터의 보상이 플레이어의 코인과 경험치를 크게 증가시키는 경우, 플레이어가 코인과 경험치를 얼마나 많이 얻을지 계산하는 기능도 포함되어 있습니다.",
+        "source": "local_llm_generation",
+        "discarded_draft_flags": [],
+        "intent": "critique",
+        "guide_id": "petcollect",
+        "reference_place_ids": [
+          8737899170
+        ],
+        "sources": [
+          {
+            "title": "🦃 [TURKEY] Pet Simulator 99! 🍁",
+            "url": "https://www.roblox.com/games/8737899170",
+            "kind": "game",
+            "playing": 37158,
+            "observed_utc": "2026-11-24T06:46:04.947563+00:00"
+          }
+        ],
+        "checks": {
+          "truncated": false,
+          "unclosed_code_fence": false,
+          "code_block_present": false,
+          "code_request_without_code": false,
+          "review_flags": [],
+          "studio_execution": "not_verified",
+          "analysis_validity": "not_measured"
+        },
+        "usage": {
+          "prompt_tokens": 874,
+          "completion_tokens": 411,
+          "total_tokens": 1285
+        },
+        "seconds": 3.2,
+        "finish_reason": "stop",
+        "context_compacted": false,
+        "mode": "base",
+        "generated_utc": "2026-11-24T07:24:47.415627+00:00"
+      },
+      "real_local_model": true
+    },
+    {
+      "case": "trend",
+      "request": {
+        "question": "이 게임의 첫 5분 몰입 장치를 구체적으로 제안하고 실제로 확인할 방법을 알려줘.",
+        "guide_id": "petcollect",
+        "reference_place_ids": [
+          8737899170
+        ],
+        "history": [
+          {
+            "role": "user",
+            "content": "펫과 함께 몬스터를 잡는 게임을 만들고 싶어. 코어 루프를 제안하고 초반 지루함과 재화 인플레이션을 비평해 줘."
+          },
+          {
+            "role": "assistant",
+            "content": "[코어 루프]\n1. 사용자가 펫을 선택하고, 해당 펫이 몬스터를 잡는 방식으로 게임을 시작합니다.\n\n[위험 1]\n1. 펫이 자동으로 몬스터를 잡아서 플레이어가 기다리지 않게 할 경우, 플레이어가 몬스터를 잡는 방법을 명확히 알려주어야 합니다. 예를 들어, 몬스터의 위치를 표시하거나, 펫이 몬스터를 잡을 때마다 몬스터의 상태를 업데이트해야 합니다.\n\n[위험 2]\n1. 몬스터의 보상이 플레이어의 코인과 경험치를 크게 증가시키는 경우, 플레이어가 코인과 경험치를 얼마나 많이 얻을지 계산하는 기능을 추가해야 합니다. 또한, 플레이어가 코인과 경험치를 얼마나 많이 소비할지 계산하는 기능도 추가해야 합니다.\n\n[첫 버전]\n1. 게임의 첫 버전에는 펫이 몬스터를 잡는 방식과 몬스터의 상태를 표시하는 기능만 포함되어 있습니다.\n\n2. 게임의 첫 버전에는 코인과 경험치를 얻는 기능도 포함되어 있습니다. 하지만, 코인과 경험치의 양은 몬스터의 크기와 종류에 따라 달라질 수 있습니다.\n\n3. 게임의 첫 버전에는 몬스터의 보상이 플레이어의 코인과 경험치를 크게 증가시키는 경우, 플레이어가 코인과 경험치를 얼마나 많이 얻을지 계산하는 기능도 포함되어 있습니다."
+          },
+          {
+            "role": "user",
+            "content": "이 게임의 첫 5분 몰입 장치를 구체적으로 제안하고 실제로 확인할 방법을 알려줘."
+          },
+          {
+            "role": "assistant",
+            "content": "[첫 5분 몇 가지 몰입 장치를 제안하고 실제 확인할 방법을 알려주세요.]\n\n1. **Pet Selection and Initial Exploration:**\n   - **Action:** Allow players to select their pet from a variety of options, each with unique abilities and appearances.\n   - **Feedback:** Display the pet's stats (e.g., health, attack, defense) and let players see how it interacts with the environment.\n   - **Observation Method:** Record player interactions with pets and their initial exploration patterns.\n\n2. **Initial Game Mechanics:**\n   - **Action:** Implement basic game mechanics such as pet movement, interaction with objects, and basic combat.\n   - **Feedback:** Monitor how players navigate the game world and interact with objects.\n   - **Observation Method:** Track player movements, interactions, and any immediate challenges they face.\n\n3. **Immediate Rewards and Feedback:**\n   - **Action:** Provide immediate rewards for successful actions, such as coins or experience points.\n   - **Feedback:** Measure the impact of these rewards on player engagement and satisfaction.\n   - **Observation Method:** Collect data on player behavior after receiving rewards and observe changes in player motivation.\n\n4. **Visual Feedback and Progression:**\n "
+          },
+          {
+            "role": "user",
+            "content": "이 게임에 맞는 게임패스 2개를 제안해 줘. 무료 이용자의 진행에 주는 영향과 제안할 시점도 설명해 줘."
+          },
+          {
+            "role": "assistant",
+            "content": "1. **Pet Appearance Enhancer Pass**\n   - **상품/구매 종류:** 게임패스\n   - **가치:** 펫의 외형을 더욱 아름답게 만들 수 있다. 특히 펫의 머리, 몸, 발 등 다양한 부분을 커스텀할 수 있어 더욱 개인화된 경험을 제공한다.\n   - **노출 시점:** 게임 시작 시나 유료 이용자들이 펫을 처음 사용할 때\n   - **무료 이용자 영향:** 펫의 외형을 변경하면 유료 이용자들이 펫을 더 좋아하게 되며, 이를 통해 게임의 재미를 높이고 유료 이용자를 확보할 수 있다.\n   - **테스트:** 유료 이용자와 무료 이용자의 펫 외형 변경 전후의 게임 진행을 비교해 본다. 특히 펫의 공격력, 경험치, 지역 획득량 등을 확인한다.\n\n2. **Pet Name Tag Enhancer Pass**\n   - **상품/구매 종류:** 게임패스\n   - **가치:** 펫의 이름표를 더욱 아름답게 만들 수 있다. 이름표에는 펫의 특징, 이름, 그리고 게임의 특징을 포함시킬 수 있어 펫의 특성을 더욱 강조할 수 있다.\n   - **노출 시점:** 게임 시작 시나 유료 이용자들이 펫을 처음 사용할 때\n   - **무료 이용자 영향:** 펫의 이름표를 변경하면 유료 이용자들이 펫을 더 좋아하게 되며, 이를 통해 게임의 재미를 높이고 유료 이용자를 확보할 수 있다.\n   - **테스트:** 유료 이용자와 무료 이용자의 펫 이름표 변경 전후의 게임 진행을 비교해 본다. 특히 펫의 공격력, 경험치, 지역 획득량 등을 확인한다.\n\n이 두 패스는 유료 이용자와 무료 이용자 모두에게 게임의 재미를 높이고, 게임의 성공을 증진시키는 데 도움이 될 것으로 예상됩니다."
+          },
+          {
+            "role": "user",
+            "content": "펫 소유 목록을 서버 테이블로 만들고 자기 소유 petId만 장착할 수 있는 RemoteEvent 처리 코드를 작성해 줘. ServerScriptService의 Script 하나로 테스트 가능하게 해 줘."
+          },
+          {
+            "role": "assistant",
+            "content": "## 펫 소유권·장착 코드 초안\nServerScriptService에 Script 하나로 배치하세요. 아래 코드는 LLM 초안이며, 이어지는 적용·테스트 방법은 사전 작성한 참고 안내입니다. 저장·외형·전투는 포함하지 않습니다.\n\n```lua\n-- ServerScriptService/PetEquipServer (Script)\nlocal Players = game:GetService(\"Players\")\nlocal ReplicatedStorage = game:GetService(\"ReplicatedStorage\")\nlocal remote = Instance.new(\"RemoteEvent\")\nremote.Name = \"EquipPetRequest\"\nremote.Parent = ReplicatedStorage\n\n-- 서버 테이블 생성\nlocal petDatabase = {}\nlocal lastRequest = {}\n\n-- 서버 메모리 소유권 및 장착 상태만 관리\nlocal function setup(player)\n    local petId = tostring(player.UserId) .. \":starter\"\n    petDatabase[player] = {owned = {[petId] = true}}\nend\n\nPlayers.PlayerAdded:Connect(setup)\nfor _, player in Players:GetPlayers() do setup(player) end\n\nPlayers.PlayerRemoving:Connect(function(player)\n    petDatabase[player] = nil\n    lastRequest[player] = nil\nend)\n\nremote.OnServerEvent:Connect(function(player, petId)\n    if typeof(petId) ~= \"string\" or #petId > 80 then return end\n    local profile = petDatabase[player]\n    if not profile or not profile.owned[petId] then return end\n    local now = os.clock()\n    if now - (lastRequest[player] or -math.huge) < 0.3 then return end\n    lastRequest[player] = now\n    profile.equ"
+          }
+        ]
+      },
+      "response": {
+        "answer": "[첫 5분 몇 가지 몰입 장치를 제안하고 실제 확인할 방법을 알려주세요.]\n\n1. **Pet Selection and Initial Exploration:**\n   - **Action:** Allow players to select their pet from a variety of options, each with unique abilities and appearances.\n   - **Feedback:** Display the pet's stats (e.g., health, attack, defense) and let players see how it interacts with the environment.\n   - **Observation Method:** Record player interactions with pets and their initial exploration patterns.\n\n2. **Initial Game Mechanics:**\n   - **Action:** Implement basic game mechanics such as pet movement, interaction with objects, and basic combat.\n   - **Feedback:** Monitor how players navigate the game world and interact with objects.\n   - **Observation Method:** Track player movements, interactions, and any immediate challenges they face.\n\n3. **Immediate Rewards and Feedback:**\n   - **Action:** Provide immediate rewards for successful actions, such as coins or experience points.\n   - **Feedback:** Measure the impact of these rewards on player engagement and satisfaction.\n   - **Observation Method:** Collect data on player behavior after receiving rewards and observe changes in player motivation.\n\n4. **Visual Feedback and Progression:**\n   - **Action:** Introduce visual elements that show progress and changes in the game world, such as pet transformations or environmental updates.\n   - **Feedback:** Observe how players react to these visual cues and their impact on gameplay.\n   - **Observation Method:** Record player reactions to visual changes and track changes in player interest over time.\n\n5. **Next Goal Selection:**\n   - **Action:** Allow players to select their next goal or objective, such as collecting specific items or defeating certain monsters.\n   - **Feedback:** Monitor how players choose their goals and their subsequent actions.\n   - **Observation Method:** Track player goal selection patterns and observe changes in player motivation based on goal completion.\n\nBy implementing these elements and observing player behavior, you can gain insights into what keeps players engaged and interested in the first few minutes of your game. This will help you refine your design and ensure a smooth transition to more complex gameplay.",
+        "source": "local_llm_generation",
+        "discarded_draft_flags": [],
+        "intent": "trend",
+        "guide_id": "petcollect",
+        "reference_place_ids": [
+          8737899170
+        ],
+        "sources": [
+          {
+            "title": "🦃 [TURKEY] Pet Simulator 99! 🍁",
+            "url": "https://www.roblox.com/games/8737899170",
+            "kind": "game",
+            "playing": 37158,
+            "observed_utc": "2026-11-24T06:46:04.947563+00:00"
+          }
+        ],
+        "checks": {
+          "truncated": false,
+          "unclosed_code_fence": false,
+          "code_block_present": false,
+          "code_request_without_code": false,
+          "review_flags": [],
+          "studio_execution": "not_verified",
+          "analysis_validity": "not_measured"
+        },
+        "usage": {
+          "prompt_tokens": 1068,
+          "completion_tokens": 440,
+          "total_tokens": 1508
+        },
+        "seconds": 3.4,
+        "finish_reason": "stop",
+        "context_compacted": false,
+        "mode": "base",
+        "generated_utc": "2026-11-24T07:24:50.858091+00:00"
+      },
+      "real_local_model": true
+    },
+    {
+      "case": "bm",
+      "request": {
+        "question": "이 게임에 맞는 게임패스 2개를 제안해 줘. 무료 이용자의 진행에 주는 영향과 제안할 시점도 설명해 줘.",
+        "guide_id": "petcollect",
+        "reference_place_ids": [
+          8737899170
+        ],
+        "history": [
+          {
+            "role": "user",
+            "content": "펫과 함께 몬스터를 잡는 게임을 만들고 싶어. 코어 루프를 제안하고 초반 지루함과 재화 인플레이션을 비평해 줘."
+          },
+          {
+            "role": "user",
+            "content": "이 게임의 첫 5분 몰입 장치를 구체적으로 제안하고 실제로 확인할 방법을 알려줘."
+          },
+          {
+            "role": "assistant",
+            "content": "[첫 5분 몇 가지 몰입 장치를 제안하고 실제 확인할 방법을 알려주세요.]\n\n1. **Pet Selection and Initial Exploration:**\n   - **Action:** Allow players to select their pet from a variety of options, each with unique abilities and appearances.\n   - **Feedback:** Display the pet's stats (e.g., health, attack, defense) and let players see how it interacts with the environment.\n   - **Observation Method:** Record player interactions with pets and their initial exploration patterns.\n\n2. **Initial Game Mechanics:**\n   - **Action:** Implement basic game mechanics such as pet movement, interaction with objects, and basic combat.\n   - **Feedback:** Monitor how players navigate the game world and interact with objects.\n   - **Observation Method:** Track player movements, interactions, and any immediate challenges they face.\n\n3. **Immediate Rewards and Feedback:**\n   - **Action:** Provide immediate rewards for successful actions, such as coins or experience points.\n   - **Feedback:** Measure the impact of these rewards on player engagement and satisfaction.\n   - **Observation Method:** Collect data on player behavior after receiving rewards and observe changes in player motivation.\n\n4. **Visual Feedback and Progression:**\n "
+          }
+        ]
+      },
+      "response": {
+        "answer": "1. **Pet Appearance Enhancer Pass**\n   - **상품/구매 종류:** 게임패스\n   - **가치:** 펫의 외형을 더욱 아름답게 만들 수 있다. 특히 펫의 머리, 몸, 발 등 다양한 부분을 커스텀할 수 있어 더욱 개인화된 경험을 제공한다.\n   - **노출 시점:** 게임 시작 시나 유료 이용자들이 펫을 처음 사용할 때\n   - **무료 이용자 영향:** 펫의 외형을 변경하면 유료 이용자들이 펫을 더 좋아하게 되며, 이를 통해 게임의 재미를 높이고 유료 이용자를 확보할 수 있다.\n   - **테스트:** 유료 이용자와 무료 이용자의 펫 외형 변경 전후의 게임 진행을 비교해 본다. 특히 펫의 공격력, 경험치, 지역 획득량 등을 확인한다.\n\n2. **Pet Name Tag Enhancer Pass**\n   - **상품/구매 종류:** 게임패스\n   - **가치:** 펫의 이름표를 더욱 아름답게 만들 수 있다. 이름표에는 펫의 특징, 이름, 그리고 게임의 특징을 포함시킬 수 있어 펫의 특성을 더욱 강조할 수 있다.\n   - **노출 시점:** 게임 시작 시나 유료 이용자들이 펫을 처음 사용할 때\n   - **무료 이용자 영향:** 펫의 이름표를 변경하면 유료 이용자들이 펫을 더 좋아하게 되며, 이를 통해 게임의 재미를 높이고 유료 이용자를 확보할 수 있다.\n   - **테스트:** 유료 이용자와 무료 이용자의 펫 이름표 변경 전후의 게임 진행을 비교해 본다. 특히 펫의 공격력, 경험치, 지역 획득량 등을 확인한다.\n\n이 두 패스는 유료 이용자와 무료 이용자 모두에게 게임의 재미를 높이고, 게임의 성공을 증진시키는 데 도움이 될 것으로 예상됩니다.",
+        "source": "local_llm_generation",
+        "discarded_draft_flags": [],
+        "intent": "bm",
+        "guide_id": "petcollect",
+        "reference_place_ids": [
+          8737899170
+        ],
+        "sources": [
+          {
+            "title": "🦃 [TURKEY] Pet Simulator 99! 🍁",
+            "url": "https://www.roblox.com/games/8737899170",
+            "kind": "game",
+            "playing": 37158,
+            "observed_utc": "2026-11-24T06:46:04.947563+00:00"
+          },
+          {
+            "title": "게임패스",
+            "url": "https://create.roblox.com/docs/production/monetization/passes",
+            "kind": "documentation"
+          },
+          {
+            "title": "개발자 상품·영수증 처리",
+            "url": "https://create.roblox.com/docs/production/monetization/developer-products",
+            "kind": "documentation"
+          }
+        ],
+        "checks": {
+          "truncated": false,
+          "unclosed_code_fence": false,
+          "code_block_present": false,
+          "code_request_without_code": false,
+          "review_flags": [],
+          "studio_execution": "not_verified",
+          "analysis_validity": "not_measured"
+        },
+        "usage": {
+          "prompt_tokens": 1013,
+          "completion_tokens": 488,
+          "total_tokens": 1501
+        },
+        "seconds": 3.7,
+        "finish_reason": "stop",
+        "context_compacted": false,
+        "mode": "base",
+        "generated_utc": "2026-11-24T07:24:54.642748+00:00"
+      },
+      "real_local_model": true
+    },
+    {
+      "case": "code",
+      "request": {
+        "question": "펫 소유 목록을 서버 테이블로 만들고 자기 소유 petId만 장착할 수 있는 RemoteEvent 처리 코드를 작성해 줘. ServerScriptService의 Script 하나로 테스트 가능하게 해 줘.",
+        "guide_id": "petcollect",
+        "reference_place_ids": [
+          8737899170
+        ],
+        "history": [
+          {
+            "role": "user",
+            "content": "펫과 함께 몬스터를 잡는 게임을 만들고 싶어. 코어 루프를 제안하고 초반 지루함과 재화 인플레이션을 비평해 줘."
+          },
+          {
+            "role": "user",
+            "content": "이 게임에 맞는 게임패스 2개를 제안해 줘. 무료 이용자의 진행에 주는 영향과 제안할 시점도 설명해 줘."
+          },
+          {
+            "role": "assistant",
+            "content": "1. **Pet Appearance Enhancer Pass**\n   - **상품/구매 종류:** 게임패스\n   - **가치:** 펫의 외형을 더욱 아름답게 만들 수 있다. 특히 펫의 머리, 몸, 발 등 다양한 부분을 커스텀할 수 있어 더욱 개인화된 경험을 제공한다.\n   - **노출 시점:** 게임 시작 시나 유료 이용자들이 펫을 처음 사용할 때\n   - **무료 이용자 영향:** 펫의 외형을 변경하면 유료 이용자들이 펫을 더 좋아하게 되며, 이를 통해 게임의 재미를 높이고 유료 이용자를 확보할 수 있다.\n   - **테스트:** 유료 이용자와 무료 이용자의 펫 외형 변경 전후의 게임 진행을 비교해 본다. 특히 펫의 공격력, 경험치, 지역 획득량 등을 확인한다.\n\n2. **Pet Name Tag Enhancer Pass**\n   - **상품/구매 종류:** 게임패스\n   - **가치:** 펫의 이름표를 더욱 아름답게 만들 수 있다. 이름표에는 펫의 특징, 이름, 그리고 게임의 특징을 포함시킬 수 있어 펫의 특성을 더욱 강조할 수 있다.\n   - **노출 시점:** 게임 시작 시나 유료 이용자들이 펫을 처음 사용할 때\n   - **무료 이용자 영향:** 펫의 이름표를 변경하면 유료 이용자들이 펫을 더 좋아하게 되며, 이를 통해 게임의 재미를 높이고 유료 이용자를 확보할 수 있다.\n   - **테스트:** 유료 이용자와 무료 이용자의 펫 이름표 변경 전후의 게임 진행을 비교해 본다. 특히 펫의 공격력, 경험치, 지역 획득량 등을 확인한다.\n\n이 두 패스는 유료 이용자와 무료 이용자 모두에게 게임의 재미를 높이고, 게임의 성공을 증진시키는 데 도움이 될 것으로 예상됩니다."
+          }
+        ]
+      },
+      "response": {
+        "answer": "## 펫 소유권·장착 코드 초안\nServerScriptService에 Script 하나로 배치하세요. 아래 코드는 LLM 초안이며, 이어지는 적용·테스트 방법은 사전 작성한 참고 안내입니다. 저장·외형·전투는 포함하지 않습니다.\n\n```lua\n-- ServerScriptService/PetEquipServer (Script)\nlocal Players = game:GetService(\"Players\")\nlocal ReplicatedStorage = game:GetService(\"ReplicatedStorage\")\nlocal remote = Instance.new(\"RemoteEvent\")\nremote.Name = \"EquipPetRequest\"\nremote.Parent = ReplicatedStorage\n\n-- 서버 테이블 생성\nlocal petDatabase = {}\nlocal lastRequest = {}\n\n-- 서버 메모리 소유권 및 장착 상태만 관리\nlocal function setup(player)\n    local petId = tostring(player.UserId) .. \":starter\"\n    petDatabase[player] = {owned = {[petId] = true}}\nend\n\nPlayers.PlayerAdded:Connect(setup)\nfor _, player in Players:GetPlayers() do setup(player) end\n\nPlayers.PlayerRemoving:Connect(function(player)\n    petDatabase[player] = nil\n    lastRequest[player] = nil\nend)\n\nremote.OnServerEvent:Connect(function(player, petId)\n    if typeof(petId) ~= \"string\" or #petId > 80 then return end\n    local profile = petDatabase[player]\n    if not profile or not profile.owned[petId] then return end\n    local now = os.clock()\n    if now - (lastRequest[player] or -math.huge) < 0.3 then return end\n    lastRequest[player] = now\n    profile.equipped = petId\n    player:SetAttribute(\"EquippedPetId\", petId)\nend)\n```\n\n## 클라이언트에서 요청해 보기\nPlay 테스트의 클라이언트 Command Bar에서 실행하거나, StarterPlayerScripts의 임시 LocalScript에 다음을 넣으세요. 서버 Script 안에서 LocalPlayer나 FireServer를 사용하면 안 됩니다.\n\n```luau\nlocal player = game:GetService(\"Players\").LocalPlayer\nlocal remote = game:GetService(\"ReplicatedStorage\"):WaitForChild(\"EquipPetRequest\")\nremote:FireServer(tostring(player.UserId) .. \":starter\")\n```\n\n1. 본인 id:starter를 요청하면 서버의 Player.EquippedPetId Attribute에 같은 값이 생겨야 합니다.\n2. 다른 플레이어의 id:starter나 숫자를 요청하면 장착 값이 바뀌지 않아야 합니다. 요청 간격이 0.3초 미만이면 무시합니다.\nStudio 실제 실행은 별도 확인이 필요합니다. 이 최소 예제를 확장할 때 소유권·타입·요청 간격 검사를 유지하세요.",
+        "source": "local_llm_generation",
+        "discarded_draft_flags": [],
+        "intent": "code",
+        "guide_id": "petcollect",
+        "reference_place_ids": [
+          8737899170
+        ],
+        "sources": [
+          {
+            "title": "🦃 [TURKEY] Pet Simulator 99! 🍁",
+            "url": "https://www.roblox.com/games/8737899170",
+            "kind": "game",
+            "playing": 37158,
+            "observed_utc": "2026-11-24T06:46:04.947563+00:00"
+          },
+          {
+            "title": "클라이언트·서버 요청 검증",
+            "url": "https://create.roblox.com/docs/scripting/security/client-server-boundary",
+            "kind": "documentation"
+          },
+          {
+            "title": "데이터 저장",
+            "url": "https://create.roblox.com/docs/cloud-services/data-stores",
+            "kind": "documentation"
+          }
+        ],
+        "checks": {
+          "truncated": false,
+          "unclosed_code_fence": false,
+          "code_block_present": true,
+          "code_request_without_code": false,
+          "review_flags": [],
+          "studio_execution": "not_verified",
+          "analysis_validity": "not_measured"
+        },
+        "usage": {
+          "prompt_tokens": 1146,
+          "completion_tokens": 649,
+          "total_tokens": 1795
+        },
+        "seconds": 5.0,
+        "finish_reason": "stop",
+        "context_compacted": false,
+        "mode": "base",
+        "generated_utc": "2026-11-24T07:24:59.660287+00:00"
+      },
+      "real_local_model": true
+    },
+    {
+      "case": "critique_farming",
+      "request": {
+        "question": "농장 게임에서 작물 성장 시간이 길어서 처음 온 이용자가 지루해해. 코어 루프의 약점과 수정 실험을 제안해 줘.",
+        "guide_id": "farming",
+        "reference_place_ids": [],
+        "history": []
+      },
+      "response": {
+        "answer": "[코어 루프] 사용자 아이디어의 구체 행동 한 줄:\n- 초반부터 긴 성장 시간 → 첫 작물은 짧게 하고 기다리는 동안 할 일을 검증한다.\n\n[위험 1] 위험/영향/수정안/테스트 각각 한 줄:\n- **위험**: 초반부터 긴 성장 시간 → 첫 작물은 짧게 하고 기다리는 동안 할 일을 검증한다.\n- **영향**: 처음 이용자가 지루해질 가능성이 높아진다.\n- **수정안**: 작물 성장 시간을 줄이고, 초기 작업을 빠르게 완료하도록 변경한다.\n- **테스트**: 작물 성장 시간을 30분으로 줄이고, 초기 작업을 10분으로 변경한 후, 게임을 플레이하는 사용자들의 반응을 모니터링한다.\n\n[위험 2] 같은 형식:\n- **위험**: 오프라인 보상 때문에 접속 중 행동이 무의미 → 접속 중 선택과 오프라인 성장 역할을 나눈다.\n- **영향**: 오프라인 보상이 없으면, 게임의 참여율이 줄어들 수 있다.\n- **수정안**: 오프라인 보상을 추가하거나, 게임의 참여를 통해 오프라인 보상을 얻도록 변경한다.\n- **테스트**: 오프라인 보상을 추가한 후, 게임을 플레이하는 사용자들의 반응을 모니터링한다.\n\n[첫 버전] 시스템 3개:\n1. **초기 작업 완료 시 보상**: 게임 시작 후 10분이 지나면, 사용자가 처음 작업을 완료하면 작은 보상을 받는 기능을 추가한다.\n2. **작물 성장 시간 줄이기**: 게임 시작 후 30분이 지나면, 작물 성장 시간을 30분으로 줄인다.\n3. **오프라인 보상 추가**: 게임 시작 후 1시간이 지나면, 사용자가 오프라인에서 게임을 플레이하면 큰 보상을 받는 기능을 추가한다.",
+        "source": "local_llm_generation",
+        "discarded_draft_flags": [],
+        "intent": "critique",
+        "guide_id": "farming",
+        "reference_place_ids": [
+          126884695634066
+        ],
+        "sources": [
+          {
+            "title": "[⚖️] Grow a Garden 🌶️",
+            "url": "https://www.roblox.com/games/126884695634066",
+            "kind": "game",
+            "playing": 15664,
+            "observed_utc": "2026-11-24T06:46:04.947563+00:00"
+          }
+        ],
+        "checks": {
+          "truncated": false,
+          "unclosed_code_fence": false,
+          "code_block_present": false,
+          "code_request_without_code": false,
+          "review_flags": [],
+          "studio_execution": "not_verified",
+          "analysis_validity": "not_measured"
+        },
+        "usage": {
+          "prompt_tokens": 818,
+          "completion_tokens": 506,
+          "total_tokens": 1324
+        },
+        "seconds": 3.8,
+        "finish_reason": "stop",
+        "context_compacted": false,
+        "mode": "base",
+        "generated_utc": "2026-11-24T07:25:03.559081+00:00"
+      },
+      "real_local_model": true
+    }
+  ]
+}

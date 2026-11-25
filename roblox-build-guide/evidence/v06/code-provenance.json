@@ -1,0 +1,6 @@
+{
+  "source": "Actual local model response, first code block",
+  "sha256": "9475f3b40b370c671776ab6be0d7f2a83827240f7c39c62166abdfb444350397",
+  "model_case": "code",
+  "test_scope": "Luau compile and 8 logic checks with mocked Roblox services; no Studio execution"
+}

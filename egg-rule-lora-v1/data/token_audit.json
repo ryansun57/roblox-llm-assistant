@@ -1,0 +1,17 @@
+{
+  "teacher": "gpt-6.1-terra",
+  "teacher_count": 90,
+  "adversarial_or_ambiguous": 42,
+  "splits": {
+    "train": 72,
+    "val": 18,
+    "frozen_eval": 20
+  },
+  "max_total_tokens": 414,
+  "answer_tokens_range": [
+    12,
+    14
+  ],
+  "review": "schema/token review only; live model accuracy not measured",
+  "no_truncation": true
+}

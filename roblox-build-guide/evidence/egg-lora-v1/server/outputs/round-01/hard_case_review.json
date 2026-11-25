@@ -1,0 +1,20 @@
+{
+  "failed_training_ids": [
+    "disconnect_1",
+    "human_action_2",
+    "human_action_3",
+    "monetization_4",
+    "out_of_scope_1",
+    "out_of_scope_2",
+    "out_of_scope_3",
+    "theft_2",
+    "theft_3",
+    "unknown_1",
+    "unknown_2",
+    "unknown_3",
+    "unknown_4"
+  ],
+  "method": "upweight previously reviewed training cases only",
+  "new_codex_generated_examples": false,
+  "frozen_eval_used_for_mining": false
+}

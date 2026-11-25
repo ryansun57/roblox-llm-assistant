@@ -1,0 +1,25 @@
+{
+  "counts": {
+    "train": 36,
+    "val": 4,
+    "eval": 20
+  },
+  "errors": [],
+  "tokenizer_checked": true,
+  "syntax_compiler_checked": false,
+  "roblox_engine_execution_checked": false,
+  "code_blocks": 120,
+  "tokenizer_engine": "transformers.AutoTokenizer",
+  "tokenizer_files": {
+    "tokenizer.json": "29503e9663ee5b7f65e04bb44f7225f2607fcd7995d7803632f42156db47ecfe",
+    "tokenizer_config.json": "602785d17a2a33a9759c444647ce405931ce3821135bcea16847d596b2112f58"
+  },
+  "unique_code_blocks": 8,
+  "tokens": {
+    "max": 1728,
+    "min": 1452,
+    "mean": 1573.8,
+    "limit": 2048
+  },
+  "status": "passed"
+}

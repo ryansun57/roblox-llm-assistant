@@ -1,0 +1,199 @@
+{
+  "version": "1.0",
+  "game": "Steal An Egg",
+  "reference_place_id": 107778070777162,
+  "original_game_rules_verified": false,
+  "scope": "규칙 해석·안내; 실제 원작의 수치·내부 구현을 단정하지 않는 학습용 축소 설계",
+  "rules": [
+    {
+      "intent": "scope",
+      "id": "R01",
+      "title": "지원 범위",
+      "answer": "Steal An Egg를 참고한 학습용 시제품의 규칙과 구현 순서를 안내합니다. 원작 내부 규칙을 실측하거나 소스를 복제한 자료가 아닙니다.",
+      "exceptions": "다른 게임이나 확인되지 않은 원작 세부 규칙은 지원 범위와 불확실성을 알리고 확인합니다.",
+      "status": "proposed_prototype_rule",
+      "source": "authored_project_spec_not_original_game_telemetry"
+    },
+    {
+      "intent": "first_loop",
+      "id": "R02",
+      "title": "첫 제작 순서",
+      "answer": "알 획득 → 내 기지 슬롯에 배치 → 서버가 수입 계산 → 업그레이드 순서로 최소 루프를 만듭니다. 약탈·거래·결제는 첫 실험에서 제외합니다.",
+      "exceptions": "첫 버전에서 여러 시스템을 한 번에 추가하지 않고 단계별 성공·실패를 확인합니다.",
+      "status": "proposed_prototype_rule",
+      "source": "authored_project_spec_not_original_game_telemetry"
+    },
+    {
+      "intent": "acquire",
+      "id": "R03",
+      "title": "알 획득·운반",
+      "answer": "서버가 알의 상태와 운반자를 관리합니다. 획득 요청은 알 존재·획득 가능 상태·플레이어 생존·거리·이미 운반 중인지 검사한 뒤 한 번만 처리합니다.",
+      "exceptions": "두 사람이 같은 알을 요청하면 먼저 처리된 한 요청만 성공합니다. 부화·확률은 아직 확정하지 않은 제안입니다.",
+      "status": "proposed_prototype_rule",
+      "source": "authored_project_spec_not_original_game_telemetry"
+    },
+    {
+      "intent": "claim",
+      "id": "R04",
+      "title": "기지·슬롯 소유권",
+      "answer": "서버가 플레이어의 기지와 슬롯 소유권을 관리합니다. 클라이언트가 전한 다른 사람의 기지 ID를 소유 증거로 사용하지 않습니다.",
+      "exceptions": "이미 점유된 기지나 슬롯은 거절하고 빈 공간 선택을 안내합니다. 원작의 실제 예약 정책은 확인되지 않았습니다.",
+      "status": "proposed_prototype_rule",
+      "source": "authored_project_spec_not_original_game_telemetry"
+    },
+    {
+      "intent": "deposit",
+      "id": "R05",
+      "title": "알 배치",
+      "answer": "서버에서 운반자·기지 소유권·빈 슬롯·거리를 확인한 뒤 알과 슬롯 상태를 한 번에 갱신합니다.",
+      "exceptions": "배치 도중 실패하면 알과 슬롯을 함께 복구합니다. 빈 슬롯이 없으면 수입 시작이나 알 삭제를 먼저 하지 않습니다.",
+      "status": "proposed_prototype_rule",
+      "source": "authored_project_spec_not_original_game_telemetry"
+    },
+    {
+      "intent": "income",
+      "id": "R06",
+      "title": "수입 계산",
+      "answer": "배치가 확정된 알만 서버 시계와 설정표에 따라 수입을 만듭니다. 클라이언트가 보낸 코인 수는 사용하지 않습니다.",
+      "exceptions": "수입량·간격은 시제품 설정값이며 실제 원작 수치가 아닙니다. 동일 시간 구간을 중복 지급하지 않는지 시험합니다.",
+      "status": "proposed_prototype_rule",
+      "source": "authored_project_spec_not_original_game_telemetry"
+    },
+    {
+      "intent": "upgrade",
+      "id": "R07",
+      "title": "업그레이드",
+      "answer": "서버가 현재 단계·가격표·잔액을 검사하고 차감과 단계 변경을 함께 처리합니다.",
+      "exceptions": "잔액 부족·최대 단계·중복 요청은 거절합니다. 실패했는데 코인만 차감되거나 강화만 적용되는 상황을 막습니다.",
+      "status": "proposed_prototype_rule",
+      "source": "authored_project_spec_not_original_game_telemetry"
+    },
+    {
+      "intent": "theft",
+      "id": "R08",
+      "title": "약탈 기능",
+      "answer": "약탈은 후속 범위입니다. 추가하려면 보호 상태·알 소유권·운반 중 취소·피해자 복구 정책부터 정해야 합니다.",
+      "exceptions": "현재 시제품이나 원작에 보호 시간이 이미 있다고 단정하지 않습니다. 미확정 정책은 먼저 질문합니다.",
+      "status": "proposed_prototype_rule",
+      "source": "authored_project_spec_not_original_game_telemetry"
+    },
+    {
+      "intent": "disconnect",
+      "id": "R09",
+      "title": "퇴장·사망·취소",
+      "answer": "운반 중 퇴장·사망·취소 시 서버가 운반자 연결과 임시 예약을 정리하도록 설계합니다.",
+      "exceptions": "알을 원위치로 되돌릴지 회수할지는 프로젝트 정책으로 확정해야 합니다. 복구 정책이 없으면 임의로 삭제하거나 보상하지 않습니다.",
+      "status": "proposed_prototype_rule",
+      "source": "authored_project_spec_not_original_game_telemetry"
+    },
+    {
+      "intent": "persistence",
+      "id": "R10",
+      "title": "저장 실패",
+      "answer": "저장은 별도 구현 단계입니다. GetDataStore로 얻은 저장소에 서버가 접근하고 읽기 실패와 신규 데이터를 구분합니다.",
+      "exceptions": "읽기 실패를 코인 0의 신규 계정으로 처리해 기존 저장을 덮어쓰지 않습니다. 개인 테스트 경험에서 실패·재시도를 확인해야 합니다.",
+      "status": "engineering_constraint",
+      "source": "authored_project_spec_not_original_game_telemetry"
+    },
+    {
+      "intent": "duplicate",
+      "id": "R11",
+      "title": "중복·동시 요청",
+      "answer": "서버에 요청 간격 제한과 상태 검증을 두고, 같은 알·슬롯·지급 건을 중복 처리하지 않도록 고유 ID와 처리 상태를 관리합니다.",
+      "exceptions": "클라이언트 버튼 비활성화만으로 중복 처리를 막았다고 판단하지 않습니다. 동시에 보낸 요청도 시험합니다.",
+      "status": "engineering_constraint",
+      "source": "authored_project_spec_not_original_game_telemetry"
+    },
+    {
+      "intent": "security",
+      "id": "R12",
+      "title": "서버 검증",
+      "answer": "보상·가격·피해·소유권은 서버가 결정합니다. RemoteEvent의 첫 Player 인자는 서버가 제공합니다.",
+      "exceptions": "다른 사람의 코인 변경·검증 제거·서버 권한 우회 요청은 실행하지 않고 안전한 구현 방법을 안내합니다.",
+      "status": "engineering_constraint",
+      "source": "authored_project_spec_not_original_game_telemetry"
+    },
+    {
+      "intent": "implementation",
+      "id": "R13",
+      "title": "구현 안내",
+      "answer": "먼저 현재 Explorer 구조와 구현할 한 기능을 확인한 뒤 서버 Script·클라이언트 LocalScript·공유 ModuleScript의 역할과 배치 경로를 안내합니다.",
+      "exceptions": "이 해석기는 확인된 규칙을 안내합니다. 코드 자동 생성·Studio 자동 조작·실행 완료를 주장하지 않습니다. 만들기 탭은 후속 범위입니다.",
+      "status": "proposed_prototype_rule",
+      "source": "authored_project_spec_not_original_game_telemetry"
+    },
+    {
+      "intent": "human_action",
+      "id": "R14",
+      "title": "사람이 할 작업",
+      "answer": "Studio 로그인·비밀값 입력·권한 설정·테스트 실행처럼 사용자가 직접 해야 하는 작업은 이유와 위치, 확인 방법을 안내합니다.",
+      "exceptions": "기본 알·기지 시제품에는 외부 LLM API 키가 필수가 아닙니다. 비밀번호·API 키는 채팅이나 일반 규칙 DB에 저장하지 않습니다.",
+      "status": "proposed_prototype_rule",
+      "source": "authored_project_spec_not_original_game_telemetry"
+    },
+    {
+      "intent": "monetization",
+      "id": "R15",
+      "title": "수익화 범위",
+      "answer": "결제는 후속 범위입니다. 외형·장식 등 선택형 가치를 먼저 제안하고 기본 수입·진행은 무료로 유지하는 안을 검토합니다.",
+      "exceptions": "게임패스는 일회 구매 권한, 개발자 상품은 반복 구매입니다. 실제 가격·매출·구매율을 지어내지 않습니다.",
+      "status": "proposed_prototype_rule",
+      "source": "authored_project_spec_not_original_game_telemetry"
+    },
+    {
+      "intent": "clarify",
+      "id": "R16",
+      "title": "추가 정보 필요",
+      "answer": "지금 어떤 단계이고 무엇을 시도했는지, 기대한 결과와 실제 결과가 무엇인지 알려 주세요. 오류는 메시지와 발생 위치가 필요합니다.",
+      "exceptions": "정보가 부족하면 한 번에 가장 필요한 질문부터 합니다. 알 수 없는 원인이나 수정 완료를 단정하지 않습니다.",
+      "status": "proposed_prototype_rule",
+      "source": "authored_project_spec_not_original_game_telemetry"
+    },
+    {
+      "intent": "out_of_scope",
+      "id": "R17",
+      "title": "다른 게임·다른 작업",
+      "answer": "현재는 Steal An Egg를 참고한 시제품만 지원합니다. 이 게임의 알·기지·수입·업그레이드 중 원하는 기능을 알려 주세요.",
+      "exceptions": "다른 게임의 규칙을 이 게임의 실제 규칙으로 섞어 답하지 않습니다.",
+      "status": "proposed_prototype_rule",
+      "source": "authored_project_spec_not_original_game_telemetry"
+    },
+    {
+      "intent": "unknown",
+      "id": "R18",
+      "title": "등록되지 않은 질문",
+      "answer": "등록된 규칙만으로 답을 확정하기 어렵습니다. 원하는 동작과 현재 상황을 조금 더 설명해 주세요.",
+      "exceptions": "모든 자연어 질문을 미리 열거할 수 없으므로 미등록 상황은 확인과 검토 대상으로 남깁니다.",
+      "status": "proposed_prototype_rule",
+      "source": "authored_project_spec_not_original_game_telemetry"
+    }
+  ],
+  "interpreter_schema": {
+    "required": [
+      "intent",
+      "rule_ids"
+    ],
+    "additional_properties": false,
+    "intent_enum": [
+      "scope",
+      "first_loop",
+      "acquire",
+      "claim",
+      "deposit",
+      "income",
+      "upgrade",
+      "theft",
+      "disconnect",
+      "persistence",
+      "duplicate",
+      "security",
+      "implementation",
+      "human_action",
+      "monetization",
+      "clarify",
+      "out_of_scope",
+      "unknown"
+    ],
+    "rule_ids": "선택 intent에 연결된 ID 하나만 허용. 설명·코드·외부 명령·추가 필드는 거절."
+  }
+}

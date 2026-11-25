@@ -1,0 +1,33 @@
+{
+  "request": {
+    "mode": "egg_rules",
+    "question": "같은 지급 요청이 두 번 들어오면 어떻게 막아?"
+  },
+  "response": {
+    "answer": "서버에 요청 간격 제한과 상태 검증을 두고, 같은 알·슬롯·지급 건을 중복 처리하지 않도록 고유 ID와 처리 상태를 관리합니다.\n\n클라이언트 버튼 비활성화만으로 중복 처리를 막았다고 판단하지 않습니다. 동시에 보낸 요청도 시험합니다.",
+    "source": "rule_interpreter_db",
+    "intent": "duplicate",
+    "rule_title": "중복·동시 요청",
+    "guide_id": "base",
+    "sources": [
+      {
+        "title": "Steal An Egg · 참고 게임",
+        "url": "https://www.roblox.com/games/107778070777162"
+      }
+    ],
+    "checks": {
+      "truncated": false,
+      "review_flags": [],
+      "studio_execution": "not_verified",
+      "semantic_correctness": "requires_evaluation"
+    },
+    "usage": {
+      "prompt_tokens": 386,
+      "completion_tokens": 13,
+      "total_tokens": 399
+    },
+    "seconds": 0.8,
+    "mode": "base"
+  },
+  "scope": "One real base-model integration probe, not an accuracy evaluation"
+}

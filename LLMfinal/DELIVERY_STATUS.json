@@ -1,12 +1,12 @@
 {
-  "status": "validated_for_github_submission",
-  "remote_uploaded": false,
+  "status": "published_verified",
+  "remote_uploaded": true,
   "as_of": "2026-12-15T09:06:40.881478+00:00",
   "version": "0.9.7",
   "repository": "https://github.com/ryansun57/roblox-llm-assistant",
   "folder": "LLMfinal",
   "notes": [
-    "Evening upload authorized; not pushed by this preparer.",
+    "Code and data published; report and presentation submitted separately.",
     "No assignment-site submission performed."
   ],
   "portable_checks": [
@@ -15,5 +15,10 @@
     "clean local server GET and authored build-rule API pass"
   ],
   "report_delivery": "Reports and slide decks are submitted separately; not included in LLMfinal.",
-  "prepared_at": "2026-12-15T10:01:43.770884+00:00"
+  "prepared_at": "2026-12-15T10:01:43.770884+00:00",
+  "public": true,
+  "anonymous_access_verified": true,
+  "verified_code_commit": "4337f147062a41d8416278eece66aaecce69543c",
+  "folder_url": "https://github.com/ryansun57/roblox-llm-assistant/tree/main/LLMfinal",
+  "verified_utc": "2026-12-15T10:04:03.606472+00:00"
 }

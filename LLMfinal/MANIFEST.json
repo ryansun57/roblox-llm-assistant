@@ -4608,9 +4608,9 @@
       "origin": "final evidence and tokenizer inclusion policy"
     },
     "DELIVERY_STATUS.json": {
-      "sha256": "8713b9e4218d2c5c384dd36ffb7f006673f7354024c4cd278e1662eae5c230e2",
-      "bytes": 764,
-      "origin": "validated upload preparation"
+      "sha256": "cbf40e51a73e6eda0378dbbab33db8cc9e2920f06327dd2585de189a237de320",
+      "bytes": 1014,
+      "origin": "anonymous GitHub verification receipt"
     },
     "evidence/portable-validation.txt": {
       "sha256": "fe0057e4aa91a2c35aa30d3b6a514e4716afa88aa0d57ae0e82cd8bfe1878861",

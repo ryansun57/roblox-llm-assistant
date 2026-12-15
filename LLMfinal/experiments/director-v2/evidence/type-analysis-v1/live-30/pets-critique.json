@@ -1,0 +1,60 @@
+{
+  "http_status": 200,
+  "answer": "## 펫 육성·수집 · 코어 루프·기획 비평\n\n### 코어 루프\n\n**반복 행동**: 새 펫을 얻는다 → 함께 행동한다 → 성장/재화를 얻는다 → 새로운 펫이나 장소를 목표로 한다.\n\n### 구조적 위험 1\n\n**위험과 영향**: 일방적 반복으로 성장만 기다림 문제가 첫 성공을 막거나 재도전을 포기하게 할 수 있다.\n\n**수정안**: 성장 대기 중에도 돌봄 선택과 즉각적인 반응을 넣어 단순히 수치가 오르기만 기다리지 않게 한다.\n\n**관찰 방법**: 수정 전후 첫 목표 완료와 실패 후 재도전·퇴장을 같은 기준으로 기록하고 문제가 생긴 행동 구간을 비교한다.\n\n### 구조적 위험 2\n\n**위험과 영향**: 알만 계속 열어 중복 보상이 무의미함 문제가 반복 행동의 선택과 보상 가치를 약하게 만들 수 있다.\n\n**수정안**: 중복 펫을 확정 성장 재료로 쓰는 경로를 제안해 다음 목표가 무작위 획득에만 달리지 않게 한다.\n\n**관찰 방법**: 해당 규칙을 바꾸기 전후 행동 선택·완료 시간·보상 유입과 소비를 기록한다. 기록 자체를 문제 해결로 간주하지 않는다.\n\n### 첫 제작 범위\n\n**우선 구현**: 기본 펫 하나, 돌봄 행동 하나, 성장 표시부터 구현하고 이 흐름의 성공·실패를 확인한 뒤 기능을 확장한다.\n\n이 내용은 참고 유형을 바탕으로 한 설계 제안입니다. 실제 흥행 원인·유지율·매출은 검증하지 않았습니다.",
+  "source": "type_analysis_llm",
+  "mode": "type_analysis",
+  "intent": "critique",
+  "guide_id": "pets",
+  "reference_place_ids": [
+    920587237,
+    8737899170,
+    3475397644,
+    8884433153,
+    134381727982611
+  ],
+  "sources": [
+    {
+      "title": "[🐶] Adopt Me!",
+      "url": "https://www.roblox.com/games/920587237",
+      "kind": "game"
+    },
+    {
+      "title": "🦃 [TURKEY] Pet Simulator 99! 🍁",
+      "url": "https://www.roblox.com/games/8737899170",
+      "kind": "game"
+    },
+    {
+      "title": "[GUILD WARS] Dragon Adventures 🐉",
+      "url": "https://www.roblox.com/games/3475397644",
+      "kind": "game"
+    },
+    {
+      "title": "Collect All Pets!",
+      "url": "https://www.roblox.com/games/8884433153",
+      "kind": "game"
+    },
+    {
+      "title": "Evomon[🎃S4 StarUp]",
+      "url": "https://www.roblox.com/games/134381727982611",
+      "kind": "game"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 720,
+    "completion_tokens": 367,
+    "total_tokens": 1087
+  },
+  "model_called": true,
+  "quality_retry": false,
+  "seconds": 2.8,
+  "finish_reason": "stop",
+  "checks": {
+    "studio_execution": "not_performed",
+    "analysis_validity": "authored_hypotheses_not_measured",
+    "semantic_correctness": "requires_review",
+    "review_flags": []
+  },
+  "generated_utc": "2026-11-26T00:13:33.878776+00:00",
+  "case_id": "pets-critique",
+  "elapsed_seconds": 2.81
+}

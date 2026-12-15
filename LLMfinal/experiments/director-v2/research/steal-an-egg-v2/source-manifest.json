@@ -1,0 +1,28 @@
+{
+  "files": [
+    {
+      "file": "roblox-build-guide/egg_research.py",
+      "sha256": "a2fb2c39ca190147380268bc482fc956c05ac89778b072a4e21101882470b37d"
+    },
+    {
+      "file": "roblox-build-guide/egg_decisions.py",
+      "sha256": "a510f256528dccaa800185273237072ea6338c09a15fbb415115f017df619342"
+    },
+    {
+      "file": "roblox-build-guide/data/egg_research_extended.json",
+      "sha256": "99fa00a6fe5a2f800f7c8ca94594b2a118a22f4de305c88eb66a6da4fbe66d8d"
+    },
+    {
+      "file": "roblox-build-guide/conversation-ui.js",
+      "sha256": "d8defe319776d8db6f3f808461f6f7d8afb0b8ccb0caa8a118fd003bee6c03e8"
+    },
+    {
+      "file": "roblox-build-guide/test_egg_research.py",
+      "sha256": "e5b3e516ed58e8cdc65d9a875b01b6ca164f9877af963b71bc0cdee43a893296"
+    },
+    {
+      "file": "director-v2/collect_egg_public_data.py",
+      "sha256": "bc6f1bd8dd954bf14bdb616d8a4b5cafbddc6426b8cc44f79e8350c3da142f7d"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "checks": {
+    "split_content_hashes_match": true,
+    "split_prompt_hashes_match": true,
+    "system_prompt_matches": true,
+    "evaluation_questions_match": true,
+    "evaluation_count_matches": true,
+    "reported_percentages_match_saved_flags": true
+  },
+  "counts_out_of_20": {
+    "base": {
+      "sections_ok": 17,
+      "luau_block": 16,
+      "hit_token_limit": 10
+    },
+    "finetuned": {
+      "sections_ok": 10,
+      "luau_block": 9,
+      "hit_token_limit": 14
+    }
+  },
+  "decision": "hold_adapter",
+  "scope": "Development evaluation; format flags do not establish code correctness. No human quality scores assigned."
+}

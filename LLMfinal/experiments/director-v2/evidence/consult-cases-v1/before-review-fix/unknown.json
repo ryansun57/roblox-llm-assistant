@@ -1,0 +1,52 @@
+{
+  "request": {
+    "mode": "type_analysis",
+    "analysis_type": "steal_egg_deep",
+    "analysis_task": "consult",
+    "question": "그거 어떻게 해?",
+    "design_profile": {
+      "team": "solo",
+      "weeks": 2,
+      "style": "competitive",
+      "loss": "established",
+      "monetization": "off"
+    },
+    "case_state": {
+      "version": "focused-consult-v1",
+      "topic": "growth_gap",
+      "profile": {
+        "team": "solo",
+        "weeks": 2,
+        "style": "competitive",
+        "loss": "established",
+        "monetization": "off"
+      },
+      "timebox": "selected_weeks"
+    }
+  },
+  "status": 200,
+  "response": {
+    "answer": "어느 조건을 바꾸려는지 좁혀줘. 예: “기본 펫도 잃게 하고 싶어”, “혼자 하루 만에 만들려면?”, “부화 중 할 일이 없어”, “고인물이 너무 빨라”. 현재 분석 조건은 유지했어.",
+    "source": "case_clarification",
+    "intent": "case_clarification",
+    "case_state": {
+      "version": "focused-consult-v1",
+      "topic": "growth_gap",
+      "profile": {
+        "team": "solo",
+        "weeks": 2,
+        "style": "competitive",
+        "loss": "established",
+        "monetization": "off"
+      },
+      "timebox": "selected_weeks"
+    },
+    "model_called": false,
+    "seconds": 0,
+    "usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  }
+}

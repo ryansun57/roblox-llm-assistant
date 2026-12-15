@@ -1,0 +1,27 @@
+{
+  "status": "operational_prototype_verified",
+  "date_kst": "2026-11-26",
+  "model": "Existing Qwen2.5-Coder-3B base mode; no new training or 4B adapter adoption",
+  "authored_content": "30 fixed type/task briefs, model edits/summarizes them; not unrestricted novel analysis or learned competitor internals",
+  "evidence": {
+    "v1": "29/30 HTTP successes; fishing critique duplicated risk and fix. Some pet motivations abstract.",
+    "v2": "29/30 HTTP successes; fishing corrected, pets trend rejected by strengthened specificity check.",
+    "v3": "10/10 trend HTTP successes after separate feedback wording and pet-specific input; one retried generation for pets.",
+    "final_coverage": "20 unchanged v2 critique/BM + 10 v3 trend displayed; not a single-round 100% semantic accuracy."
+  },
+  "review_scope": "Same author reviewed product value/fix/motivation excerpts and targeted original failures, browser checked complete pet trend and fishing BM. No independent blind review or measured retention validation.",
+  "frontend_issue": "Repeated common opening sentence caused clean() to hide valid text; three feedback sentences made distinct, all final 30 checked through actual client text cleaner.",
+  "browser_checks": [
+    "10-option selection and three buttons visible",
+    "pet trend generated, natural-language full body visible with token usage",
+    "fixed fishing BM question typed manually routes to type_analysis_llm, not general chat"
+  ],
+  "remaining_limits": [
+    "Narrow schema/regex checks cannot guarantee semantic correctness",
+    "Authored briefs materially determine content; model sometimes copies them verbatim",
+    "Some wording remains generic; reviewed examples are design proposals, not measured popular-game causes",
+    "Requires existing model tunnel and server; no offline generation fallback",
+    "General conversation and code generation remain old experimental paths",
+    "No new SFT or LoRA training performed"
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "url": "https://badges.roblox.com/v1/universes/10563114921/badges?limit=100&sortOrder=Asc",
+  "retrieved_utc": "2026-11-26T01:23:43.672384+00:00",
+  "http_status": 200,
+  "data": {
+    "previousPageCursor": null,
+    "nextPageCursor": null,
+    "data": [
+      {
+        "id": 2590480615884365,
+        "name": "WELCOME!",
+        "description": null,
+        "displayName": "WELCOME!",
+        "displayDescription": null,
+        "enabled": true,
+        "iconImageId": 123615163109964,
+        "displayIconImageId": 123615163109964,
+        "created": "2026-07-25T08:58:03.705+00:00",
+        "updated": "2026-07-25T08:58:03.705+00:00",
+        "statistics": {
+          "pastDayAwardedCount": 993965,
+          "awardedCount": 298539697,
+          "winRatePercentage": 0.078
+        },
+        "awardingUniverse": {
+          "id": 10563114921,
+          "name": "Steal An Egg",
+          "rootPlaceId": 107778070777162
+        }
+      },
+      {
+        "id": 4448343437950888,
+        "name": "Hatched Eternal!",
+        "description": null,
+        "displayName": "Hatched Eternal!",
+        "displayDescription": null,
+        "enabled": true,
+        "iconImageId": 72421473171655,
+        "displayIconImageId": 72421473171655,
+        "created": "2026-07-25T12:28:44.636+00:00",
+        "updated": "2026-07-25T12:28:44.636+00:00",
+        "statistics": {
+          "pastDayAwardedCount": 227187,
+          "awardedCount": 70776303,
+          "winRatePercentage": 0.018
+        },
+        "awardingUniverse": {
+          "id": 10563114921,
+          "name": "Steal An Egg",
+          "rootPlaceId": 107778070777162
+        }
+      },
+      {
+        "id": 383815774941459,
+        "name": "Hatched Secret!",
+        "description": null,
+        "displayName": "Hatched Secret!",
+        "displayDescription": null,
+        "enabled": true,
+        "iconImageId": 74131233524094,
+        "displayIconImageId": 74131233524094,
+        "created": "2026-07-25T12:29:21.928+00:00",
+        "updated": "2026-07-25T12:29:21.928+00:00",
+        "statistics": {
+          "pastDayAwardedCount": 330322,
+          "awardedCount": 104919557,
+          "winRatePercentage": 0.026
+        },
+        "awardingUniverse": {
+          "id": 10563114921,
+          "name": "Steal An Egg",
+          "rootPlaceId": 107778070777162
+        }
+      },
+      {
+        "id": 1521646775064072,
+        "name": "Hatched Divine!",
+        "description": null,
+        "displayName": "Hatched Divine!",
+        "displayDescription": null,
+        "enabled": true,
+        "iconImageId": 108785177720396,
+        "displayIconImageId": 108785177720396,
+        "created": "2026-07-25T12:31:01.015+00:00",
+        "updated": "2026-07-25T12:31:01.015+00:00",
+        "statistics": {
+          "pastDayAwardedCount": 25999,
+          "awardedCount": 14983681,
+          "winRatePercentage": 0.002
+        },
+        "awardingUniverse": {
+          "id": 10563114921,
+          "name": "Steal An Egg",
+          "rootPlaceId": 107778070777162
+        }
+      },
+      {
+        "id": 1701163841407856,
+        "name": "Divine Trail!",
+        "description": null,
+        "displayName": "Divine Trail!",
+        "displayDescription": null,
+        "enabled": true,
+        "iconImageId": 114483218131945,
+        "displayIconImageId": 114483218131945,
+        "created": "2026-07-25T12:31:58.669+00:00",
+        "updated": "2026-07-25T12:31:58.669+00:00",
+        "statistics": {
+          "pastDayAwardedCount": 110529,
+          "awardedCount": 30410229,
+          "winRatePercentage": 0.009
+        },
+        "awardingUniverse": {
+          "id": 10563114921,
+          "name": "Steal An Egg",
+          "rootPlaceId": 107778070777162
+        }
+      },
+      {
+        "id": 2940582970403757,
+        "name": "Angelic Treadmill!",
+        "description": null,
+        "displayName": "Angelic Treadmill!",
+        "displayDescription": null,
+        "enabled": true,
+        "iconImageId": 124750915198950,
+        "displayIconImageId": 124750915198950,
+        "created": "2026-07-25T12:33:28.739+00:00",
+        "updated": "2026-07-25T12:33:28.739+00:00",
+        "statistics": {
+          "pastDayAwardedCount": 94188,
+          "awardedCount": 21395938,
+          "winRatePercentage": 0.007
+        },
+        "awardingUniverse": {
+          "id": 10563114921,
+          "name": "Steal An Egg",
+          "rootPlaceId": 107778070777162
+        }
+      },
+      {
+        "id": 1123072533658443,
+        "name": "The Hollow 26",
+        "description": null,
+        "displayName": "The Hollow 26",
+        "displayDescription": null,
+        "enabled": true,
+        "iconImageId": 120838420544300,
+        "displayIconImageId": 120838420544300,
+        "created": "2026-10-20T14:16:24.086+00:00",
+        "updated": "2026-10-22T21:58:42.788+00:00",
+        "statistics": {
+          "pastDayAwardedCount": 4,
+          "awardedCount": 8229802,
+          "winRatePercentage": 0.0
+        },
+        "awardingUniverse": {
+          "id": 10563114921,
+          "name": "Steal An Egg",
+          "rootPlaceId": 107778070777162
+        }
+      },
+      {
+        "id": 4147949174938817,
+        "name": "The Jonas Brother Concert",
+        "description": null,
+        "displayName": "The Jonas Brother Concert",
+        "displayDescription": null,
+        "enabled": true,
+        "iconImageId": 135329860511483,
+        "displayIconImageId": 135329860511483,
+        "created": "2026-10-21T16:01:59.685+00:00",
+        "updated": "2026-10-31T16:06:21.374+00:00",
+        "statistics": {
+          "pastDayAwardedCount": 2214,
+          "awardedCount": 7418054,
+          "winRatePercentage": 0.0
+        },
+        "awardingUniverse": {
+          "id": 10563114921,
+          "name": "Steal An Egg",
+          "rootPlaceId": 107778070777162
+        }
+      }
+    ]
+  }
+}

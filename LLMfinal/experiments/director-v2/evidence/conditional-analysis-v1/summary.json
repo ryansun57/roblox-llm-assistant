@@ -1,0 +1,110 @@
+[
+  {
+    "case": "solo_coop-trend",
+    "status": 200,
+    "quality_retry": false,
+    "usage": {
+      "prompt_tokens": 1067,
+      "completion_tokens": 740,
+      "total_tokens": 1807
+    },
+    "profile": {
+      "team": "solo",
+      "weeks": 1,
+      "style": "cooperative",
+      "loss": "none",
+      "monetization": "off"
+    },
+    "plan_id": "3ac4c9ab396c26b2"
+  },
+  {
+    "case": "solo_coop-critique",
+    "status": 200,
+    "quality_retry": false,
+    "usage": {
+      "prompt_tokens": 1023,
+      "completion_tokens": 698,
+      "total_tokens": 1721
+    },
+    "profile": {
+      "team": "solo",
+      "weeks": 1,
+      "style": "cooperative",
+      "loss": "none",
+      "monetization": "off"
+    },
+    "plan_id": "3ac4c9ab396c26b2"
+  },
+  {
+    "case": "solo_coop-bm",
+    "status": 200,
+    "quality_retry": false,
+    "usage": {
+      "prompt_tokens": 940,
+      "completion_tokens": 612,
+      "total_tokens": 1552
+    },
+    "profile": {
+      "team": "solo",
+      "weeks": 1,
+      "style": "cooperative",
+      "loss": "none",
+      "monetization": "off"
+    },
+    "plan_id": "3ac4c9ab396c26b2"
+  },
+  {
+    "case": "team_comp-trend",
+    "status": 200,
+    "quality_retry": false,
+    "usage": {
+      "prompt_tokens": 1119,
+      "completion_tokens": 797,
+      "total_tokens": 1916
+    },
+    "profile": {
+      "team": "team",
+      "weeks": 4,
+      "style": "competitive",
+      "loss": "carried",
+      "monetization": "cosmetic"
+    },
+    "plan_id": "dd082d67ba38d985"
+  },
+  {
+    "case": "team_comp-critique",
+    "status": 200,
+    "quality_retry": false,
+    "usage": {
+      "prompt_tokens": 1063,
+      "completion_tokens": 743,
+      "total_tokens": 1806
+    },
+    "profile": {
+      "team": "team",
+      "weeks": 4,
+      "style": "competitive",
+      "loss": "carried",
+      "monetization": "cosmetic"
+    },
+    "plan_id": "dd082d67ba38d985"
+  },
+  {
+    "case": "team_comp-bm",
+    "status": 200,
+    "quality_retry": false,
+    "usage": {
+      "prompt_tokens": 1006,
+      "completion_tokens": 682,
+      "total_tokens": 1688
+    },
+    "profile": {
+      "team": "team",
+      "weeks": 4,
+      "style": "competitive",
+      "loss": "carried",
+      "monetization": "cosmetic"
+    },
+    "plan_id": "dd082d67ba38d985"
+  }
+]

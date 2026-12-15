@@ -1,0 +1,60 @@
+{
+  "http_status": 200,
+  "answer": "## 농장·생산 성장 · 코어 루프·기획 비평\n\n### 코어 루프\n\n**반복 행동**: 씨앗/생산물을 배치하고 → 성장/생산을 기다린다 → 수확·판매한다 → 농장을 확장한다.\n\n### 구조적 위험 1\n\n**위험과 영향**: 초반부터 긴 성장 시간이 첫 성공을 막거나 재도전을 포기하게 할 수 있다.\n\n**수정안**: 첫 작물은 짧게 수확하게 하고 다음 성장 대기 중에는 배치·정리 선택을 제공한다.\n\n**관찰 방법**: 수정 전후 첫 목표 완료와 실패 후 재도전·퇴장을 같은 기준으로 기록하고 문제가 생긴 행동 구간을 비교한다.\n\n### 구조적 위험 2\n\n**위험과 영향**: 오프라인 보상 때문에 접속 중 행동이 무의미 문제가 반복 행동의 선택과 보상 가치를 약하게 만들 수 있다.\n\n**수정안**: 오프라인은 기본 생산, 접속 중은 작물·배치 선택의 역할로 나눠 접속할 이유를 제안한다.\n\n**관찰 방법**: 해당 규칙을 바꾸기 전후 행동 선택·완료 시간·보상 유입과 소비를 기록한다. 기록 자체를 문제 해결로 간주하지 않는다.\n\n### 첫 제작 범위\n\n**우선 구현**: 작물 한 종류, 짧은 수확, 작은 땅 확장부터 구현하고 이 흐름의 성공·실패를 확인한 뒤 기능을 확장한다.\n\n이 내용은 참고 유형을 바탕으로 한 설계 제안입니다. 실제 흥행 원인·유지율·매출은 검증하지 않았습니다.",
+  "source": "type_analysis_llm",
+  "mode": "type_analysis",
+  "intent": "critique",
+  "guide_id": "farming",
+  "reference_place_ids": [
+    126884695634066,
+    137233438285284,
+    97598239454123,
+    74102906764176,
+    2772610559
+  ],
+  "sources": [
+    {
+      "title": "[⚖️] Grow a Garden 🌶️",
+      "url": "https://www.roblox.com/games/126884695634066",
+      "kind": "game"
+    },
+    {
+      "title": "Chicken Farm 🐣",
+      "url": "https://www.roblox.com/games/137233438285284",
+      "kind": "game"
+    },
+    {
+      "title": "Grow a Garden 2",
+      "url": "https://www.roblox.com/games/97598239454123",
+      "kind": "game"
+    },
+    {
+      "title": "Greedy Growers 🌱",
+      "url": "https://www.roblox.com/games/74102906764176",
+      "kind": "game"
+    },
+    {
+      "title": "Farming and Friends",
+      "url": "https://www.roblox.com/games/2772610559",
+      "kind": "game"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 762,
+    "completion_tokens": 347,
+    "total_tokens": 1109
+  },
+  "model_called": true,
+  "quality_retry": false,
+  "seconds": 2.7,
+  "finish_reason": "stop",
+  "checks": {
+    "studio_execution": "not_performed",
+    "analysis_validity": "authored_hypotheses_not_measured",
+    "semantic_correctness": "requires_review",
+    "review_flags": []
+  },
+  "generated_utc": "2026-11-26T00:17:00.319734+00:00",
+  "case_id": "farming-critique",
+  "elapsed_seconds": 2.72
+}

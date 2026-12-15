@@ -1,0 +1,30 @@
+{
+  "status": "single_player_smoke_passed",
+  "summary": "Studio 1인 핵심 루프·실패 후 재도전 확인",
+  "tested_date": "2026-12-14",
+  "method": "Studio Play client with Humanoid movement and ProximityPrompt InputHoldBegin/End; real server logic, no currency or phase edits",
+  "checks": [
+    "알 획득",
+    "괴수 추격",
+    "안전 귀환",
+    "부화·보상",
+    "중복 보상 방지",
+    "강화 비용",
+    "잔액 부족 거부",
+    "잡힌 뒤 재도전",
+    "펫 3마리 목표 달성"
+  ],
+  "pending": [
+    "2인 동시 획득·보상 분리",
+    "터치 기기",
+    "서버 퇴장·재접속"
+  ],
+  "evidence": "evidence/egg-rescue-20261214/studio-runtime.log",
+  "source_sha256": {
+    "Config.luau": "8716820f7d7ef5974f379a0f054bf163e37dd5f682d7b43f37d5e4f5285efbfd",
+    "Core.luau": "443fe82edfc46b558b858147a6dc91606254a975cd9415ce3dda3ce3cef82d3f",
+    "World.luau": "1d70ce9a1e5b6a55f0d1e383b74caa06627f9482bea1bfb3598151b520d2b64c",
+    "Server.server.luau": "c19e0798beaa13d0e641739b8a39fab5fb375f464990bcae47b2b00151a2b9a3",
+    "Client.client.luau": "970de84ecb6a73100bca9730c49afa16a2daa900a139a93a3973e4d4a2573ef3"
+  }
+}

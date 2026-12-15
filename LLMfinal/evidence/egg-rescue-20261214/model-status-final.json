@@ -1,0 +1,9 @@
+{
+  "app": "buildmate-chat-v06",
+  "context_engine": "lexical-state-v1",
+  "connected": true,
+  "model": "unsloth/Qwen2.5-Coder-3B-Instruct-bnb-4bit",
+  "mode": "base",
+  "egg_rules_available": true,
+  "rule_adapter_active": false
+}

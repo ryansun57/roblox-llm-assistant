@@ -1,0 +1,8 @@
+# Ubuntu / Python 3.11 or 3.12. Install a CUDA-enabled torch matching the server first.
+# Let Unsloth resolve its compatible transformers/peft/trl/bitsandbytes dependencies.
+unsloth
+transformers
+datasets
+trl
+accelerate
+matplotlib

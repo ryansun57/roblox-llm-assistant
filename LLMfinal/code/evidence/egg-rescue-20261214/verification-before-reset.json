@@ -1,0 +1,32 @@
+{
+  "status": "multiplayer_smoke_passed",
+  "summary": "Studio 2인 소유권·보상·도감·수입 분리 및 iPhone XR 터치 시뮬레이터 확인",
+  "tested_date": "2026-12-15",
+  "method": "Actual Studio server plus two Play clients, normal Humanoid movement and ProximityPrompt hold input. iPhone XR Device Simulator: native pointer-to-touch taps/drags; official VirtualInput mouse hold for egg pickup. Movement helper and observation-only camera changes; no rewards, ownership or phase edits.",
+  "checks": [
+    "기존 1인 수집·부화·3종 도감·목표 보상 검사 보존",
+    "2인 같은 알 동시 획득: 정확히 한 명만 운반",
+    "각자 펫·도감·20/30코인 보상 분리",
+    "종류별 수입 +1/+2와 은행 분리",
+    "각자의 수입 회수가 상대방 코인을 변경하지 않음",
+    "은행 500 도달 후 12초 이상 상한 유지",
+    "iPhone XR 가로·세로 HUD, 도감 열기·닫기, HUD 접기·펼치기",
+    "터치 조이스틱 입력·이동 반응과 점프",
+    "에뮬레이터 화면 알 버튼 0.8초 입력→획득·귀환·부화",
+    "화면 회수 버튼: 20→30코인; 강화 버튼: 30→10코인·1강"
+  ],
+  "pending": [
+    "실제 휴대폰·여러 기기 및 동시 멀티터치",
+    "캐릭터 리셋·퇴장·재접속 전체 시나리오",
+    "2인 터치 조작 동시 사용"
+  ],
+  "evidence": "evidence/egg-rescue-20261214/multiplayer-touch-runtime.txt",
+  "proof_image": "evidence/egg-rescue-20261214/multiplayer-final-verified.png",
+  "source_sha256": {
+    "Config.luau": "0c7030eefed0e0c43db8a7a68e95c5d2831b9e4e165012a9798930eb43694c04",
+    "Core.luau": "47bc0ca19bbaf64c0045b3a8485592efacf02d5e4619148ca2f1dadbe59a01cb",
+    "World.luau": "7690b72ec62d48e0fc95dd33442b2d0b90f9c79c92a1283cb87e73d2f2312de1",
+    "Server.server.luau": "09b256c393ca9a33912fe21aed677b2e0389d1e46855dff02acde12edf22db6c",
+    "Client.client.luau": "5548fdc1a0dd5b69d778fbd1c759571bd739bf8ef1b522ae405a8a42a17c49c2"
+  }
+}

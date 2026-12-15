@@ -1,0 +1,226 @@
+{
+  "request": {
+    "mode": "type_analysis",
+    "analysis_type": "steal_egg_deep",
+    "analysis_task": "consult",
+    "question": "고인물이 너무 빨라서 못 이겨",
+    "design_profile": {
+      "team": "solo",
+      "weeks": 2,
+      "style": "competitive",
+      "loss": "established",
+      "monetization": "off"
+    },
+    "case_state": {
+      "version": "focused-consult-v1",
+      "topic": "first_loss",
+      "profile": {
+        "team": "solo",
+        "weeks": 2,
+        "style": "competitive",
+        "loss": "established",
+        "monetization": "off"
+      },
+      "timebox": "selected_weeks"
+    },
+    "case_topic": "growth_gap"
+  },
+  "status": 200,
+  "response": {
+    "answer": "## 성장한 이용자의 속도가 너무 빠르다면?\n\n### 이번 추천\n\n경쟁 회차에만 공통 속도 범위\n\n첫 버전은 경쟁 회차에서만 공통 속도 범위를 비교할 것을 권한다. 성장별 매칭보다 친구를 나누지 않고 한 경로에서 시험할 수 있다. 대신 강화한 속도를 겨루기에 못 쓰는 대가가 있어 개인 진행에서의 강화 가치를 따로 남겨야 한다.\n\n**조건**: 혼자 개발 / 2주 목표 / 경쟁 중심 / 성장 자산까지 손실 / 첫 버전 결제 제외\n\n### 원인 가설과 확인 범위\n\n빠른 이용자의 귀환 성공이 높아도 속도·경로 숙련·입력 기기·서버 지연이 함께 다를 수 있다. 공통 속도와 같은 경로에서 먼저 비교해 격차가 조작 문제인지 성장 수치 문제인지 나누는 것이 우리 검증 가설이다.\n\n원작 설명은 러닝머신 속도 훈련과 알 약탈을 안내한다. 실제 속도 공식·상한·약탈 판정·신규 보호·매칭은 공개 설명만으로 확인하지 못했다. 성장 격차가 이탈의 원인이라는 가설도 검증 전이다. 아래 대안은 우리 시제품 제안이다.\n\n### 경쟁 회차에만 공통 속도 범위 · 추천\n\n**규칙**: 성장 속도는 개인 진행에 남기고, 같은 목표로 겨루는 회차에서만 공통 속도 범위로 비교한다.\n\n**얻는 것**: 성장 수치와 조작·경로 선택의 영향을 구분하기 쉽다.\n\n**대가**: 강화한 속도를 경쟁에 못 쓰면 성장 가치가 약해진다. 갑자기 느려지는 이유와 적용 경계를 안내해야 한다.\n\n**악용·실패 대응**: 클라이언트가 회차 이탈·재진입으로 상한을 피하지 못하게 서버 회차 상태와 적용 속도를 확인한다.\n\n### 위험과 보상이 다른 경로\n\n**규칙**: 느려도 접근 가능한 기본 경로와 선택형 위험 경로를 나누고 기본 진행을 보장한다.\n\n**얻는 것**: 친구를 다른 서버로 나누지 않으면서 경로 선택을 남긴다.\n\n**대가**: 빠른 이용자가 안전 경로까지 독점하면 해결되지 않는다. 숨은 최적 경로가 하나뿐이면 선택은 형식이 된다.\n\n**악용·실패 대응**: 진입 캠핑·짧은 경로 왕복 독점과 보호 구간에서 일반 희귀 알 운반을 시험한다.\n\n### 성장 단계별 상대 구분\n\n**규칙**: 성장 단계가 가까운 이용자끼리 경쟁하는 안이다.\n\n**얻는 것**: 수치 격차를 줄인 상대와 겨룰 수 있다.\n\n**대가**: 친구가 갈리고 인원이 적으면 대기·빈 회차가 늘어난다. 표시 레벨만 같아도 실제 속도·장비는 다를 수 있다.\n\n**악용·실패 대응**: 일부러 성장 수치를 낮춰 초보 그룹에 들어오거나 파티를 이용하는 경우를 검토한다.\n\n### 선택안을 검증하는 방법\n\n클라이언트가 회차 이탈·재진입으로 상한을 피하지 못하게 서버 회차 상태와 적용 속도를 확인한다. 정상 이용자의 늦은 요청과 악용을 구분하고, 한 번의 이상 신호만으로 영구 제재를 정하지 않는다.\n\n신규·성장 이용자의 같은 경로 귀환 성공·실패 후 재시도와 다음 강화까지 시간을 나눈다. 공통 속도에서도 실패하면 조작·경로 문제를 먼저 본다. 서버 지연과 입력 기기도 구분하며 실패 전부를 성장 격차 탓으로 돌리지 않는다.\n\n### 추천을 바꿀 조건\n\n공통 속도에서도 초보가 실패하면 상한을 더 낮추기보다 경로·회피 기회·안내를 확인한다. 조작은 가능한데 성장 속도 가치가 사라졌다는 관찰이 남으면 위험 경로를 나누는 안을 비교한다. 인원이 적은 단계에서 매칭을 먼저 붙이지 않는다.\n\n### 구현 실패 경로\n\n- 같은 경로·같은 속도로 초보/숙련 조작 차이부터 비교\n\n- 경쟁 진입·퇴장·사망·재접속 후 속도 적용 복구\n\n- 빠른 이용자의 안전 경로 독점과 초보의 재시도 가능 여부\n\n- 협동에서는 뒤처진 이용자의 기여와 목표 완료 참여 확인\n\n### 개발 에이전트에게 전달할 요청문\n\n우리 시제품 제안이며 원작 구현이 아니다. 조건: 혼자 개발 / 2주 목표 / 경쟁 중심 / 성장 자산까지 손실 / 첫 버전 결제 제외\n선택안: 경쟁 회차에만 공통 속도 범위\n개인 성장 속도와 경쟁 회차 적용 속도를 별도 상태로 설계하라. 실제 수치와 상한은 가정값이라고 표시하고 서버가 회차·경계·원래 속도 복구를 결정하게 하라. 진입/퇴장/사망/재접속/파티/입력 기기 차이의 시험표를 먼저 작성하라. 별도 매칭은 선택한 안일 때만 포함하라.\n\n대안·선정 기준은 작성한 자료이며 Qwen이 관련 초안을 정리한다. 원작 직접 관찰·이용자 효과 측정·Studio 실행·새 LoRA 학습 결과가 아니다.\n\n작성한 사례·조건 해석 규칙을 Qwen이 정리한 제안이다. 임의의 질문을 완벽히 이해하거나 실제 게임·Studio를 실행한 결과는 아니다.",
+    "source": "type_analysis_llm",
+    "mode": "type_analysis",
+    "intent": "growth_gap",
+    "generation_method": "model_edits_retrieved_design_case",
+    "new_lora_training": false,
+    "design_profile": {
+      "team": "solo",
+      "weeks": 2,
+      "style": "competitive",
+      "loss": "established",
+      "monetization": "off"
+    },
+    "decision_plan": {
+      "version": "egg-conditional-v1",
+      "profile": {
+        "team": "solo",
+        "weeks": 2,
+        "style": "competitive",
+        "loss": "established",
+        "monetization": "off"
+      },
+      "summary": "혼자 개발 / 2주 목표 / 경쟁 중심 / 성장 자산까지 손실 / 첫 버전 결제 제외",
+      "recommendation": "성장 자산 손실을 포함하되 손실 상한과 회복 경로를 먼저 정하는 경쟁 시제품",
+      "reason": "사용자가 선택한 높은 손실을 유지하려면 소유권 이전과 실패 후 회복을 같은 기능으로 설계해야 한다.",
+      "tradeoff": "기지 방어의 긴장은 커지지만 반복 패배가 다음 성장 기회까지 막을 수 있다.",
+      "alternative": "기간 안에 회복·동시 요청 시험을 못 하면 운반 중 알 손실로 줄이는 변경안을 권한다. 선택을 자동 변경한 것은 아니다.",
+      "included": [
+        "알 하나 획득·귀환",
+        "짧은 부화와 펫 하나의 수입",
+        "강화 한 번과 다음 목표",
+        "성장 자산 한 종류의 손실",
+        "손실 상한·회복 경로·소유권 이전 검증"
+      ],
+      "excluded": [
+        "거래",
+        "여러 지역·이벤트 상점",
+        "자동 매칭",
+        "실제 결제·상점·영수증 처리"
+      ],
+      "capacity": "혼자 짧게 제작하므로 맵·알·펫은 각각 하나, 동시 개발보다 순서대로 검증하는 범위를 권한다.",
+      "payment_decision": "이번 버전에는 결제를 구현하지 않는다. BM 분석은 원작 이해와 향후 설계 기록으로만 남긴다.",
+      "risks": [
+        "짧은 1인 개발과 성장 자산 손실은 구현 부담이 크다. 회복·동시 요청 검증이 불가능하면 손실 범위 축소를 결정해야 한다."
+      ],
+      "roadmap": [
+        {
+          "phase": "먼저",
+          "work": "알 하나 획득·귀환 → 짧은 부화와 펫 하나의 수입 → 강화 한 번과 다음 목표"
+        },
+        {
+          "phase": "그다음",
+          "work": "성장 자산 한 종류의 손실 / 손실 상한·회복 경로·소유권 이전 검증"
+        },
+        {
+          "phase": "마지막",
+          "work": "이번 버전에는 결제를 구현하지 않는다. BM 분석은 원작 이해와 향후 설계 기록으로만 남긴다. 성공·실패 경로를 시험하고 결과를 기록한다."
+        }
+      ],
+      "next_task": "알 하나를 가져와 부화하고 첫 수입을 얻는 흐름을 정의한다. 성공과 운반 실패 때의 소유 상태를 나란히 적는다.",
+      "acceptance": [
+        "성장 자산을 잃은 사람에게 재시도 경로가 남는가",
+        "동시 요청·퇴장에도 소유권이 복제되지 않는가",
+        "첫 강화 전후의 차이를 관찰할 수 있는가"
+      ],
+      "schedule_note": "2주는 사용자가 정한 목표 기간이다. 완료 가능성을 보장한 일정은 아니다.",
+      "origin": "application_decision_rules_not_model_inference",
+      "plan_id": "dd8187315ec7acb2"
+    },
+    "case_state": {
+      "version": "focused-consult-v1",
+      "topic": "growth_gap",
+      "profile": {
+        "team": "solo",
+        "weeks": 2,
+        "style": "competitive",
+        "loss": "established",
+        "monetization": "off"
+      },
+      "timebox": "selected_weeks"
+    },
+    "case_changes": [
+      "분석 주제 변경: 첫 손실·재도전 → 성장 격차"
+    ],
+    "design_artifact": {
+      "plan": {
+        "version": "egg-conditional-v1",
+        "profile": {
+          "team": "solo",
+          "weeks": 2,
+          "style": "competitive",
+          "loss": "established",
+          "monetization": "off"
+        },
+        "summary": "혼자 개발 / 2주 목표 / 경쟁 중심 / 성장 자산까지 손실 / 첫 버전 결제 제외",
+        "recommendation": "성장 자산 손실을 포함하되 손실 상한과 회복 경로를 먼저 정하는 경쟁 시제품",
+        "reason": "사용자가 선택한 높은 손실을 유지하려면 소유권 이전과 실패 후 회복을 같은 기능으로 설계해야 한다.",
+        "tradeoff": "기지 방어의 긴장은 커지지만 반복 패배가 다음 성장 기회까지 막을 수 있다.",
+        "alternative": "기간 안에 회복·동시 요청 시험을 못 하면 운반 중 알 손실로 줄이는 변경안을 권한다. 선택을 자동 변경한 것은 아니다.",
+        "included": [
+          "알 하나 획득·귀환",
+          "짧은 부화와 펫 하나의 수입",
+          "강화 한 번과 다음 목표",
+          "성장 자산 한 종류의 손실",
+          "손실 상한·회복 경로·소유권 이전 검증"
+        ],
+        "excluded": [
+          "거래",
+          "여러 지역·이벤트 상점",
+          "자동 매칭",
+          "실제 결제·상점·영수증 처리"
+        ],
+        "capacity": "혼자 짧게 제작하므로 맵·알·펫은 각각 하나, 동시 개발보다 순서대로 검증하는 범위를 권한다.",
+        "payment_decision": "이번 버전에는 결제를 구현하지 않는다. BM 분석은 원작 이해와 향후 설계 기록으로만 남긴다.",
+        "risks": [
+          "짧은 1인 개발과 성장 자산 손실은 구현 부담이 크다. 회복·동시 요청 검증이 불가능하면 손실 범위 축소를 결정해야 한다."
+        ],
+        "roadmap": [
+          {
+            "phase": "먼저",
+            "work": "알 하나 획득·귀환 → 짧은 부화와 펫 하나의 수입 → 강화 한 번과 다음 목표"
+          },
+          {
+            "phase": "그다음",
+            "work": "성장 자산 한 종류의 손실 / 손실 상한·회복 경로·소유권 이전 검증"
+          },
+          {
+            "phase": "마지막",
+            "work": "이번 버전에는 결제를 구현하지 않는다. BM 분석은 원작 이해와 향후 설계 기록으로만 남긴다. 성공·실패 경로를 시험하고 결과를 기록한다."
+          }
+        ],
+        "next_task": "알 하나를 가져와 부화하고 첫 수입을 얻는 흐름을 정의한다. 성공과 운반 실패 때의 소유 상태를 나란히 적는다.",
+        "acceptance": [
+          "성장 자산을 잃은 사람에게 재시도 경로가 남는가",
+          "동시 요청·퇴장에도 소유권이 복제되지 않는가",
+          "첫 강화 전후의 차이를 관찰할 수 있는가"
+        ],
+        "schedule_note": "2주는 사용자가 정한 목표 기간이다. 완료 가능성을 보장한 일정은 아니다.",
+        "origin": "application_decision_rules_not_model_inference",
+        "plan_id": "dd8187315ec7acb2"
+      },
+      "task": "growth_gap",
+      "analysis_sections": {
+        "choice_id": "round_cap",
+        "diagnosis": "빠른 이용자의 귀환 성공이 높아도 속도·경로 숙련·입력 기기·서버 지연이 함께 다를 수 있다. 공통 속도와 같은 경로에서 먼저 비교해 격차가 조작 문제인지 성장 수치 문제인지 나누는 것이 우리 검증 가설이다.",
+        "choice_reason": "첫 버전은 경쟁 회차에서만 공통 속도 범위를 비교할 것을 권한다. 성장별 매칭보다 친구를 나누지 않고 한 경로에서 시험할 수 있다. 대신 강화한 속도를 겨루기에 못 쓰는 대가가 있어 개인 진행에서의 강화 가치를 따로 남겨야 한다.",
+        "abuse_response": "클라이언트가 회차 이탈·재진입으로 상한을 피하지 못하게 서버 회차 상태와 적용 속도를 확인한다. 정상 이용자의 늦은 요청과 악용을 구분하고, 한 번의 이상 신호만으로 영구 제재를 정하지 않는다.",
+        "test_decision": "신규·성장 이용자의 같은 경로 귀환 성공·실패 후 재시도와 다음 강화까지 시간을 나눈다. 공통 속도에서도 실패하면 조작·경로 문제를 먼저 본다. 서버 지연과 입력 기기도 구분하며 실패 전부를 성장 격차 탓으로 돌리지 않는다.",
+        "revise_when": "공통 속도에서도 초보가 실패하면 상한을 더 낮추기보다 경로·회피 기회·안내를 확인한다. 조작은 가능한데 성장 속도 가치가 사라졌다는 관찰이 남으면 위험 경로를 나누는 안을 비교한다. 인원이 적은 단계에서 매칭을 먼저 붙이지 않는다."
+      },
+      "analysis_origin": "qwen_generated_from_conditioned_research_notes",
+      "studio_execution": "not_performed"
+    },
+    "guide_id": "base",
+    "reference_place_ids": [
+      107778070777162
+    ],
+    "sources": [
+      {
+        "title": "Steal An Egg · 제작자 공개 설명",
+        "url": "https://www.roblox.com/games/107778070777162/Steal-An-Egg"
+      },
+      {
+        "title": "서버 입력·권한 검증",
+        "url": "https://create.roblox.com/docs/scripting/security/client-server-boundary"
+      },
+      {
+        "title": "진행 단계 분석",
+        "url": "https://create.roblox.com/docs/production/analytics/funnel-events"
+      },
+      {
+        "title": "복귀율 정의",
+        "url": "https://create.roblox.com/docs/production/analytics/retention"
+      },
+      {
+        "title": "서버 데이터 저장",
+        "url": "https://create.roblox.com/docs/cloud-services/data-stores"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 791,
+      "completion_tokens": 451,
+      "total_tokens": 1242
+    },
+    "model_called": true,
+    "quality_retry": false,
+    "seconds": 3.4,
+    "finish_reason": "stop",
+    "checks": {
+      "studio_execution": "not_performed",
+      "analysis_validity": "authored_hypotheses_not_measured",
+      "semantic_correctness": "requires_review",
+      "review_flags": []
+    },
+    "generated_utc": "2026-11-26T02:30:07.508059+00:00"
+  }
+}

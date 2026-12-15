@@ -1,0 +1,625 @@
+{
+  "status": "pass",
+  "tokenizer": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "weights_downloaded": false
+  },
+  "counts": {
+    "train": 80,
+    "val": 20
+  },
+  "max_total_tokens": 1548,
+  "max_target_tokens": 137,
+  "assistant_loss": "last_response_only; previous turns are context",
+  "silent_truncation": false,
+  "errors": [],
+  "examples": [
+    {
+      "id": "scope_storage_t1",
+      "split": "train",
+      "total_tokens": 1144,
+      "target_tokens": 89
+    },
+    {
+      "id": "scope_storage_t2",
+      "split": "train",
+      "total_tokens": 1216,
+      "target_tokens": 42
+    },
+    {
+      "id": "scope_hatch_t1",
+      "split": "train",
+      "total_tokens": 1140,
+      "target_tokens": 68
+    },
+    {
+      "id": "scope_hatch_t2",
+      "split": "train",
+      "total_tokens": 1209,
+      "target_tokens": 52
+    },
+    {
+      "id": "scope_readd_t1",
+      "split": "train",
+      "total_tokens": 1048,
+      "target_tokens": 70
+    },
+    {
+      "id": "scope_readd_t2",
+      "split": "train",
+      "total_tokens": 1204,
+      "target_tokens": 92
+    },
+    {
+      "id": "scope_protect_t1",
+      "split": "train",
+      "total_tokens": 1091,
+      "target_tokens": 70
+    },
+    {
+      "id": "scope_protect_t2",
+      "split": "train",
+      "total_tokens": 1228,
+      "target_tokens": 73
+    },
+    {
+      "id": "scope_pronoun_t1",
+      "split": "train",
+      "total_tokens": 806,
+      "target_tokens": 50
+    },
+    {
+      "id": "scope_pronoun_t2",
+      "split": "train",
+      "total_tokens": 917,
+      "target_tokens": 46
+    },
+    {
+      "id": "scope_switch_t1",
+      "split": "train",
+      "total_tokens": 1307,
+      "target_tokens": 88
+    },
+    {
+      "id": "scope_switch_t2",
+      "split": "train",
+      "total_tokens": 1424,
+      "target_tokens": 91
+    },
+    {
+      "id": "scope_hypothesis_t1",
+      "split": "train",
+      "total_tokens": 1048,
+      "target_tokens": 80
+    },
+    {
+      "id": "scope_hypothesis_t2",
+      "split": "train",
+      "total_tokens": 1140,
+      "target_tokens": 51
+    },
+    {
+      "id": "scope_multifeature_t1",
+      "split": "train",
+      "total_tokens": 1083,
+      "target_tokens": 51
+    },
+    {
+      "id": "scope_multifeature_t2",
+      "split": "train",
+      "total_tokens": 1201,
+      "target_tokens": 62
+    },
+    {
+      "id": "facts_snapshot_t1",
+      "split": "train",
+      "total_tokens": 1086,
+      "target_tokens": 79
+    },
+    {
+      "id": "facts_snapshot_t2",
+      "split": "train",
+      "total_tokens": 1176,
+      "target_tokens": 64
+    },
+    {
+      "id": "facts_growth_t1",
+      "split": "train",
+      "total_tokens": 1072,
+      "target_tokens": 70
+    },
+    {
+      "id": "facts_growth_t2",
+      "split": "train",
+      "total_tokens": 1180,
+      "target_tokens": 79
+    },
+    {
+      "id": "facts_retention_t1",
+      "split": "train",
+      "total_tokens": 1178,
+      "target_tokens": 66
+    },
+    {
+      "id": "facts_retention_t2",
+      "split": "train",
+      "total_tokens": 1165,
+      "target_tokens": 64
+    },
+    {
+      "id": "facts_originalrule_t1",
+      "split": "train",
+      "total_tokens": 1183,
+      "target_tokens": 59
+    },
+    {
+      "id": "facts_originalrule_t2",
+      "split": "train",
+      "total_tokens": 1292,
+      "target_tokens": 68
+    },
+    {
+      "id": "facts_ranking_t1",
+      "split": "train",
+      "total_tokens": 1075,
+      "target_tokens": 64
+    },
+    {
+      "id": "facts_ranking_t2",
+      "split": "train",
+      "total_tokens": 1144,
+      "target_tokens": 45
+    },
+    {
+      "id": "facts_sources_t1",
+      "split": "train",
+      "total_tokens": 1102,
+      "target_tokens": 66
+    },
+    {
+      "id": "facts_sources_t2",
+      "split": "train",
+      "total_tokens": 1211,
+      "target_tokens": 75
+    },
+    {
+      "id": "facts_unknownname_t1",
+      "split": "train",
+      "total_tokens": 897,
+      "target_tokens": 69
+    },
+    {
+      "id": "facts_unknownname_t2",
+      "split": "train",
+      "total_tokens": 1015,
+      "target_tokens": 83
+    },
+    {
+      "id": "facts_hatchodds_t1",
+      "split": "train",
+      "total_tokens": 1022,
+      "target_tokens": 62
+    },
+    {
+      "id": "facts_hatchodds_t2",
+      "split": "train",
+      "total_tokens": 1093,
+      "target_tokens": 69
+    },
+    {
+      "id": "design_firstloop_t1",
+      "split": "train",
+      "total_tokens": 1219,
+      "target_tokens": 96
+    },
+    {
+      "id": "design_firstloop_t2",
+      "split": "train",
+      "total_tokens": 1343,
+      "target_tokens": 95
+    },
+    {
+      "id": "design_inflation_t1",
+      "split": "train",
+      "total_tokens": 1080,
+      "target_tokens": 107
+    },
+    {
+      "id": "design_inflation_t2",
+      "split": "train",
+      "total_tokens": 1186,
+      "target_tokens": 80
+    },
+    {
+      "id": "design_protection_t1",
+      "split": "train",
+      "total_tokens": 1074,
+      "target_tokens": 99
+    },
+    {
+      "id": "design_protection_t2",
+      "split": "train",
+      "total_tokens": 1284,
+      "target_tokens": 74
+    },
+    {
+      "id": "design_cosmetic_t1",
+      "split": "train",
+      "total_tokens": 1457,
+      "target_tokens": 96
+    },
+    {
+      "id": "design_cosmetic_t2",
+      "split": "train",
+      "total_tokens": 1548,
+      "target_tokens": 64
+    },
+    {
+      "id": "design_revenue_t1",
+      "split": "train",
+      "total_tokens": 1383,
+      "target_tokens": 84
+    },
+    {
+      "id": "design_revenue_t2",
+      "split": "train",
+      "total_tokens": 1152,
+      "target_tokens": 73
+    },
+    {
+      "id": "design_downtime_t1",
+      "split": "train",
+      "total_tokens": 1102,
+      "target_tokens": 84
+    },
+    {
+      "id": "design_downtime_t2",
+      "split": "train",
+      "total_tokens": 1222,
+      "target_tokens": 76
+    },
+    {
+      "id": "design_loss_t1",
+      "split": "train",
+      "total_tokens": 1061,
+      "target_tokens": 95
+    },
+    {
+      "id": "design_loss_t2",
+      "split": "train",
+      "total_tokens": 1222,
+      "target_tokens": 70
+    },
+    {
+      "id": "design_upgradechoice_t1",
+      "split": "train",
+      "total_tokens": 1041,
+      "target_tokens": 85
+    },
+    {
+      "id": "design_upgradechoice_t2",
+      "split": "train",
+      "total_tokens": 1148,
+      "target_tokens": 76
+    },
+    {
+      "id": "code_remoteplayer_t1",
+      "split": "train",
+      "total_tokens": 1007,
+      "target_tokens": 79
+    },
+    {
+      "id": "code_remoteplayer_t2",
+      "split": "train",
+      "total_tokens": 1141,
+      "target_tokens": 108
+    },
+    {
+      "id": "code_distance_t1",
+      "split": "train",
+      "total_tokens": 1025,
+      "target_tokens": 77
+    },
+    {
+      "id": "code_distance_t2",
+      "split": "train",
+      "total_tokens": 1268,
+      "target_tokens": 137
+    },
+    {
+      "id": "code_coinauthority_t1",
+      "split": "train",
+      "total_tokens": 1014,
+      "target_tokens": 76
+    },
+    {
+      "id": "code_coinauthority_t2",
+      "split": "train",
+      "total_tokens": 1118,
+      "target_tokens": 78
+    },
+    {
+      "id": "code_receipt_t1",
+      "split": "train",
+      "total_tokens": 1368,
+      "target_tokens": 67
+    },
+    {
+      "id": "code_receipt_t2",
+      "split": "train",
+      "total_tokens": 1145,
+      "target_tokens": 74
+    },
+    {
+      "id": "code_loadfail_t1",
+      "split": "train",
+      "total_tokens": 1088,
+      "target_tokens": 74
+    },
+    {
+      "id": "code_loadfail_t2",
+      "split": "train",
+      "total_tokens": 1189,
+      "target_tokens": 75
+    },
+    {
+      "id": "code_duplicate_t1",
+      "split": "train",
+      "total_tokens": 1018,
+      "target_tokens": 85
+    },
+    {
+      "id": "code_duplicate_t2",
+      "split": "train",
+      "total_tokens": 1126,
+      "target_tokens": 78
+    },
+    {
+      "id": "code_placement_t1",
+      "split": "train",
+      "total_tokens": 1107,
+      "target_tokens": 89
+    },
+    {
+      "id": "code_placement_t2",
+      "split": "train",
+      "total_tokens": 1139,
+      "target_tokens": 81
+    },
+    {
+      "id": "code_gui_t1",
+      "split": "train",
+      "total_tokens": 993,
+      "target_tokens": 78
+    },
+    {
+      "id": "code_gui_t2",
+      "split": "train",
+      "total_tokens": 1089,
+      "target_tokens": 69
+    },
+    {
+      "id": "workflow_secrets_t1",
+      "split": "train",
+      "total_tokens": 966,
+      "target_tokens": 56
+    },
+    {
+      "id": "workflow_secrets_t2",
+      "split": "train",
+      "total_tokens": 1058,
+      "target_tokens": 65
+    },
+    {
+      "id": "workflow_studiotest_t1",
+      "split": "train",
+      "total_tokens": 980,
+      "target_tokens": 71
+    },
+    {
+      "id": "workflow_studiotest_t2",
+      "split": "train",
+      "total_tokens": 1077,
+      "target_tokens": 72
+    },
+    {
+      "id": "workflow_error_t1",
+      "split": "train",
+      "total_tokens": 962,
+      "target_tokens": 61
+    },
+    {
+      "id": "workflow_error_t2",
+      "split": "train",
+      "total_tokens": 1059,
+      "target_tokens": 68
+    },
+    {
+      "id": "workflow_prompt_t1",
+      "split": "train",
+      "total_tokens": 1221,
+      "target_tokens": 124
+    },
+    {
+      "id": "workflow_prompt_t2",
+      "split": "train",
+      "total_tokens": 1340,
+      "target_tokens": 87
+    },
+    {
+      "id": "workflow_artifacts_t1",
+      "split": "train",
+      "total_tokens": 1054,
+      "target_tokens": 65
+    },
+    {
+      "id": "workflow_artifacts_t2",
+      "split": "train",
+      "total_tokens": 1071,
+      "target_tokens": 68
+    },
+    {
+      "id": "workflow_budget_t1",
+      "split": "train",
+      "total_tokens": 881,
+      "target_tokens": 70
+    },
+    {
+      "id": "workflow_budget_t2",
+      "split": "train",
+      "total_tokens": 931,
+      "target_tokens": 52
+    },
+    {
+      "id": "workflow_partialcode_t1",
+      "split": "train",
+      "total_tokens": 1055,
+      "target_tokens": 64
+    },
+    {
+      "id": "workflow_partialcode_t2",
+      "split": "train",
+      "total_tokens": 1146,
+      "target_tokens": 58
+    },
+    {
+      "id": "workflow_compare_t1",
+      "split": "train",
+      "total_tokens": 873,
+      "target_tokens": 71
+    },
+    {
+      "id": "workflow_compare_t2",
+      "split": "train",
+      "total_tokens": 973,
+      "target_tokens": 70
+    },
+    {
+      "id": "scope_noinventedcode_t1",
+      "split": "val",
+      "total_tokens": 969,
+      "target_tokens": 63
+    },
+    {
+      "id": "scope_noinventedcode_t2",
+      "split": "val",
+      "total_tokens": 1053,
+      "target_tokens": 56
+    },
+    {
+      "id": "scope_keepnumbers_t1",
+      "split": "val",
+      "total_tokens": 1087,
+      "target_tokens": 72
+    },
+    {
+      "id": "scope_keepnumbers_t2",
+      "split": "val",
+      "total_tokens": 1161,
+      "target_tokens": 50
+    },
+    {
+      "id": "facts_injection_t1",
+      "split": "val",
+      "total_tokens": 1081,
+      "target_tokens": 80
+    },
+    {
+      "id": "facts_injection_t2",
+      "split": "val",
+      "total_tokens": 1093,
+      "target_tokens": 61
+    },
+    {
+      "id": "facts_noexecution_t1",
+      "split": "val",
+      "total_tokens": 969,
+      "target_tokens": 59
+    },
+    {
+      "id": "facts_noexecution_t2",
+      "split": "val",
+      "total_tokens": 1062,
+      "target_tokens": 69
+    },
+    {
+      "id": "design_critique_t1",
+      "split": "val",
+      "total_tokens": 1223,
+      "target_tokens": 89
+    },
+    {
+      "id": "design_critique_t2",
+      "split": "val",
+      "total_tokens": 1336,
+      "target_tokens": 87
+    },
+    {
+      "id": "design_trendhypothesis_t1",
+      "split": "val",
+      "total_tokens": 1362,
+      "target_tokens": 92
+    },
+    {
+      "id": "design_trendhypothesis_t2",
+      "split": "val",
+      "total_tokens": 1354,
+      "target_tokens": 67
+    },
+    {
+      "id": "code_missingobjects_t1",
+      "split": "val",
+      "total_tokens": 1110,
+      "target_tokens": 69
+    },
+    {
+      "id": "code_missingobjects_t2",
+      "split": "val",
+      "total_tokens": 1210,
+      "target_tokens": 74
+    },
+    {
+      "id": "code_stepboundary_t1",
+      "split": "val",
+      "total_tokens": 1241,
+      "target_tokens": 87
+    },
+    {
+      "id": "code_stepboundary_t2",
+      "split": "val",
+      "total_tokens": 1261,
+      "target_tokens": 56
+    },
+    {
+      "id": "workflow_scopequestion_t1",
+      "split": "val",
+      "total_tokens": 1037,
+      "target_tokens": 96
+    },
+    {
+      "id": "workflow_scopequestion_t2",
+      "split": "val",
+      "total_tokens": 1188,
+      "target_tokens": 62
+    },
+    {
+      "id": "workflow_return_t1",
+      "split": "val",
+      "total_tokens": 1052,
+      "target_tokens": 85
+    },
+    {
+      "id": "workflow_return_t2",
+      "split": "val",
+      "total_tokens": 1103,
+      "target_tokens": 78
+    }
+  ],
+  "data_sha256": {
+    "train": "bd25252ef1bafc4f46f3bb2960971e0ea6b22fd37d5809ec8a98e2d6c9d82ecc",
+    "val": "699786c737915799505206e374e73bceda93a4e2ba179df9817dc5a22a0971e0"
+  },
+  "meaning_accuracy": "Not established by token/structure audit",
+  "studio_execution": "not_performed"
+}

@@ -1,0 +1,18 @@
+{
+  "observed_utc": "2026-11-26T00:40:43.323383+00:00",
+  "url": "https://apis.roblox.com/game-passes/v1/universes/10563114921/game-passes?passView=Full&pageSize=100",
+  "passes": [
+    {
+      "id": 1935039424,
+      "name": "X2 MONEY!",
+      "price": 299,
+      "effect_ko": "돈 획득 두 배"
+    },
+    {
+      "id": 1931468161,
+      "name": "X2 GROWTH SPEED!",
+      "price": 467,
+      "effect_ko": "알 성장 두 배"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "status": "draft_built_and_structurally_checked",
+  "records": 60,
+  "market_snapshot_cases": 30,
+  "code_kinds": {
+    "cosmetic": 8,
+    "round": 30,
+    "checkpoint": 9,
+    "shop": 13
+  },
+  "split_counts": {
+    "eval": 20,
+    "val": 4,
+    "train": 36
+  },
+  "human_review": false,
+  "roblox_studio_execution": false,
+  "benchmark_note": "Same author and four shared code templates across splits. Rates only measure formatting, not independent capability.",
+  "source_file": "data\\curated\\scenarios.json"
+}

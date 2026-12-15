@@ -1,0 +1,16 @@
+{
+  "app": "buildmate-prompt-ablation-v1",
+  "status": "complete_review_required",
+  "stage": "complete",
+  "completed_cases": 8,
+  "total_cases": 8,
+  "updated_utc": "2026-11-25T13:44:24.741928+00:00",
+  "training_started": false,
+  "site_changed": false,
+  "free_mib_before": 9045,
+  "current_case": "reg_build_03",
+  "input_condition": "legacy",
+  "model_condition": "base",
+  "actual_generations": 42,
+  "peak_reserved_mib": 3274
+}

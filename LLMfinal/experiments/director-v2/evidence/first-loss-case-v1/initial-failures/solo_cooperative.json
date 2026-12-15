@@ -1,0 +1,28 @@
+{
+  "request": {
+    "mode": "type_analysis",
+    "analysis_type": "steal_egg_deep",
+    "analysis_task": "first_loss",
+    "design_profile": {
+      "team": "solo",
+      "weeks": 1,
+      "style": "cooperative",
+      "loss": "none",
+      "monetization": "off"
+    }
+  },
+  "status": 502,
+  "response": {
+    "error": "분석 초안이 형식·중복·수익화 조건 검사를 통과하지 못했습니다. 잘못된 초안을 표시하지 않았습니다.",
+    "quality_faults": [
+      "손실 분석이 반복됐습니다.",
+      "손실 분석 설명의 길이·형식을 확인하세요."
+    ],
+    "usage": {
+      "prompt_tokens": 3196,
+      "completion_tokens": 663,
+      "total_tokens": 3859
+    },
+    "mode": "type_analysis"
+  }
+}

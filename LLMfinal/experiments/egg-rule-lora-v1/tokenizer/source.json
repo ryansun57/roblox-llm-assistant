@@ -1,0 +1,22 @@
+[
+  {
+    "name": "tokenizer.json",
+    "url": "https://huggingface.co/unsloth/Qwen2.5-Coder-3B-Instruct-bnb-4bit/resolve/main/tokenizer.json",
+    "sha256": "29503e9663ee5b7f65e04bb44f7225f2607fcd7995d7803632f42156db47ecfe"
+  },
+  {
+    "name": "tokenizer_config.json",
+    "url": "https://huggingface.co/unsloth/Qwen2.5-Coder-3B-Instruct-bnb-4bit/resolve/main/tokenizer_config.json",
+    "sha256": "602785d17a2a33a9759c444647ce405931ce3821135bcea16847d596b2112f58"
+  },
+  {
+    "name": "special_tokens_map.json",
+    "url": "https://huggingface.co/unsloth/Qwen2.5-Coder-3B-Instruct-bnb-4bit/resolve/main/special_tokens_map.json",
+    "sha256": "bd1a530e68d3e09aa7a45be45eff6f3f6930f6111d227ac57fb75073adf954ec"
+  },
+  {
+    "name": "config.json",
+    "url": "https://huggingface.co/unsloth/Qwen2.5-Coder-3B-Instruct-bnb-4bit/resolve/main/config.json",
+    "sha256": "7cc587f4116c09abe8bec72657d4f51908bb38d2595dcf92417473a763d5ac1e"
+  }
+]

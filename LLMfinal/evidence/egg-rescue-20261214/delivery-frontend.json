@@ -1,0 +1,32 @@
+[
+  {
+    "file": "test_build_workbench.cjs",
+    "exit": 0,
+    "stdout": "PASS build workbench: stage prompts, input validation, embedded JS syntax, DOM contracts\n",
+    "stderr": ""
+  },
+  {
+    "file": "test_chat.cjs",
+    "exit": 0,
+    "stdout": "✔ catalog groups every registered game once into ten types and ranks only collected candidates (2.5058ms)\n✔ ten types and 50 official ID records retain source time and exact counts (0.3018ms)\n✔ all canonical configured aliases resolve to their own official game (46.5115ms)\n✔ user type request leads to pet guide and concrete staged followups (2.2239ms)\n✔ Pet Simulator 99 uses breakables variant instead of care tutorial (16.7203ms)\n✔ Fish It and Fisch are distinct despite Korean alias overlap (1.0655ms)\n✔ ambiguous Korean name offers the five registered pet candidates without inventing an identity (1.3093ms)\n✔ unknown names, unknown IDs and spoofed URLs do not acquire a known identity (0.5396ms)\n✔ popularity response uses stored observed count and source, not a guessed live number (1.3932ms)\n✔ reference-specific prompt carries a related game without claiming identical mechanics (0.959ms)\n✔ invalid stage and error questions retain context and do not fabricate diagnosis (1.1425ms)\n✔ every default and variant guide still generates complete stage prompts (0.7199ms)\nℹ tests 12\nℹ suites 0\nℹ pass 12\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 80.2803\n",
+    "stderr": ""
+  },
+  {
+    "file": "test_chat_routing.cjs",
+    "exit": 0,
+    "stdout": "✔ typed demo starts without selecting a game or case button (1.1402ms)\n✔ research topics switch without storing personal production conditions (0.1913ms)\n✔ other games and unrelated first messages retain ordinary chat (0.0762ms)\nℹ tests 3\nℹ suites 0\nℹ pass 3\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 6.0711\n",
+    "stderr": ""
+  },
+  {
+    "file": "test_guide.cjs",
+    "exit": 0,
+    "stdout": "✔ ten real sourced cards have distinct roadmaps and all 90 steps are actionable (0.8701ms)\n✔ every stage produces a complete, stage-specific prompt with authority and acceptance conditions (1.4067ms)\n✔ chat and file-agent workflows give different application instructions (0.1732ms)\n✔ previous output is carried forward and missing work is not claimed complete (0.0878ms)\n✔ different genres retain their actual mechanics instead of the same generic tasks (0.1136ms)\n✔ failure prompt keeps scope and concrete failure evidence (0.0922ms)\n✔ progress import sanitizes unknown steps and cannot mark unchecked work complete (1.0729ms)\n✔ full guide export includes every stage and actual snapshot information (0.3536ms)\nℹ tests 8\nℹ suites 0\nℹ pass 8\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 8.3718\n",
+    "stderr": ""
+  },
+  {
+    "file": "test_response_text.cjs",
+    "exit": 0,
+    "stdout": "✔ old repeated prose is hidden instead of re-rendering the loop (1.1793ms)\n✔ normal prose and JSON answer extraction remain available (0.2949ms)\n✔ repeated code syntax is not treated as repeated prose (0.1111ms)\nℹ tests 3\nℹ suites 0\nℹ pass 3\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 7.0695\n",
+    "stderr": ""
+  }
+]

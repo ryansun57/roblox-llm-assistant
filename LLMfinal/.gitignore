@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.tools/
+*.safetensors
+*.gguf
+*.exe
+*.bin
+.env
+*.pem
+
+# Retain experiment tokenizers and verification evidence despite root exclusions.
+!code/evidence/egg-rescue-20261214/*.log
+!experiments/director-v2/teacher-v1/tokenizer/
+!experiments/egg-rule-lora-v1/tokenizer/

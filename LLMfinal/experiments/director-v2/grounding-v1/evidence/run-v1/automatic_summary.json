@@ -1,0 +1,45 @@
+{
+  "status": "complete_review_required",
+  "cases": 5,
+  "actual_generations": 20,
+  "scope": "Five known failures with manually selected sources; post-hoc diagnostic, not final evaluation",
+  "conditions": {
+    "compact_control": "Frozen compact prompt from previous diagnostic",
+    "grounded": "Same system, history, state, question and budget; append relevant official/verified application facts only"
+  },
+  "summaries": {
+    "compact_control": {
+      "base": {
+        "response_slots": 5,
+        "truncated": 1,
+        "mean_input_tokens": 360.0,
+        "semantic_accuracy": null,
+        "reused_identical_inputs": 0
+      },
+      "lora": {
+        "response_slots": 5,
+        "truncated": 0,
+        "mean_input_tokens": 360.0,
+        "semantic_accuracy": null,
+        "reused_identical_inputs": 0
+      }
+    },
+    "grounded": {
+      "base": {
+        "response_slots": 5,
+        "truncated": 2,
+        "mean_input_tokens": 622.4,
+        "semantic_accuracy": null,
+        "reused_identical_inputs": 0
+      },
+      "lora": {
+        "response_slots": 5,
+        "truncated": 1,
+        "mean_input_tokens": 622.4,
+        "semantic_accuracy": null,
+        "reused_identical_inputs": 0
+      }
+    }
+  },
+  "adoption": "not_applied_pending_review"
+}

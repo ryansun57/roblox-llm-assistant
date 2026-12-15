@@ -1,0 +1,173 @@
+test_bundle_reproduces_sources_and_manifest (test_build_delivery.DeliveryTests.test_bundle_reproduces_sources_and_manifest) ... ok
+test_installer_success_collision_play_and_rollback_in_luau_mock (test_build_delivery.DeliveryTests.test_installer_success_collision_play_and_rollback_in_luau_mock) ... ok
+test_release_ids_and_installers_have_no_external_execution (test_build_delivery.DeliveryTests.test_release_ids_and_installers_have_no_external_execution) ... ok
+test_ambiguous_reset_returns_labeled_clarification_without_model (test_build_project.BuildApiTests.test_ambiguous_reset_returns_labeled_clarification_without_model) ... 127.0.0.1 - - [15/Dec/2026 10:43:24] "POST /api/build/respond HTTP/1.1" 200 -
+ok
+test_blocked_model_uses_labeled_reference_without_fake_answer (test_build_project.BuildApiTests.test_blocked_model_uses_labeled_reference_without_fake_answer) ... 127.0.0.1 - - [15/Dec/2026 10:43:24] "POST /api/build/respond HTTP/1.1" 422 -
+ok
+test_external_origin_rejected (test_build_project.BuildApiTests.test_external_origin_rejected) ... 127.0.0.1 - - [15/Dec/2026 10:43:24] "POST /api/build/respond HTTP/1.1" 403 -
+ok
+test_followup_after_clarification_uses_labeled_rules_without_model (test_build_project.BuildApiTests.test_followup_after_clarification_uses_labeled_rules_without_model) ... 127.0.0.1 - - [15/Dec/2026 10:43:24] "POST /api/build/respond HTTP/1.1" 200 -
+ok
+test_invalid_stage_rejected (test_build_project.BuildApiTests.test_invalid_stage_rejected) ... 127.0.0.1 - - [15/Dec/2026 10:43:24] "POST /api/build/respond HTTP/1.1" 400 -
+ok
+test_preparation_does_not_call_model (test_build_project.BuildApiTests.test_preparation_does_not_call_model) ... 127.0.0.1 - - [15/Dec/2026 10:43:24] "POST /api/build/prepare HTTP/1.1" 200 -
+ok
+test_response_is_actual_upstream_content (test_build_project.BuildApiTests.test_response_is_actual_upstream_content) ... 127.0.0.1 - - [15/Dec/2026 10:43:24] "POST /api/build/respond HTTP/1.1" 200 -
+ok
+test_rule_conflict_retries_once_and_accounts_for_both_calls (test_build_project.BuildApiTests.test_rule_conflict_retries_once_and_accounts_for_both_calls) ... 127.0.0.1 - - [15/Dec/2026 10:43:24] "POST /api/build/respond HTTP/1.1" 200 -
+ok
+test_upstream_failure_does_not_fabricate_answer (test_build_project.BuildApiTests.test_upstream_failure_does_not_fabricate_answer) ... 127.0.0.1 - - [15/Dec/2026 10:43:24] "POST /api/build/respond HTTP/1.1" 503 -
+ok
+test_build_history_rejects_roles_and_redacts_secrets (test_build_project.ProjectTests.test_build_history_rejects_roles_and_redacts_secrets) ... ok
+test_code_grounding_uses_actual_core_implementation (test_build_project.ProjectTests.test_code_grounding_uses_actual_core_implementation) ... ok
+test_collection_economy_help_uses_current_code_not_old_session_only_context (test_build_project.ProjectTests.test_collection_economy_help_uses_current_code_not_old_session_only_context) ... ok
+test_data_and_manual_checks (test_build_project.ProjectTests.test_data_and_manual_checks) ... ok
+test_death_question_asks_for_phase_and_accepts_followup (test_build_project.ProjectTests.test_death_question_asks_for_phase_and_accepts_followup) ... ok
+test_every_luau_file_compiles (test_build_project.ProjectTests.test_every_luau_file_compiles) ... ok
+test_explanations_use_rules_code_questions_include_snippets (test_build_project.ProjectTests.test_explanations_use_rules_code_questions_include_snippets) ... ok
+test_followup_preserves_user_context_without_confirming_assistant_claims (test_build_project.ProjectTests.test_followup_preserves_user_context_without_confirming_assistant_claims) ... ok
+test_luau_state_transitions (test_build_project.ProjectTests.test_luau_state_transitions) ... ok
+test_observed_live_death_and_income_regressions_are_flagged (test_build_project.ProjectTests.test_observed_live_death_and_income_regressions_are_flagged) ... ok
+test_observed_semantic_regressions_are_blocked (test_build_project.ProjectTests.test_observed_semantic_regressions_are_blocked) ... ok
+test_prepare_keeps_current_stage_and_untrusted_evidence (test_build_project.ProjectTests.test_prepare_keeps_current_stage_and_untrusted_evidence) ... ok
+test_prepare_rejects_bad_inputs (test_build_project.ProjectTests.test_prepare_rejects_bad_inputs) ... ok
+test_reviewed_rules_do_not_hijack_new_topic_or_code_changes (test_build_project.ProjectTests.test_reviewed_rules_do_not_hijack_new_topic_or_code_changes) ... ok
+test_stage_sources_and_configuration_in_studio_packages (test_build_project.ProjectTests.test_stage_sources_and_configuration_in_studio_packages) ... ok
+test_upgrade_context_excludes_unrelated_chase_rules (test_build_project.ProjectTests.test_upgrade_context_excludes_unrelated_chase_rules) ... ok
+test_verification_is_invalidated_when_sources_change (test_build_project.ProjectTests.test_verification_is_invalidated_when_sources_change) ... ok
+test_false_progress_report_is_rejected_instead_of_becoming_a_diagnosis (test_case_consult.Tests.test_false_progress_report_is_rejected_instead_of_becoming_a_diagnosis) ... ok
+test_followup_changes_only_requested_asset_policy_and_inherits_state (test_case_consult.Tests.test_followup_changes_only_requested_asset_policy_and_inherits_state) ... ok
+test_http_clarification_uses_no_model_and_new_case_counts_real_usage (test_case_consult.Tests.test_http_clarification_uses_no_model_and_new_case_counts_real_usage) ... 127.0.0.1 - - [15/Dec/2026 10:43:25] "POST /api/chat/respond HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 10:43:25] "POST /api/chat/respond HTTP/1.1" 200 -
+ok
+test_negation_does_not_turn_protection_into_asset_loss (test_case_consult.Tests.test_negation_does_not_turn_protection_into_asset_loss) ... ok
+test_new_cases_have_valid_distinct_briefs_and_coop_has_no_pvp_recommendation (test_case_consult.Tests.test_new_cases_have_valid_distinct_briefs_and_coop_has_no_pvp_recommendation) ... ok
+test_one_day_is_explicit_and_does_not_pretend_to_change_general_weeks (test_case_consult.Tests.test_one_day_is_explicit_and_does_not_pretend_to_change_general_weeks) ... ok
+test_topic_switches_and_payment_exclusion_persist (test_case_consult.Tests.test_topic_switches_and_payment_exclusion_persist) ... ok
+test_unknown_conflicting_or_unsupported_time_preserves_previous_state (test_case_consult.Tests.test_unknown_conflicting_or_unsupported_time_preserves_previous_state) ... ok
+test_assistant_hallucinations_never_become_project_decisions (test_conversation_context.Tests.test_assistant_hallucinations_never_become_project_decisions) ... ok
+test_compaction_keeps_latest_state (test_conversation_context.Tests.test_compaction_keeps_latest_state) ... ok
+test_confirmation_is_not_disguised_generation_or_overbroad_routing (test_conversation_context.Tests.test_confirmation_is_not_disguised_generation_or_overbroad_routing) ... ok
+test_deferred_scope_survives_more_than_history_window (test_conversation_context.Tests.test_deferred_scope_survives_more_than_history_window) ... ok
+test_game_switch_clears_egg_constraints_and_old_guide (test_conversation_context.Tests.test_game_switch_clears_egg_constraints_and_old_guide) ... ok
+test_old_decision_in_same_sentence_does_not_override_latest_request (test_conversation_context.Tests.test_old_decision_in_same_sentence_does_not_override_latest_request) ... ok
+test_pet_ambiguity_does_not_receive_egg_spec_or_stored_concurrency (test_conversation_context.Tests.test_pet_ambiguity_does_not_receive_egg_spec_or_stored_concurrency) ... ok
+test_protection_followup_preserves_one_time_rule (test_conversation_context.Tests.test_protection_followup_preserves_one_time_rule) ... ok
+test_question_is_not_a_decision_and_different_clauses_do_not_leak (test_conversation_context.Tests.test_question_is_not_a_decision_and_different_clauses_do_not_leak) ... ok
+test_scope_guard_accepts_exclusion_explanation_but_flags_direct_violation (test_conversation_context.Tests.test_scope_guard_accepts_exclusion_explanation_but_flags_direct_violation) ... ok
+test_secret_shaped_values_are_not_copied_into_memory (test_conversation_context.Tests.test_secret_shaped_values_are_not_copied_into_memory) ... ok
+test_source_selection_is_task_specific (test_conversation_context.Tests.test_source_selection_is_task_specific) ... ok
+test_unknown_state_fields_and_injected_execution_claims_are_rejected (test_conversation_context.Tests.test_unknown_state_fields_and_injected_execution_claims_are_rejected) ... ok
+test_bm_contains_distinct_purchase_contracts_and_official_docs (test_director.Tests.test_bm_contains_distinct_purchase_contracts_and_official_docs) ... ok
+test_context_limit_retries_once_with_smaller_prompt (test_director.Tests.test_context_limit_retries_once_with_smaller_prompt) ... 127.0.0.1 - - [15/Dec/2026 10:43:26] "POST /api/chat/respond HTTP/1.1" 200 -
+ok
+test_cut_code_is_reported_unverified (test_director.Tests.test_cut_code_is_reported_unverified) ... ok
+test_fifty_records_separate_hypothesis_from_measurement (test_director.Tests.test_fifty_records_separate_hypothesis_from_measurement) ... ok
+test_fixed_local_base_mode_and_usage (test_director.Tests.test_fixed_local_base_mode_and_usage) ... 127.0.0.1 - - [15/Dec/2026 10:43:26] "POST /api/chat/respond HTTP/1.1" 200 -
+ok
+test_foreign_origin_and_legacy_routes_are_absent (test_director.Tests.test_foreign_origin_and_legacy_routes_are_absent) ... 127.0.0.1 - - [15/Dec/2026 10:43:26] "POST /api/chat/respond HTTP/1.1" 403 -
+127.0.0.1 - - [15/Dec/2026 10:43:26] "GET /api/idea/status HTTP/1.1" 404 -
+127.0.0.1 - - [15/Dec/2026 10:43:26] "GET /data/guides.json HTTP/1.1" 404 -
+ok
+test_four_intents_and_followups (test_director.Tests.test_four_intents_and_followups) ... ok
+test_history_carries_original_idea_and_bounds_long_answers (test_director.Tests.test_history_carries_original_idea_and_bounds_long_answers) ... ok
+test_invalid_inputs_and_system_role_are_rejected (test_director.Tests.test_invalid_inputs_and_system_role_are_rejected) ... 127.0.0.1 - - [15/Dec/2026 10:43:26] "POST /api/chat/prepare HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 10:43:26] "POST /api/chat/prepare HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 10:43:26] "POST /api/chat/prepare HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 10:43:26] "POST /api/chat/prepare HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 10:43:26] "POST /api/chat/prepare HTTP/1.1" 400 -
+ok
+test_invalid_server_api_and_currency_are_flagged (test_director.Tests.test_invalid_server_api_and_currency_are_flagged) ... ok
+test_known_pet_code_failure_uses_explicit_reference_not_fake_generation (test_director.Tests.test_known_pet_code_failure_uses_explicit_reference_not_fake_generation) ... 127.0.0.1 - - [15/Dec/2026 10:43:26] "POST /api/chat/respond HTTP/1.1" 200 -
+ok
+test_model_failure_is_not_replaced_with_sample (test_director.Tests.test_model_failure_is_not_replaced_with_sample) ... 127.0.0.1 - - [15/Dec/2026 10:43:26] "POST /api/chat/respond HTTP/1.1" 502 -
+ok
+test_pet_combat_context_does_not_substitute_care (test_director.Tests.test_pet_combat_context_does_not_substitute_care) ... ok
+test_pet_combat_trend_uses_combat_instead_of_care_grounding (test_director.Tests.test_pet_combat_trend_uses_combat_instead_of_care_grounding) ... ok
+test_quality_guard_preserves_code_and_nonrepeating_prose (test_director.Tests.test_quality_guard_preserves_code_and_nonrepeating_prose) ... ok
+test_recovered_retry_counts_both_model_requests (test_director.Tests.test_recovered_retry_counts_both_model_requests) ... 127.0.0.1 - - [15/Dec/2026 10:43:26] "POST /api/chat/respond HTTP/1.1" 200 -
+ok
+test_repeated_answer_retries_once_and_does_not_display_failed_draft (test_director.Tests.test_repeated_answer_retries_once_and_does_not_display_failed_draft) ... 127.0.0.1 - - [15/Dec/2026 10:43:26] "POST /api/chat/respond HTTP/1.1" 502 -
+ok
+test_response_carries_latest_user_state_for_next_turn (test_director.Tests.test_response_carries_latest_user_state_for_next_turn) ... 127.0.0.1 - - [15/Dec/2026 10:43:26] "POST /api/chat/respond HTTP/1.1" 200 -
+ok
+test_trend_drops_prior_bm_answer_and_keeps_grounding_on_retry (test_director.Tests.test_trend_drops_prior_bm_answer_and_keeps_grounding_on_retry) ... ok
+test_unknown_idea_is_not_blocked_or_given_false_popularity (test_director.Tests.test_unknown_idea_is_not_blocked_or_given_false_popularity) ... ok
+test_choices_are_identifiable_and_prompt_contains_failure_contract (test_egg_loss_case.Tests.test_choices_are_identifiable_and_prompt_contains_failure_contract) ... ok
+test_cooperative_and_high_loss_selections_are_explicit_in_context (test_egg_loss_case.Tests.test_cooperative_and_high_loss_selections_are_explicit_in_context) ... ok
+test_deep_question_routes_without_changing_the_three_generic_tasks (test_egg_loss_case.Tests.test_deep_question_routes_without_changing_the_three_generic_tasks) ... ok
+test_http_new_case_keeps_usage_origin_and_exportable_sections (test_egg_loss_case.Tests.test_http_new_case_keeps_usage_origin_and_exportable_sections) ... 127.0.0.1 - - [15/Dec/2026 10:43:27] "POST /api/chat/respond HTTP/1.1" 200 -
+ok
+test_unverified_claims_unknown_choices_and_repetition_are_rejected (test_egg_loss_case.Tests.test_unverified_claims_unknown_choices_and_repetition_are_rejected) ... ok
+test_all_selectable_profiles_keep_the_same_plan_across_three_tasks (test_egg_profile.Tests.test_all_selectable_profiles_keep_the_same_plan_across_three_tasks) ... ok
+test_conditions_change_decisions_without_silently_dropping_difficult_choices (test_egg_profile.Tests.test_conditions_change_decisions_without_silently_dropping_difficult_choices) ... ok
+test_http_keeps_artifact_and_origin_and_rejects_bad_conditions (test_egg_profile.Tests.test_http_keeps_artifact_and_origin_and_rejects_bad_conditions) ... 127.0.0.1 - - [15/Dec/2026 10:43:28] "POST /api/chat/respond HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 10:43:28] "POST /api/chat/respond HTTP/1.1" 400 -
+ok
+test_invalid_conditions_are_rejected_instead_of_ignored (test_egg_profile.Tests.test_invalid_conditions_are_rejected_instead_of_ignored) ... ok
+test_negation_elsewhere_cannot_excuse_a_conflicting_recommendation (test_egg_profile.Tests.test_negation_elsewhere_cannot_excuse_a_conflicting_recommendation) ... ok
+test_briefs_keep_evidence_and_proposals_separate (test_egg_research.Tests.test_briefs_keep_evidence_and_proposals_separate) ... ok
+test_bundle_arithmetic_uses_observed_prices_and_refuses_missing_values (test_egg_research.Tests.test_bundle_arithmetic_uses_observed_prices_and_refuses_missing_values) ... ok
+test_exact_complete_heading_format_is_supported_but_missing_sections_fail (test_egg_research.Tests.test_exact_complete_heading_format_is_supported_but_missing_sections_fail) ... ok
+test_extended_records_do_not_become_hatch_odds_or_verified_shop_visibility (test_egg_research.Tests.test_extended_records_do_not_become_hatch_odds_or_verified_shop_visibility) ... ok
+test_known_model_key_aliases_are_normalized_without_fabricating_sections (test_egg_research.Tests.test_known_model_key_aliases_are_normalized_without_fabricating_sections) ... ok
+test_missing_fields_fake_retention_and_growth_confusion_rejected (test_egg_research.Tests.test_missing_fields_fake_retention_and_growth_confusion_rejected) ... ok
+test_special_case_does_not_replace_ten_genre_profiles (test_egg_research.Tests.test_special_case_does_not_replace_ten_genre_profiles) ... ok
+test_busy_status_and_prepare_do_not_start_model (test_idea.Tests.test_busy_status_and_prepare_do_not_start_model) ... 127.0.0.1 - - [15/Dec/2026 10:43:28] "POST /api/idea/analyze HTTP/1.1" 429 -
+127.0.0.1 - - [15/Dec/2026 10:43:28] "GET /api/idea/status HTTP/1.1" 200 -
+ok
+test_foreign_origin_and_static_files_rejected (test_idea.Tests.test_foreign_origin_and_static_files_rejected) ... 127.0.0.1 - - [15/Dec/2026 10:43:28] "POST /api/idea/analyze HTTP/1.1" 403 -
+127.0.0.1 - - [15/Dec/2026 10:43:28] "GET /data/guides.json HTTP/1.1" 404 -
+ok
+test_grounding_respects_idea_and_separates_observations (test_idea.Tests.test_grounding_respects_idea_and_separates_observations) ... ok
+test_input_boundaries_and_unknown_type (test_idea.Tests.test_input_boundaries_and_unknown_type) ... 127.0.0.1 - - [15/Dec/2026 10:43:28] "POST /api/idea/prepare HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 10:43:28] "POST /api/idea/prepare HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 10:43:28] "POST /api/idea/prepare HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 10:43:28] "POST /api/idea/prepare HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 10:43:29] "POST /api/idea/prepare HTTP/1.1" 400 -
+ok
+test_prompt_injection_stays_in_user_data_and_model_is_fixed (test_idea.Tests.test_prompt_injection_stays_in_user_data_and_model_is_fixed) ... 127.0.0.1 - - [15/Dec/2026 10:43:29] "POST /api/idea/analyze HTTP/1.1" 200 -
+ok
+test_truncation_and_missing_sections_are_not_complete (test_idea.Tests.test_truncation_and_missing_sections_are_not_complete) ... ok
+test_unmatched_input_does_not_invent_popularity (test_idea.Tests.test_unmatched_input_does_not_invent_popularity) ... ok
+test_upstream_failure_does_not_return_generated_answer (test_idea.Tests.test_upstream_failure_does_not_return_generated_answer) ... 127.0.0.1 - - [15/Dec/2026 10:43:29] "POST /api/idea/analyze HTTP/1.1" 502 -
+ok
+test_failure_paths_and_session_leases_against_fake_store (test_persistence_extension.PersistenceExtensionTests.test_failure_paths_and_session_leases_against_fake_store) ... ok
+test_optional_code_is_delivered_but_not_installed_in_verified_game (test_persistence_extension.PersistenceExtensionTests.test_optional_code_is_delivered_but_not_installed_in_verified_game) ... ok
+test_extract_answer_envelopes (test_response_text.Tests.test_extract_answer_envelopes) ... ok
+test_plain_answer_and_luau_preserved (test_response_text.Tests.test_plain_answer_and_luau_preserved) ... ok
+test_reference_echo_is_not_an_answer (test_response_text.Tests.test_reference_echo_is_not_an_answer) ... ok
+test_bad_question_and_unknown_mode_never_reach_model (test_rule_integration.Tests.test_bad_question_and_unknown_mode_never_reach_model) ... 127.0.0.1 - - [15/Dec/2026 10:43:30] "POST /api/chat/respond HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 10:43:30] "POST /api/chat/respond HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 10:43:30] "POST /api/chat/respond HTTP/1.1" 400 -
+ok
+test_rule_model_failure_is_an_explicit_error (test_rule_integration.Tests.test_rule_model_failure_is_an_explicit_error) ... 127.0.0.1 - - [15/Dec/2026 10:43:30] "POST /api/chat/respond HTTP/1.1" 503 -
+ok
+test_rules_route_returns_plain_db_answer_and_does_not_call_old_generator (test_rule_integration.Tests.test_rules_route_returns_plain_db_answer_and_does_not_call_old_generator) ... 127.0.0.1 - - [15/Dec/2026 10:43:30] "POST /api/chat/respond HTTP/1.1" 200 -
+ok
+test_all_thirty_profiles_have_valid_briefs_and_distinct_tasks (test_type_analysis.Tests.test_all_thirty_profiles_have_valid_briefs_and_distinct_tasks) ... ok
+test_critical_fields_missing_or_invented_statistics_rejected (test_type_analysis.Tests.test_critical_fields_missing_or_invented_statistics_rejected) ... ok
+test_generic_pet_motivation_cannot_pass_as_specific_analysis (test_type_analysis.Tests.test_generic_pet_motivation_cannot_pass_as_specific_analysis) ... ok
+test_http_generates_renders_and_counts_usage_without_raw_json (test_type_analysis.Tests.test_http_generates_renders_and_counts_usage_without_raw_json) ... 127.0.0.1 - - [15/Dec/2026 10:43:32] "POST /api/chat/respond HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 10:43:32] "POST /api/chat/respond HTTP/1.1" 502 -
+ok
+test_rejects_paid_performance_advantage_even_with_free_clause (test_type_analysis.Tests.test_rejects_paid_performance_advantage_even_with_free_clause) ... ok
+test_rejects_unknown_types_tasks_and_internal_payload (test_type_analysis.Tests.test_rejects_unknown_types_tasks_and_internal_payload) ... ok
+test_all_literal_handlers_have_elements_and_no_duplicate_ids (test_ui_contract.Tests.test_all_literal_handlers_have_elements_and_no_duplicate_ids) ... ok
+test_built_page_uses_new_scripts_and_embeds_knowledge (test_ui_contract.Tests.test_built_page_uses_new_scripts_and_embeds_knowledge) ... ok
+test_removed_views_and_build_navigation (test_ui_contract.Tests.test_removed_views_and_build_navigation) ... ok
+test_capability_answer_does_not_assert_user_never_tested (test_verified_facts.FactTests.test_capability_answer_does_not_assert_user_never_tested) ... ok
+test_dated_snapshot_never_becomes_live_count (test_verified_facts.FactTests.test_dated_snapshot_never_becomes_live_count) ... ok
+test_general_reasoning_and_code_are_not_intercepted (test_verified_facts.FactTests.test_general_reasoning_and_code_are_not_intercepted) ... ok
+test_http_facts_skip_model_and_keep_project_state (test_verified_facts.FactTests.test_http_facts_skip_model_and_keep_project_state) ... 127.0.0.1 - - [15/Dec/2026 10:43:33] "POST /api/chat/respond HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 10:43:33] "POST /api/chat/respond HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 10:43:33] "POST /api/chat/respond HTTP/1.1" 200 -
+ok
+test_persistence_conditions_and_missing_observation (test_verified_facts.FactTests.test_persistence_conditions_and_missing_observation) ... ok
+test_unknown_names_and_multiple_games_do_not_use_selected_guide (test_verified_facts.FactTests.test_unknown_names_and_multiple_games_do_not_use_selected_guide) ... ok
+
+----------------------------------------------------------------------
+Ran 118 tests in 9.602s
+
+OK

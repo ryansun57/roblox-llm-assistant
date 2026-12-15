@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict');
+const {context,route}=require('./build-conversation');
+const saved={stage:4,records:{4:{error:'Output: hatch',checks:[0,0,true,2,99]},2:{error:'pickup',checks:[1]}}};
+assert.deepEqual(context(saved),{stage:4,error:'Output: hatch',checks:[0,2]});
+assert.deepEqual(context(saved,'현재2단계에서 알이 안 집혀'),{stage:2,error:'pickup',checks:[1]});
+assert.equal(context({stage:99}).stage,1);
+assert.equal(context(saved,'게임패스 500개').stage,4);
+assert.equal(route('부화가 안 돼','build'),true);
+assert.equal(route('Egg Rescue에서 수입이 안 쌓여','director'),true);
+assert.equal(route('Adopt Me의 부화 시간을 분석해줘','director'),false);
+assert.equal(route('펫 육성 게임이 만들고 싶어','director'),false);
+console.log('PASS build context: stage override, record isolation, validation, explicit routing');

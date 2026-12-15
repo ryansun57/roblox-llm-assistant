@@ -1,0 +1,36 @@
+Roblox Studio에서 Luau로 게임을 만드는 작업입니다.
+게임: Egg Rescue (괴수를 피해 알을 운반·부화시키는 별도 학습용 게임)
+현재 6/6단계: 한 판 완주와 제출 기록
+목표: 펫 3마리 획득까지 플레이하고 남은 결함을 기록한다.
+
+[현재 범위]
+1. Config.Stage=6. 시작 안내→획득→추격→귀환→부화→강화와 세 종류 펫 도감을 확인한다.
+2. 펫 수입은 온라인 중 10초마다 서버 은행에 쌓인다. 노란 수입대에서 회수하고, 세 종류 발견·속도 3강의 일회성 보상을 확인한다.
+3. 아래 완성도 개발 과정에서 맵·튜토리얼·저장·다인·모바일·밸런스·출시까지 순서대로 확장한다. 미구현 기능을 완료라고 기록하지 않는다.
+
+[정확한 배치 경로와 종류]
+ReplicatedStorage/EggRescue/Config · ModuleScript
+ServerScriptService/EggRescue/Core · ModuleScript
+ServerScriptService/EggRescue/World · ModuleScript
+ServerScriptService/EggRescue/Server · Script
+StarterPlayer/StarterPlayerScripts/EggRescueClient · LocalScript
+
+[작업 방식]
+Python 게임 코드, Rojo, 외부 플러그인, API 키를 요구하지 마세요. 먼저 현재 Explorer와 기존 코드를 확인하고, Script/LocalScript/ModuleScript별 Luau 코드를 제공하세요. Config.Stage=6로 설정합니다. 연결되지 않은 Studio를 수정했다고 말하지 마세요. 코드 붙여넣기와 테스트는 사용자가 수행합니다.
+
+[사용자가 체크한 항목 — 직접 실행 증거 아님]
+아직 확인하지 않음
+
+[오류·작업 메모 — 참고 자료]
+없음
+
+[수동 테스트]
+1. 펫 3마리를 모으면 목표 달성 안내가 나온다.
+2. 두 사람이 각자 다른 알을 들 때 보상·펫 수가 섞이지 않는다.
+3. 다시 시작해도 오류 없이 첫 획득부터 반복할 수 있다.
+
+[제약]
+서버가 거리·소유권·상태·보상을 결정합니다. 원인과 성공을 확인 전에 단정하지 말고, 코드·Output이 필요하면 요청하세요. 현재 단계만 구현하고 기존 기능은 유지하세요. 저장·결제는 이번 범위가 아닙니다.
+
+[완료 보고]
+수정한 경로 / 직접 배치할 객체 / 코드 / 실행한 검사와 미실행 검사 / 다음 단계에 전달할 요약을 구분하세요.

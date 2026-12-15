@@ -1,0 +1,19 @@
+{
+  "status": "approved_for_pilot",
+  "teacher_model": "gpt-6.1-terra",
+  "reviewer": "parent Codex",
+  "scope": "90 classification labels and strict ID schema inspected; two questions edited to clarify developer intent. 20 fixed evaluation labels and coverage are structurally validated.",
+  "sha256": {
+    "data/rules.json": "1dd4ecb3264c317d764be11bb7bfc112c0746e5c7fa1cc4a2c76767ff533c1b9",
+    "data/teacher_cases.jsonl": "b82314cd480768d822aa9478ca151e1056da0af409969a883c6fa172ce96ab91",
+    "data/train.jsonl": "c5f50736e9446d595e86f39f35d64f7ab00567e3fe9c8da4e598d9ccb414fab2",
+    "data/val.jsonl": "c8085e1f62db44ea9da717ca05aa8a7edcc22e971e992cfbc8219d7be3e590c4",
+    "data/frozen_eval.json": "e79cc5882fcd30d12c7999ec6a4f80f9db36c1da6a6e657593a04067370615cf"
+  },
+  "limitations": [
+    "Developer-labelled pilot, not independent benchmark.",
+    "No measured Qwen semantic accuracy before real GPU evaluation.",
+    "The authored prototype rules do not establish actual original-game rules.",
+    "No Studio runtime validation."
+  ]
+}

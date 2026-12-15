@@ -1,0 +1,13 @@
+{
+  "app": "buildmate-director-v2-evaluation",
+  "status": "complete_review_required",
+  "stage": "complete",
+  "completed_pairs": 30,
+  "total_pairs": 30,
+  "updated_utc": "2026-11-25T13:31:36.191653+00:00",
+  "training_started": false,
+  "adapter_applied_to_site": false,
+  "free_mib_before": 9043,
+  "current_case": "reg_boundary_05",
+  "peak_reserved_mib": 3352
+}

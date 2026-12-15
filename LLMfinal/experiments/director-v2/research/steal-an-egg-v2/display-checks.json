@@ -1,0 +1,35 @@
+[
+  {
+    "task": "trend",
+    "status": 200,
+    "displayable": true,
+    "usage": {
+      "prompt_tokens": 1101,
+      "completion_tokens": 844,
+      "total_tokens": 1945
+    },
+    "seconds": 6.4
+  },
+  {
+    "task": "critique",
+    "status": 200,
+    "displayable": true,
+    "usage": {
+      "prompt_tokens": 1091,
+      "completion_tokens": 837,
+      "total_tokens": 1928
+    },
+    "seconds": 6.3
+  },
+  {
+    "task": "bm",
+    "status": 200,
+    "displayable": true,
+    "usage": {
+      "prompt_tokens": 1034,
+      "completion_tokens": 777,
+      "total_tokens": 1811
+    },
+    "seconds": 5.9
+  }
+]

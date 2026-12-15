@@ -1,0 +1,14 @@
+{
+  "url": "https://games.roblox.com/v1/games/votes?universeIds=10563114921",
+  "retrieved_utc": "2026-11-26T00:36:56.029901+00:00",
+  "http_status": 200,
+  "data": {
+    "data": [
+      {
+        "id": 10563114921,
+        "upVotes": 4330078,
+        "downVotes": 415296
+      }
+    ]
+  }
+}

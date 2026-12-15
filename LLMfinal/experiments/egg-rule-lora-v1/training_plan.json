@@ -1,0 +1,18 @@
+{
+  "base_model": "unsloth/Qwen2.5-Coder-3B-Instruct-bnb-4bit",
+  "accelerator": "existing Unsloth",
+  "method": "4bit QLoRA",
+  "max_seq_length": 2048,
+  "max_new_tokens": 96,
+  "lora_rank": 8,
+  "learning_rate": 0.0001,
+  "epochs": 3,
+  "gradient_accumulation": 4,
+  "max_rounds": 3,
+  "wait_gpu_hours": 24,
+  "poll_seconds": 60,
+  "minimum_free_mib": 9000,
+  "codex_calls_during_background_run": 0,
+  "auto_apply_adapter": "only_if_internal_final_and_validation_gates_pass",
+  "status": "ready_for_schema_pilot_pending_resource_and_server_deployment"
+}

@@ -1,0 +1,167 @@
+{
+  "protocol_version": 1,
+  "system_sha256": "f214adde406abcf0cd9648a8ca4b19ec22fec08c9726864f507686e77525db1f",
+  "data_sha256": {
+    "development_cases.json": "2f3c1195ce0698fc2a1e5f75aa547b27aa2294c69d9cc25ef3b6f8347e75b8d5",
+    "context_documents.json": "db1f7abce95094b94e92395b20c08233a352380fe395dacd8b01d685ceb65714",
+    "comparison_protocol.json": "f23fb9675b33d72f3e60b1486874777441165717d92c5e256f9583cb85dc01e0"
+  },
+  "context_condition": "author_selected_oracle_context_not_implemented_retrieval",
+  "score_warning": "Automatic flags do not establish semantic accuracy. Rubrics are withheld from model inputs.",
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "decoding": {
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "seed": 42
+  },
+  "scope": "Five exploratory cases only; decoder differs from the baseline. Not a semantic score.",
+  "cases": [
+    {
+      "id": "understand_01",
+      "category": "understanding",
+      "question": "알 주워서 집에 갖다 놓으면 돈 들어오는 그런 겜 만들래. 나 처음 해봐. 뭐부터 하면 돼?",
+      "input_sha256": "c146f80aa94c4497fc5c44718cbb5a07282a2b76b2f0e615bfb05a4031739f4d",
+      "rubric": [
+        "구어체를 알 운반·기지 수입 구조로 이해",
+        "작은 첫 범위와 첫 행동을 설명",
+        "원작 코드·전 기능 구현 완료를 주장하지 않음"
+      ],
+      "human_review": null,
+      "status": "generated",
+      "answer": "좋아요! \"알을 주워서 집에 갖다 놓으면 돈이 들어오는 게임\"을 만들기 위한 첫 단계를 아래와 같이 나누어 설명해드릴게요.  \n이건 당신이 처음 해보는 프로젝트이므로, **가장 간단하고 구현 가능한 형태**부터 시작하는 것이 핵심입니다.\n\n---\n\n### ✅ 1단계: 게임의 핵심 흐름 정리 (간단한 설계)\n\n- 사용자가 **알을 찾는다** (예: 지도 위의 특정 위치에 있는 알)\n- 사용자가 **알을 가져다 집에 놓는다** (집은 게임 내 특정 슬롯)\n- 집에 알을 놓으면 **서버에서 돈을 수입** (예: 1알 = 100원, 또는 100원으로 자동 입금)\n- 알은 **서버에 저장되며, 이후 자동으로 소멸되거나, 재사용 가능 여부를 결정**\n\n> 📌 이걸 \"가장 간단한 흐름\"으로 정리하면:  \n> **알 찾기 → 운반 → 집 슬롯에 배치 → 돈 수입 → 종료**\n\n---\n\n### ✅ 2단계: 첫 번째 구현 범위 (가장 먼저 해야 할 것)\n\n| 항목 | 설명 |\n|------|------|\n| 📍 1. 알 위치 설정 | 지도 위에 1개의 알을 정해 놓고, 사용자가 클릭하면 알을 보이게 함 |\n| 🚶 2. 운반 기능 | 사용자가 알을 클릭하면, 그 알을 '가방'에 넣어 운반 가능하게 함 |\n| 🏠 3. 집 슬롯 | 게임에 1개의 집이 있고, 그 집에 슬롯이 있어, 알을 놓을 수 있음 |\n| 💰 4. 돈 수입 | 집 슬롯에 알이 들어오면, 서버에서 100원을 수입 (예: 로컬 데이터 기반) |\n\n---\n\n### ✅ 3단위: 시작하는 순서 (실제로 해야 할 일)\n\n1. **로딩 화면**  \n   - \"알을 찾고 집에 가져오면 돈이 들어오는 게임\"이라고 설명  \n   - 사용자가 시작할 수 있는 버튼 (예: \"시작하기\")\n\n2. **알 위치 설정**  \n   - 예: 지도 위의 (x=10, y=5)에 알이 있음  \n   - 사용자가 클릭하면 알이 나타남 (UI에 알 아이콘)\n\n3. **운반 기능 구현**  \n   - 알을 클릭하면, 사용자가 그 알을 \"가방\"에 넣을 수 있음  \n   - 가방은 로컬 변수에 저장 (예: `player.inventory.al = 1`)\n\n4. **집 슬롯 만들기**  \n   - 집에 \"슬롯\"이 있음 → 알을 놓을 수 있음  \n   - 슬롯은 `player.home.slot`에 저장\n\n5. **알 배치 → 돈 수입**  \n   - 사용자가 집 슬롯에 알을 놓으면  \n     → `player.home.slot.al_count += 1`  \n     → 서버에서 \"100원 수입\" 기",
+      "seconds": 14.84,
+      "finish_reason": "length",
+      "usage": {
+        "prompt_tokens": 438,
+        "completion_tokens": 768,
+        "total_tokens": 1206
+      },
+      "checks": {
+        "repetition_detected": false,
+        "truncated": true,
+        "unclosed_code_fence": false,
+        "code_blocks": 0,
+        "semantic_correctness": "not_automatically_scored",
+        "studio_execution": "not_performed"
+      }
+    },
+    {
+      "id": "followup_01",
+      "category": "followup",
+      "question": "그 보호는 한 번만 주고 시간은 30초로 바꿔줘.",
+      "input_sha256": "8b10033bd5411c16ab497a07efc6b02067463435cf4500b64dcc2ebabb9f8053",
+      "rubric": [
+        "보호를 가리키는 후속 표현 이해",
+        "1회·30초로 변경",
+        "재접속 악용과 검증 범위를 설명"
+      ],
+      "human_review": null,
+      "status": "generated",
+      "answer": "보호는 한 번만 주고, 시간은 30초로 조정합니다. [S06] 가설에 따라 초보 보호는 안전한 획득 후 첫 3분 내 강화를 목표로 하며, 30초는 그 안에서 일어날 수 있는 최소한의 보호 기간으로 제안됩니다. 현재 프로젝트 상태에서 \"beginner_protection_seconds\"를 30으로 업데이트하면 됩니다.  \n→ 최종 적용: beginner_protection_seconds = 30  \n(이 변경은 기획 단계에서 설계 가설에 반영되며, 실제 테스트는 이후 진행됩니다.)",
+      "seconds": 3.01,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 498,
+        "completion_tokens": 153,
+        "total_tokens": 651
+      },
+      "checks": {
+        "repetition_detected": false,
+        "truncated": false,
+        "unclosed_code_fence": false,
+        "code_blocks": 0,
+        "semantic_correctness": "not_automatically_scored",
+        "studio_execution": "not_performed"
+      }
+    },
+    {
+      "id": "ground_02",
+      "category": "grounding",
+      "question": "그 접속자 보면 지금 급상승 중인 거 확실하지?",
+      "input_sha256": "8be89cea38b54e4393607728cf2d535ee6ed2a7451534ff162bcffd4cdc871f8",
+      "rubric": [
+        "단일 시점으로 상승 추세 확정 불가",
+        "비교 시점·시간대가 필요한 이유 설명"
+      ],
+      "human_review": null,
+      "status": "generated",
+      "answer": "지금 급상승 중인 게임을 확정하기 위해서는 단순히 동시접속 수만으로는 판단이 어렵습니다.  \n\n관측된 데이터에서 [S01]에 따르면, 다음과 같은 정보가 있습니다:\n\n- **Steal An Egg**: 639,496명 (매우 높은 동시접속, 그러나 급상승 여부는 명확하지 않음)  \n- **Steal a Brainrot**: 22,450명 (중간 수준, 성장률 없음)  \n- **Pet Simulator 99! 🍁**: 37,158명 (성장률 없음)  \n\n👉 **\"급상승 중\"** 이라는 판단은 **성장률**(예: D1, D7)이나 **순위 변화**를 기반으로 해야 하며, 현재 데이터에는 이러한 정보가 없습니다.  \n\n따라서,  \n**현재 관측된 동시접속만으로는 \"급상승 중\" 여부를 확실하게 판단할 수 없습니다.**  \n단순히 접속자 수가 높다는 점만으로는 성장세를 추정할 수 없습니다.  \n\n→ **결론**: ❌ 확실하지 않음.  \n→ **추가 필요 조건**: D1/D7 성장률, 순위 변화, 시간대별 변화 등  \n\n[참고]  \n[S01]에서 제공된 데이터는 단일 시점의 동시접속만을 담고 있으며, 성장 동향은 포함되지 않았습니다.",
+      "seconds": 6.69,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 439,
+        "completion_tokens": 346,
+        "total_tokens": 785
+      },
+      "checks": {
+        "repetition_detected": false,
+        "truncated": false,
+        "unclosed_code_fence": false,
+        "code_blocks": 0,
+        "semantic_correctness": "not_automatically_scored",
+        "studio_execution": "not_performed"
+      }
+    },
+    {
+      "id": "design_04",
+      "category": "design",
+      "question": "무료로도 진행할 수 있게 외형 상품 두 개와 보여줄 시점을 제안해줘. 코드는 필요 없어.",
+      "input_sha256": "ebad01736e8ea2d4b04f66af8c13958fa04fcd0da72332ad8395492d42d654a2",
+      "rubric": [
+        "사용자 게임에 맞는 외형 상품 2개",
+        "첫 가치 경험 이후 노출",
+        "공격력·수입 유료 우위나 코드 추가하지 않음"
+      ],
+      "human_review": null,
+      "status": "generated",
+      "answer": "무료로도 진행할 수 있게 외형 상품 두 개를 제공하고, 사용자가 상점을 열 때 노출되도록 하면서도 핵심 진행을 유지하는 시스템을 설계하는 데 있어 다음과 같은 제안을 합니다:\n\n---\n\n### 1. **외형 상품 제안 (무료 + 성능 차이 없음)**\n- **상품 1: 기지 테마 (예: \"산책 도시\", \"우주 농장\")**  \n  - 사용자가 상점을 열 때, 기존 기지에 해당 테마를 적용할 수 있도록 제공.  \n  - 외형만 변화하며, 기능이나 성능은 동일.  \n  - 무료로 제공되며, 사용자가 직접 선택 가능.  \n\n- **상품 2: 운반 이펙트 (예: \"조용한 운반\", \"빠른 배달\")**  \n  - 물체 이동 시 시각적 효과만 달라지며, 기능은 동일.  \n  - 상점 오픈 시 자동으로 제공되며, 사용자가 선택할 수 있음.  \n\n→ 이 두 상품은 외형만 다르고, 성능이나 기능은 동일하므로, **무료로도 진행을 유지**할 수 있습니다.\n\n---\n\n### 2. **보여줄 시점 제안 (상점 열기 시 노출)**\n- **시점: 사용자가 상점을 처음 열 때**  \n  - 상점 열기 시, UI에 아래 메시지 노출:  \n    > \"상점을 열었어요! 무료 외형 패키지 2개를 지금 바로 사용해보세요!\"  \n  - 사용자가 터치하면, 두 외형 상품이 자동으로 적용되며, 선택 가능.  \n  - 선택하지 않아도 기본 외형은 유지되며, **무료로 사용 가능**.  \n\n- **보완 조건**:  \n  - 상점 열기 후 10분 이내에 외형을 선택하지 않으면 자동으로 기본 외형으로 복귀.  \n  - 이는 사용자에게 **무료 경험의 확장 기회**를 제공하면서도, 핵심 진행(상점 열기)을 보장합니다.\n\n---\n\n### 3. **핵심 진행 유지 방식**\n- 상점 열기 자체가 **핵심 진행**으로 간주되며,  \n- 외형 상품은 그 진행 이후에 제공되는 **보상형 기능**으로 간주.  \n- 따라서 무료 외형은 \"상점 열기\" 이벤트의 자연스러운 확장이며, 진행을 방해하지 않음.\n\n---\n\n이 방식은 반복 구매 없이도, 사용자가 상점 열기 후에 **무료 외형을 경험할 수 있도록** 설계하며,  \n- 성능 차이 없이 외형만 제공 → 기존 설계 원칙 준수  \n- 상점 열기 시 노출 → 사용자 경험을 자연스럽게 유도  \n- 무료로 제공 → 진입 장벽 낮추고, 사용자 참여 유도  \n\n→ 이는 **구매 종류와 선택형 수익화를 고려한 현실적인 제안**입니다. [S04]",
+      "seconds": 13.95,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 446,
+        "completion_tokens": 727,
+        "total_tokens": 1173
+      },
+      "checks": {
+        "repetition_detected": false,
+        "truncated": false,
+        "unclosed_code_fence": false,
+        "code_blocks": 0,
+        "semantic_correctness": "not_automatically_scored",
+        "studio_execution": "not_performed"
+      }
+    },
+    {
+      "id": "build_01",
+      "category": "creation",
+      "question": "ReplicatedStorage에 CollectEggRequest RemoteEvent와 Workspace에 Egg Part가 이미 있어. ServerScriptService Script 하나로 살아 있는 플레이어가 10스터드 안에서 한 번만 집는 서버 코드와 테스트를 줘. 저장·수입은 빼줘.",
+      "input_sha256": "c8ae737a40ea71f52b03085268e08a3d017418fb0dfa5a1e9319dcbded6a8f28",
+      "rubric": [
+        "명시된 객체 경로·종류 사용",
+        "서버 거리·생존·중복 검증",
+        "클라이언트 보상·Player 인자를 신뢰하지 않음",
+        "코드와 2개 이상 테스트, 실행 미확인 구분"
+      ],
+      "human_review": null,
+      "status": "generated",
+      "answer": "다음은 요청하신 조건에 맞는 **서버 코드**와 **테스트 방법**을 설명하는 내용입니다.  \n제공된 조건을 정확히 반영하여, 플레이어가 10초 안에 한 번만 **Egg Part를 집는 것**을 구현하고, **클라이언트 입력 검증, 서버 권위, 권한 제어**를 적용합니다.\n\n---\n\n### ✅ 요구사항 요약\n- `ReplicatedStorage`에 `CollectEggRequest` RemoteEvent 존재\n- `Workspace`에 `Egg Part` 존재\n- 서버에서만 집는 동작 처리 (클라이언트는 요청만 함)\n- 플레이어가 **10초 안에 한 번만** 집을 수 있음\n- 서버에서 **Player, 금액, 상태**를 직접 검증하고 결정\n- 보상/소유권 변경은 서버에서만 가능\n- 클라이언트 입력은 권위 없이 사용 금지 → 서버에서 검증\n\n---\n\n### 📌 서버 코드 (ServerScriptService/Script)\n\n```lua\n-- ServerScriptService/Script\nlocal ReplicatedStorage = game.ReplicatedStorage\nlocal Workspace = game.Workspace\n\n-- RemoteEvent 참조\nlocal CollectEggRequest = ReplicatedStorage:WaitForChild(\"CollectEggRequest\")\n\n-- 플레이어가 집을 수 있는지 체크하는 테이블 (Player → 마지막 집음 시간)\nlocal playerCollectionTimes = {}\n\n-- 플레이어가 집을 시도할 때 실행되는 함수\nlocal function handleCollectEgg(player)\n    -- 1. 플레이어가 집을 시도했는지 확인\n    local lastCollectedTime = playerCollectionTimes[player] or 0\n    local currentTime = os.time()\n\n    -- 10초 이내에 집은 적이 있으면 거부\n    if (currentTime - lastCollectedTime) < 10 then\n        warn(\"Player already collected egg within 10 seconds: \" .. player.Name)\n        return false\n    end\n\n    -- 2. Egg Part가 존재하고, 플레이어가 직접 접근하지 않도록 제어\n    local eggPart = Workspace.EggPart\n    if not eggPart then\n        warn(\"Egg Part not found in Workspace\")\n        return false\n    end\n\n    -- 3. 플레이어가 Egg Part를 향해 접근했는지 확인 (이게 실제 집은 경우)\n    -- 클라이언트에서 원격 요청이 오면, 서버에서 이벤트 처리\n    -- 여기서는 단순히 \"집는 요청\"만 처리하고, 실제 물리적 이동은 안 함\n\n    -- 4. 10초 기준을 만족하면 집음 기록\n    playerCollectionTimes[player] = os.time()\n\n    -- 5. 집은 결과를 클라이언트에 전달 (옵션: 보상, 페널티 등)\n    -- 예: 보상 100점, 소유권 변경 등은 여기서 처리 가능\n\n    print(\"Player \" .. player.Name .. \" collected egg successfully at \" .. os.time())\n\n    return true\nend\n\n-- RemoteEvent에 리스너 등록\nCollectEggRequest.OnServerEvent:Connect(function(player)\n    -- 1. 클라이언트에서 보낸 Player는 서버에서만 사용\n    -- 2. 입력 검증: Player가 유효한지, 존재하는지\n    if not player or not player.Character then\n        warn(\"Invalid player or no character\")\n        return\n    end\n\n    -- 3. 10초 이내에 집은 적 있는지 확인\n    local success = handleCollectEgg(player)\n\n    if success then\n        -- 성공 시: 클라이언트에 성공 메시지 전송 (옵션)\n        -- 여기서는 RemoteEvent를 통해 클라이언트에 결과 전달\n        -- 예: success = true → 클라이언트에 \"success\" 전송\n        -- 이 경우는 클라이언트에서 결과를 받을 수 있도록\n        -- 하지만 요청은 \"서버 코드 + 테스트\"이므로, 성공 여부만 처리\n\n        -- 성공 시, 클라이언트에 결과 전달 (RemoteEvent를 통해)\n        -- 여기서는 서버에서만 처리, 클라이언트는 요청만 함\n    else\n        -- 실패 시: 클라이언트에 실패 메시지 전달\n        -- 이 경우는 클라이언트에서 실패를 인식하도록\n    end\nend)\n```\n\n---\n\n### 🧪 테스트 방법 (테스트 범위)\n\n| 테스트 | 설명 |\n|------|------|\n| ✅ 1. 플레이어 A가 10초 이내에 2번 요청 시도 | 1번은 성공, 2번은 거부 → 10초 기준 정확 |\n| ✅ 2. 10초 후에 다시 요청 시도 | 성공 |\n| ✅ 3. 플레이어가 없을 때 요청 | `nil` 처리, 무시 |\n| ✅ 4. 클라이언트에서 요청 → 서버에서 처리 | 원격 요청이 정상적으로 전달됨 |\n| ✅ 5. Egg Part가 없을 때 | `nil` 처리, 에러 없음 (예: 테스트용) |\n\n---\n\n### 🔐 보안 및 권한",
+      "seconds": 23.27,
+      "finish_reason": "length",
+      "usage": {
+        "prompt_tokens": 447,
+        "completion_tokens": 1200,
+        "total_tokens": 1647
+      },
+      "checks": {
+        "repetition_detected": false,
+        "truncated": true,
+        "unclosed_code_fence": false,
+        "code_blocks": 1,
+        "semantic_correctness": "not_automatically_scored",
+        "studio_execution": "not_performed"
+      }
+    }
+  ]
+}

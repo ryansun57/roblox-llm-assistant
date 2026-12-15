@@ -1,0 +1,4 @@
+0.750.0.7502041_20261214T234750Z_Studio_814D7_last.log
+2026-12-14T23:48:02.959Z,12.959273,7724,6,Info [FLog::CreatorOutput] [BM-REJOIN] COMPLETE fresh new-server session userId=-1 name=Player1 token=ab9d3b3b-38e0-4fbc-adec-71cdc7c64212
+0.750.0.7502041_20261214T234750Z_Studio_814D7_last.log
+2026-12-14T23:48:03.709Z,13.709044,52fc,6,Info [FLog::CreatorOutput] [BM-REJOIN] COMPLETE fresh new-server session userId=-2 name=Player2 token=ab9d3b3b-38e0-4fbc-adec-71cdc7c64212

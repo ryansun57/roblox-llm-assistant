@@ -1,0 +1,61 @@
+{
+  "as_of": "2026-11-26",
+  "serving_model": "unsloth/Qwen2.5-Coder-3B-Instruct-bnb-4bit",
+  "candidate_model": "Qwen/Qwen3-4B-Instruct-2507",
+  "candidate_deployed": false,
+  "datasets": [
+    {
+      "name": "bootstrap",
+      "total": 60,
+      "train": 36,
+      "val": 4,
+      "eval": 20,
+      "status": "initial_training_trial"
+    },
+    {
+      "name": "pilot50_candidates",
+      "total": 50,
+      "selected": 43,
+      "train": 39,
+      "val": 4,
+      "development_eval": 20,
+      "status": "trained_hold"
+    },
+    {
+      "name": "terra_director_candidates",
+      "teacher": "gpt-6.1-terra",
+      "total": 40,
+      "status": "prepared_then_superseded_not_trained"
+    },
+    {
+      "name": "rule_questions",
+      "total": 90,
+      "train": 72,
+      "val": 18,
+      "fixed_eval": 20,
+      "actual_rounds": 2,
+      "status": "trained_hold"
+    },
+    {
+      "name": "consultation_targets",
+      "total": 100,
+      "scenario_groups": 50,
+      "train": 80,
+      "val": 20,
+      "status": "one_epoch_4b_trained_hold"
+    },
+    {
+      "name": "teacher_v2_inputs",
+      "total": 100,
+      "same_targets_as": "consultation_targets",
+      "status": "input_revision_not_retrained"
+    },
+    {
+      "name": "future_target",
+      "reviewed_examples_target": 400,
+      "separate_final_eval_target": 80,
+      "status": "planned_not_completed"
+    }
+  ],
+  "warning": "Counts are separate experiments with overlap/subsets, not additive unique training records. HTTP, format, loss, semantic accuracy and Studio execution are distinct."
+}

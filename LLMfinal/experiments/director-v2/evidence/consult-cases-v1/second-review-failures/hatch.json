@@ -1,0 +1,42 @@
+{
+  "request": {
+    "mode": "type_analysis",
+    "analysis_type": "steal_egg_deep",
+    "analysis_task": "consult",
+    "question": "부화 기다리는 동안 할 일이 없어",
+    "design_profile": {
+      "team": "solo",
+      "weeks": 1,
+      "style": "competitive",
+      "loss": "established",
+      "monetization": "off"
+    },
+    "case_state": {
+      "version": "focused-consult-v1",
+      "topic": "first_loss",
+      "profile": {
+        "team": "solo",
+        "weeks": 1,
+        "style": "competitive",
+        "loss": "established",
+        "monetization": "off"
+      },
+      "timebox": "one_day"
+    },
+    "case_topic": "hatch_wait"
+  },
+  "status": 502,
+  "response": {
+    "error": "분석 초안이 형식·중복·수익화 조건 검사를 통과하지 못했습니다. 잘못된 초안을 표시하지 않았습니다.",
+    "quality_faults": [
+      "진단에 수행하지 않은 개발 진행을 썼습니다. 입력의 원인 가설과 다른 설명을 그대로 보존하세요.",
+      "diagnosis에서 원인 가설과 다른 원인의 구분이 빠졌습니다. 해당 입력 문자열을 그대로 유지하세요."
+    ],
+    "usage": {
+      "prompt_tokens": 1812,
+      "completion_tokens": 1096,
+      "total_tokens": 2908
+    },
+    "mode": "type_analysis"
+  }
+}

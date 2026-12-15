@@ -1,0 +1,37 @@
+최신 v0.9.4: 도감·온라인 수입·강화·목표 보상 실제 Studio 재검사 통과. 최대 강화 HUD 문구 수정.
+검증 범위: data/build_verification.json / evidence/egg-rescue-20261214/COLLECTION_STUDIO_RESULT.md
+사이트 새로고침 후 최신 Studio 파일 사용. 2인·터치 등 남은 검사는 미완료로 표시.
+
+최신 v0.9.3: 기본 6단계 뒤 완성도 개발 과정 8개가 추가됨. 펫 도감·수입·회수·추가 목표도 Luau에 연결됨.
+최신 Stage6 파일을 새로 열어 Studio 재검사가 필요함. 이전 실행 증거는 새 소스의 통과 증거가 아님.
+
+최신: v0.9.2 · 만들기에서 전체 ZIP, 설치 코드, 코드 포함 AI 작업 자료, 완성 점검을 사용할 수 있습니다.
+기준 게임 실행 언어는 전부 Luau입니다. 상세 작업 기록: evidence/egg-rescue-20261214/DELIVERY_UPDATE.md
+
+돌아오면 확인할 것 · BUILD MATE v0.9
+
+1. 사이트
+http://127.0.0.1:8870/#build
+상단 '만들기'를 누릅니다. 사이트가 꺼졌다면 START_APP.cmd를 실행합니다.
+가이드·프롬프트·Luau 코드·Studio 파일은 모델 없이 쓸 수 있습니다.
+AI 상담이 필요할 때만 CONNECT_MODEL.cmd 연결을 유지합니다.
+
+2. 우선 직접 해야 하는 작업
+Roblox Studio 업데이트 또는 로그인을 완료한 뒤
+game-kit/egg-rescue/studio/EggRescue_Stage6.rbxlx를 열고 Play 합니다.
+괴수를 피해 알을 가져와 부화·코인·강화까지 동작하는지 확인합니다.
+1인 핵심 루프는 Studio에서 두 번 확인했습니다. 이제 직접 조작할 때의 난이도·가독성을 확인하고, 2인 소유권·보상 분리는 별도로 검사해야 합니다.
+Output 빨간 오류가 있으면 그대로 복사해 알려 주세요.
+
+3. 코드를 직접 넣고 싶을 때
+만들기 화면의 각 파일을 펼치면 정확한 경로와 객체 종류가 있습니다.
+게임 코드는 Luau입니다. Python은 게임 개발에 필요하지 않습니다.
+자세한 배치 순서: game-kit/egg-rescue/START_HERE.txt
+
+완료한 작업과 테스트 기록
+evidence/egg-rescue-20261214/STATUS.txt
+
+다음 개발 우선순위
+실제 Studio 1인·2인 플레이 → 게임 오류 수정 → 맵·피드백 다듬기
+→ 서비스 프롬프트로 재현한 과정·영상 확보 → 보고서·GitHub 제출 정리
+현재는 전체 게임 완성이나 무오류 상담 모델이라고 표시하지 않습니다.

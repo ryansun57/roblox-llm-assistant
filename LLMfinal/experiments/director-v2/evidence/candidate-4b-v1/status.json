@@ -1,0 +1,15 @@
+{
+  "app": "buildmate-director-v2-compare",
+  "status": "complete_review_required",
+  "stage": "complete",
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "completed_cases": 30,
+  "total_cases": 30,
+  "updated_utc": "2026-11-25T12:40:39.715339+00:00",
+  "training_started": false,
+  "adopted": false,
+  "other_jobs_modified": false,
+  "free_mib_before": 9065,
+  "current_case": "build_01",
+  "peak_reserved_mib": 2922
+}

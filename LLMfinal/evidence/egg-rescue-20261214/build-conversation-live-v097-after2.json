@@ -1,0 +1,230 @@
+{
+  "scope": "four development cases used during prompt and guard revision, not held-out accuracy",
+  "results": [
+    {
+      "request": {
+        "id": "ambiguous_death",
+        "stage": 4,
+        "question": "죽고 나니까 알이 없어졌어"
+      },
+      "status": 200,
+      "response": {
+        "answer": "알이 없어진 시점을 먼저 확인할게요. 알을 들고 돌아오는 중이었나요, 안전지대에서 부화 중이었나요, 이미 부화한 펫이 사라진 건가요? 상황에 따라 정상 동작과 오류 확인 방법이 달라집니다.",
+        "source": "case_clarification",
+        "intent": "build",
+        "stage": 4,
+        "model_called": false,
+        "seconds": 0,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        },
+        "checks": {
+          "studio_execution": "not_verified",
+          "truncated": false,
+          "review_flags": []
+        },
+        "sources": []
+      }
+    },
+    {
+      "request": {
+        "id": "hatch_followup",
+        "stage": 4,
+        "question": "부화 중이었어",
+        "history": [
+          {
+            "role": "user",
+            "content": "죽고 나니까 알이 없어졌어"
+          }
+        ]
+      },
+      "status": 200,
+      "response": {
+        "answer": "부화 중 죽으면 퇴장이 아니라 리셋됩니다. 부화가 끝나면 다시 시작됩니다.",
+        "source": "local_llm_generation",
+        "intent": "build",
+        "stage": 4,
+        "model_called": true,
+        "quality_retry": true,
+        "initial_quality_faults": [
+          "death_confused_with_leaving"
+        ],
+        "seconds": 1.11,
+        "usage": {
+          "prompt_tokens": 2622,
+          "completion_tokens": 83,
+          "total_tokens": 2705
+        },
+        "checks": {
+          "truncated": false,
+          "unclosed_code_fence": false,
+          "code_block_present": false,
+          "code_request_without_code": false,
+          "review_flags": [],
+          "studio_execution": "not_verified",
+          "analysis_validity": "not_measured"
+        },
+        "sources": [
+          {
+            "title": "ProximityPrompt: E키·터치 상호작용",
+            "url": "https://create.roblox.com/docs/reference/engine/classes/ProximityPrompt",
+            "used_for": "알 획득·강화 상호작용"
+          },
+          {
+            "title": "클라이언트·서버 경계 검증",
+            "url": "https://create.roblox.com/docs/scripting/security/client-server-boundary",
+            "used_for": "거리·상태·보상 서버 검증"
+          },
+          {
+            "title": "PVInstance: PivotTo",
+            "url": "https://create.roblox.com/docs/reference/engine/classes/PVInstance",
+            "used_for": "괴수 이동·캐릭터 복귀"
+          },
+          {
+            "title": "Studio 설치·코드 편집",
+            "url": "https://create.roblox.com/docs/studio/overview",
+            "used_for": "편집 모드 설치 코드"
+          },
+          {
+            "title": "프로젝트 저장과 게시",
+            "url": "https://create.roblox.com/docs/production/publishing/publish-games-and-places",
+            "used_for": "본인 계정 게시·접근 권한 확인"
+          }
+        ],
+        "code_grounding": {
+          "method": "stage_symbol_lookup",
+          "paths": []
+        }
+      }
+    },
+    {
+      "request": {
+        "id": "carry_death",
+        "stage": 3,
+        "question": "알을 들고 돌아오다 죽었는데 알이 사라졌어. 기존 펫도 없어지는 거야?"
+      },
+      "status": 200,
+      "response": {
+        "answer": "네, 알을 들고 돌아오면 죽는 경우 펫이 사라지게 됩니다. 하지만 펫은 세션 종료 후 다시 생성됩니다.",
+        "source": "local_llm_generation",
+        "intent": "build",
+        "stage": 3,
+        "model_called": true,
+        "quality_retry": false,
+        "initial_quality_faults": [],
+        "seconds": 0.5,
+        "usage": {
+          "prompt_tokens": 923,
+          "completion_tokens": 40,
+          "total_tokens": 963
+        },
+        "checks": {
+          "truncated": false,
+          "unclosed_code_fence": false,
+          "code_block_present": false,
+          "code_request_without_code": false,
+          "review_flags": [],
+          "studio_execution": "not_verified",
+          "analysis_validity": "not_measured"
+        },
+        "sources": [
+          {
+            "title": "ProximityPrompt: E키·터치 상호작용",
+            "url": "https://create.roblox.com/docs/reference/engine/classes/ProximityPrompt",
+            "used_for": "알 획득·강화 상호작용"
+          },
+          {
+            "title": "클라이언트·서버 경계 검증",
+            "url": "https://create.roblox.com/docs/scripting/security/client-server-boundary",
+            "used_for": "거리·상태·보상 서버 검증"
+          },
+          {
+            "title": "PVInstance: PivotTo",
+            "url": "https://create.roblox.com/docs/reference/engine/classes/PVInstance",
+            "used_for": "괴수 이동·캐릭터 복귀"
+          },
+          {
+            "title": "Studio 설치·코드 편집",
+            "url": "https://create.roblox.com/docs/studio/overview",
+            "used_for": "편집 모드 설치 코드"
+          },
+          {
+            "title": "프로젝트 저장과 게시",
+            "url": "https://create.roblox.com/docs/production/publishing/publish-games-and-places",
+            "used_for": "본인 계정 게시·접근 권한 확인"
+          }
+        ],
+        "code_grounding": {
+          "method": "stage_symbol_lookup",
+          "paths": []
+        }
+      }
+    },
+    {
+      "request": {
+        "id": "income_stage",
+        "stage": 6,
+        "question": "수입이 자동으로 코인에 들어오지 않아. 어디서 받아?"
+      },
+      "status": 200,
+      "response": {
+        "answer": "\"Config.luau\" 파일에서 \"Core.collect\" 함수를 확인하세요. 이 함수는 수입을 코인으로 회수합니다.",
+        "source": "local_llm_generation",
+        "intent": "build",
+        "stage": 6,
+        "model_called": true,
+        "quality_retry": true,
+        "initial_quality_faults": [
+          "collect_accrue_reversed"
+        ],
+        "seconds": 0.88,
+        "usage": {
+          "prompt_tokens": 2158,
+          "completion_tokens": 59,
+          "total_tokens": 2217
+        },
+        "checks": {
+          "truncated": false,
+          "unclosed_code_fence": false,
+          "code_block_present": false,
+          "code_request_without_code": false,
+          "review_flags": [],
+          "studio_execution": "not_verified",
+          "analysis_validity": "not_measured"
+        },
+        "sources": [
+          {
+            "title": "ProximityPrompt: E키·터치 상호작용",
+            "url": "https://create.roblox.com/docs/reference/engine/classes/ProximityPrompt",
+            "used_for": "알 획득·강화 상호작용"
+          },
+          {
+            "title": "클라이언트·서버 경계 검증",
+            "url": "https://create.roblox.com/docs/scripting/security/client-server-boundary",
+            "used_for": "거리·상태·보상 서버 검증"
+          },
+          {
+            "title": "PVInstance: PivotTo",
+            "url": "https://create.roblox.com/docs/reference/engine/classes/PVInstance",
+            "used_for": "괴수 이동·캐릭터 복귀"
+          },
+          {
+            "title": "Studio 설치·코드 편집",
+            "url": "https://create.roblox.com/docs/studio/overview",
+            "used_for": "편집 모드 설치 코드"
+          },
+          {
+            "title": "프로젝트 저장과 게시",
+            "url": "https://create.roblox.com/docs/production/publishing/publish-games-and-places",
+            "used_for": "본인 계정 게시·접근 권한 확인"
+          }
+        ],
+        "code_grounding": {
+          "method": "stage_symbol_lookup",
+          "paths": []
+        }
+      }
+    }
+  ]
+}

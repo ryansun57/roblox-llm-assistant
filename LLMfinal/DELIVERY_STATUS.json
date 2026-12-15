@@ -1,0 +1,19 @@
+{
+  "status": "validated_for_github_submission",
+  "remote_uploaded": false,
+  "as_of": "2026-12-15T09:06:40.881478+00:00",
+  "version": "0.9.7",
+  "repository": "https://github.com/ryansun57/roblox-llm-assistant",
+  "folder": "LLMfinal",
+  "notes": [
+    "Evening upload authorized; not pushed by this preparer.",
+    "No assignment-site submission performed."
+  ],
+  "portable_checks": [
+    "portable Python tests pass (Luau CLI absent: related tests skipped)",
+    "original consultation training data SHA-256 preserved",
+    "clean local server GET and authored build-rule API pass"
+  ],
+  "report_delivery": "Reports and slide decks are submitted separately; not included in LLMfinal.",
+  "prepared_at": "2026-12-15T10:01:43.770884+00:00"
+}

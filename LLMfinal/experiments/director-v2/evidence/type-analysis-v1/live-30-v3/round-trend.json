@@ -1,0 +1,62 @@
+{
+  "http_status": 200,
+  "answer": "## 역할·라운드 경쟁 · 트렌드·초기 몰입\n\n### 몰입 가설\n\n**행동과 동기 1**: 역할별 목표가 다르면 같은 맵에서도 다른 정보를 바탕으로 선택하게 되어 회차마다 다른 긴장이 생길 수 있다.\n\n**행동과 동기 2**: 탈락 원인과 다음 회차 시작을 알려주면 실패를 다음 전략으로 바꾸고 친구와 다시 참가할 이유가 생긴다.\n\n### 첫 5분 설계 제안\n\n**0~1분**: 역할 목표와 안전한 연습 행동. 시작 위치와 첫 행동의 목표를 화면에 안내한다.\n\n**1~3분**: 짧은 첫 회차 참가. 행동에 성공했는지 결과 표시로 알려준다.\n\n**3~5분**: 결과·관전·다음 회차 시간 안내. 다음 목표와 현재 진행 상태를 함께 보여준다.\n\n### 검증 계획\n\n**관찰 1**: 첫 목표를 안내한 시점부터 첫 성공까지 시간을 기록하고 어느 행동에서 멈췄는지 관찰한다. 이 값만으로 다음 날 유지율을 입증하지 않는다.\n\n**관찰 2**: 첫 목표를 시작한 사람 중 완료한 사람과 중간에 나간 구간을 기록한다. 안내를 바꾼 뒤 같은 조건에서 비교하며 흥행 원인으로 단정하지 않는다.\n\n검토된 유형별 설계 자료를 Qwen이 정리한 제안입니다. 실제 흥행 원인·유지율·매출은 검증하지 않았습니다.",
+  "source": "type_analysis_llm",
+  "mode": "type_analysis",
+  "intent": "trend",
+  "generation_method": "model_edits_author_reviewed_type_brief",
+  "new_lora_training": false,
+  "guide_id": "round",
+  "reference_place_ids": [
+    142823291,
+    9872472334,
+    18687417158,
+    893973440,
+    4580204640
+  ],
+  "sources": [
+    {
+      "title": "Murder Mystery 2",
+      "url": "https://www.roblox.com/games/142823291",
+      "kind": "game"
+    },
+    {
+      "title": "[🦃] Evade",
+      "url": "https://www.roblox.com/games/9872472334",
+      "kind": "game"
+    },
+    {
+      "title": "Forsaken",
+      "url": "https://www.roblox.com/games/18687417158",
+      "kind": "game"
+    },
+    {
+      "title": "🎃Flee the Facility🍁",
+      "url": "https://www.roblox.com/games/893973440",
+      "kind": "game"
+    },
+    {
+      "title": "🔪Survive the Killer!",
+      "url": "https://www.roblox.com/games/4580204640",
+      "kind": "game"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 732,
+    "completion_tokens": 317,
+    "total_tokens": 1049
+  },
+  "model_called": true,
+  "quality_retry": false,
+  "seconds": 2.4,
+  "finish_reason": "stop",
+  "checks": {
+    "studio_execution": "not_performed",
+    "analysis_validity": "authored_hypotheses_not_measured",
+    "semantic_correctness": "requires_review",
+    "review_flags": []
+  },
+  "generated_utc": "2026-11-26T00:19:12.633133+00:00",
+  "case_id": "round-trend",
+  "elapsed_seconds": 2.47
+}

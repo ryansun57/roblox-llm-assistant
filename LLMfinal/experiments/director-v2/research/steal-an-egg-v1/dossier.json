@@ -1,0 +1,159 @@
+{
+  "date_kst": "2026-11-26",
+  "game_identity": {
+    "name": "Steal An Egg",
+    "creator": "and Collect Rare Pets",
+    "universe_id": 10563114921,
+    "place_id": 107778070777162
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "kind": "official_api_creator_description",
+      "url": "https://games.roblox.com/v1/games?universeIds=10563114921",
+      "retrieved_utc": "2026-11-26T00:36:55.702575+00:00",
+      "scope": "identity, description, playing, visits, maxPlayers, updated; no internal retention or revenue"
+    },
+    {
+      "id": "S2",
+      "kind": "official_public_pass_records",
+      "url": "https://apis.roblox.com/game-passes/v1/universes/10563114921/game-passes?passView=Full&pageSize=100",
+      "retrieved_utc": "2026-11-26T00:40:43.323383+00:00",
+      "scope": "listed pass names/descriptions/caller prices; not full in-game shop or realized effect"
+    },
+    {
+      "id": "S3",
+      "kind": "official_documentation",
+      "url": "https://create.roblox.com/docs/production/analytics/retention",
+      "scope": "D1/D7 and authorized creator analytics, not this game actual retention"
+    },
+    {
+      "id": "S4",
+      "kind": "official_documentation",
+      "url": "https://create.roblox.com/docs/production/analytics/funnel-events",
+      "scope": "staged onboarding measurement; server/published events; skipped steps may auto-complete earlier steps"
+    },
+    {
+      "id": "S5",
+      "kind": "official_documentation",
+      "url": "https://create.roblox.com/docs/production/analytics/economy-events",
+      "scope": "currency sources, sinks, wallet observations in own published game"
+    },
+    {
+      "id": "S6",
+      "kind": "official_documentation",
+      "url": "https://create.roblox.com/docs/production/monetization/passes",
+      "scope": "one-time pass contract; not proof original game sales"
+    },
+    {
+      "id": "S7",
+      "kind": "official_deprecation_announcement",
+      "url": "https://devforum.roblox.com/t/official-list-of-deprecated-web-endpoints/62889/103",
+      "scope": "replacement API after old public pass endpoint removal"
+    },
+    {
+      "id": "V1",
+      "kind": "primary_player_video_description_only",
+      "url": "https://www.youtube.com/watch?v=yLKQqHpQ76g",
+      "title": "Starting Over Using NO ROBUX in Steal an Egg... — SkellyPlays",
+      "scope": "video page/title/creator/description read; playback login-blocked; no frame or transcript verification"
+    },
+    {
+      "id": "V2",
+      "kind": "primary_player_video_search_metadata_only",
+      "url": "https://www.youtube.com/watch?v=Wsrl3b7rOQo",
+      "title": "STEAL AN EGG IN ROBLOX... — ItsFunneh",
+      "scope": "search title/description read only; not watched"
+    },
+    {
+      "id": "L1",
+      "kind": "secondary_discovery_not_ground_truth",
+      "url": "https://stealaneggindex.com/shop",
+      "scope": "candidate pass names/IDs discovered here, then verified against S2; private stats and other prices not adopted"
+    },
+    {
+      "id": "L2",
+      "kind": "secondary_discovery_not_ground_truth",
+      "url": "https://stealanegg.app/guides/progression-route/",
+      "scope": "player route/measurement suggestions read; no claimed fresh-account reproduction"
+    }
+  ],
+  "claims": [
+    {
+      "id": "F1",
+      "level": "creator_stated",
+      "claim": "알을 펫과 다른 플레이어에게서 얻고 부화해 펫을 수집하며 펫이 돈을 번다고 공식 설명한다.",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "F2",
+      "level": "creator_stated",
+      "claim": "러닝머신·기지 강화와 러닝머신 속도 훈련, 희귀 알·펫·크기·변이를 공식 설명한다.",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "F3",
+      "level": "public_api_snapshot",
+      "claim": "조회된 maxPlayers는 7이다. 실제 항상 7명이 채워져 있거나 사회적 비교가 유지율을 높였다는 뜻은 아니다.",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "F4",
+      "level": "public_product_listing",
+      "claim": "X2 MONEY와 X2 GROWTH SPEED의 공개 설명은 각각 돈 획득 두 배와 알 성장 두 배다. 외형 전용도, 캐릭터 이동 속도 두 배라는 설명도 아니다.",
+      "sources": [
+        "S2"
+      ]
+    },
+    {
+      "id": "I1",
+      "level": "authored_inference",
+      "claim": "획득 기대·부화 결과·반복 수입·성장 목표가 다른 시간 규모의 보상을 연결할 수 있다. 실제 인과나 유지율 개선은 미측정이다.",
+      "sources": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "id": "I2",
+      "level": "authored_inference",
+      "claim": "이동 속도가 귀환 노출 시간과 재도전 빈도를 바꾸면 성장 우위가 경쟁 우위로 이어질 수 있다. 원작의 경로 길이·판정·보호 규칙은 별도 확인이 필요하다.",
+      "sources": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "id": "I3",
+      "level": "authored_inference",
+      "claim": "알 성장 판매는 보상 지연, 돈 배율 판매는 성장 재원 부족이라는 서로 다른 병목을 수익화할 수 있다. 실제 상품 구매 이유·전환·중첩·매출은 미확인이다.",
+      "sources": [
+        "F4"
+      ]
+    },
+    {
+      "id": "P1",
+      "level": "our_prototype_proposal",
+      "claim": "첫 안전 운반·짧은 첫 부화·첫 수입 확인을 먼저 연결하고, 위험을 선택할 수 있는 경쟁을 이후 비교 시험한다. 원작의 실제 초보 보호 규칙이라고 주장하지 않는다.",
+      "sources": [
+        "I1",
+        "I2"
+      ]
+    }
+  ],
+  "unknowns": [
+    "원작 실제 D1/D7, 세션 길이, 코호트별 이탈",
+    "첫 알·부화·강화의 실제 소요 시간",
+    "약탈 시점·펫 손실·보호·운반 페널티·경로·매칭의 정확한 규칙",
+    "확률표·가격 곡선·변이 공식·성능 배율 중첩",
+    "전체 개발자 상품 목록·상점 노출·실제 구매 및 매출",
+    "최근 이벤트 및 업데이트의 실제 플레이 규칙"
+  ],
+  "research_limits": "No direct game play or video frame verification. YouTube requested sign-in; not bypassed. Official description is creator-stated behavior, not independent implementation testing. Old pass endpoint 404 was corrected via official deprecation notice; not interpreted as no passes."
+}

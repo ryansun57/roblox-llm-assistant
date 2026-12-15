@@ -1,0 +1,52 @@
+{
+  "url": "https://apis.roblox.com/game-passes/v1/universes/10563114921/game-passes?passView=Full&pageSize=100",
+  "retrieved_utc": "2026-11-26T00:40:43.323383+00:00",
+  "http_status": 200,
+  "data": {
+    "gamePasses": [
+      {
+        "id": 1935039424,
+        "productId": 3612981777,
+        "name": "X2 MONEY!",
+        "isForSale": true,
+        "price": 299,
+        "userBasePriceInRobux": 299,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 825735094,
+          "name": "and Collect Rare Pets",
+          "deprecatedId": 11348542873
+        },
+        "displayName": "X2 MONEY!",
+        "displayDescription": "Earn x2 more money!",
+        "displayIconImageAssetId": 106444947084650,
+        "created": "2026-08-03T09:22:16.714Z",
+        "updated": "2026-11-14T03:32:49.025Z"
+      },
+      {
+        "id": 1931468161,
+        "productId": 3612981596,
+        "name": "X2 GROWTH SPEED!",
+        "isForSale": true,
+        "price": 467,
+        "userBasePriceInRobux": 467,
+        "priceDiscountDetails": [],
+        "isOwned": false,
+        "creator": {
+          "creatorType": "Group",
+          "creatorId": 825735094,
+          "name": "and Collect Rare Pets",
+          "deprecatedId": 11348542873
+        },
+        "displayName": "X2 GROWTH SPEED!",
+        "displayDescription": "Eggs grow x2 faster!",
+        "displayIconImageAssetId": 101523293081613,
+        "created": "2026-08-03T09:20:48.111Z",
+        "updated": "2026-11-14T03:32:49.35Z"
+      }
+    ],
+    "nextPageToken": ""
+  }
+}

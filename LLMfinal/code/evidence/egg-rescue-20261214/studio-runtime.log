@@ -1,0 +1,26 @@
+2026-12-14T11:13:18.887Z,257.887848,55a0,6,Info [FLog::CreatorOutput] [BM-STUDIO] PASS real prompt pickup
+2026-12-14T11:13:19.188Z,258.188141,55a0,6,Info [FLog::CreatorOutput] [BM-STUDIO] PASS monster pursues carrier
+2026-12-14T11:13:24.620Z,263.620148,5d4c,6,Info [FLog::CreatorOutput] [BM-STUDIO] PASS delivery started hatch
+2026-12-14T11:13:29.005Z,268.005829,45c8,6,Info [FLog::CreatorOutput] [BM-STUDIO] PASS hatch reward pets=1
+2026-12-14T11:13:30.519Z,269.519592,36b0,6,Info [FLog::CreatorOutput] [BM-STUDIO] PASS no duplicate reward
+2026-12-14T11:13:31.170Z,270.170654,5d4c,6,Info [FLog::CreatorOutput] [BM-STUDIO] PASS upgrade cost and level
+2026-12-14T11:13:32.487Z,271.487946,5cd0,6,Info [FLog::CreatorOutput] [BM-STUDIO] PASS insufficient funds rejected
+2026-12-14T11:13:39.703Z,278.703888,62d8,6,Info [FLog::CreatorOutput] [BM-STUDIO] PASS caught carrier resets; earned progress preserved
+2026-12-14T11:13:49.370Z,288.370239,52a8,6,Info [FLog::CreatorOutput] [BM-STUDIO] PASS delivery started hatch
+2026-12-14T11:13:54.037Z,293.037201,5cd0,6,Info [FLog::CreatorOutput] [BM-STUDIO] PASS hatch reward pets=2
+2026-12-14T11:14:03.120Z,302.120056,55a0,6,Info [FLog::CreatorOutput] [BM-STUDIO] PASS delivery started hatch
+2026-12-14T11:14:07.818Z,306.818481,5d4c,6,Info [FLog::CreatorOutput] [BM-STUDIO] PASS hatch reward pets=3
+2026-12-14T11:14:07.818Z,306.818481,5d4c,6,Info [FLog::CreatorOutput] [BM-STUDIO] COMPLETE single-player loop and failure/retry; pets=3 coins=40 level=1
+2026-12-14T11:16:37.413Z,456.413788,55a0,6,Info [FLog::CreatorOutput] [BM-STUDIO] PASS real prompt pickup
+2026-12-14T11:16:37.729Z,456.729767,2e14,6,Info [FLog::CreatorOutput] [BM-STUDIO] PASS monster pursues carrier
+2026-12-14T11:16:42.946Z,461.946594,36b0,6,Info [FLog::CreatorOutput] [BM-STUDIO] PASS delivery started hatch
+2026-12-14T11:16:47.379Z,466.379059,5cd0,6,Info [FLog::CreatorOutput] [BM-STUDIO] PASS hatch reward pets=1
+2026-12-14T11:16:48.895Z,467.895111,5cd0,6,Info [FLog::CreatorOutput] [BM-STUDIO] PASS no duplicate reward
+2026-12-14T11:16:49.528Z,468.528503,45c8,6,Info [FLog::CreatorOutput] [BM-STUDIO] PASS upgrade cost and level
+2026-12-14T11:16:50.829Z,469.829590,45c8,6,Info [FLog::CreatorOutput] [BM-STUDIO] PASS insufficient funds rejected
+2026-12-14T11:16:58.028Z,477.028656,5d4c,6,Info [FLog::CreatorOutput] [BM-STUDIO] PASS caught carrier resets; earned progress preserved
+2026-12-14T11:17:07.812Z,486.812134,45c8,6,Info [FLog::CreatorOutput] [BM-STUDIO] PASS delivery started hatch
+2026-12-14T11:17:12.329Z,491.329071,5d4c,6,Info [FLog::CreatorOutput] [BM-STUDIO] PASS hatch reward pets=2
+2026-12-14T11:17:21.411Z,500.411804,52a8,6,Info [FLog::CreatorOutput] [BM-STUDIO] PASS delivery started hatch
+2026-12-14T11:17:25.993Z,504.993683,5cd0,6,Info [FLog::CreatorOutput] [BM-STUDIO] PASS hatch reward pets=3
+2026-12-14T11:17:25.993Z,504.993683,5cd0,6,Info [FLog::CreatorOutput] [BM-STUDIO] COMPLETE single-player loop and failure/retry; pets=3 coins=40 level=1

@@ -1,0 +1,70 @@
+{
+  "http_status": 200,
+  "answer": "## 전투·성장 RPG · 수익화 제안\n\n### 무기 외형 패스\n\n**구매 가치**: 무기의 색과 잔상 외형을 바꾼다. 공격 범위와 피해는 기본 무기와 동일하다.\n\n**노출 시점**: 첫 기본 보상을 경험한 뒤 사용자가 직접 상점을 열었을 때 미리보기와 함께 제안한다.\n\n**검증 방법**: 같은 행동을 무료·유료 외형으로 각각 수행해 시간·보상·판정이 같은지 확인하고 외형 차이만 남긴다.\n\n**구매 종류**: 일회 구매 게임패스 제안.\n\n**무료 이용자 영향**: 외형만 달라지며 이동·수입·성장·승패와 무료 핵심 진행은 동일하게 설계한다.\n\n### 캐릭터 표현 패스\n\n**구매 가치**: 캐릭터의 승리 자세와 감정 표현을 바꾼다. 경험치와 장비 획득은 그대로다.\n\n**노출 시점**: 핵심 행동을 한 번 성공한 뒤 선택형 꾸미기 목록에서 연출 미리보기를 제공한다.\n\n**검증 방법**: 연출을 켜고 끈 조건에서 결과와 조작 시야를 비교한다. 효과가 다른 사람의 플레이를 방해하지 않는지도 확인한다.\n\n**구매 종류**: 일회 구매 게임패스 제안.\n\n**무료 이용자 영향**: 외형만 달라지며 이동·수입·성장·승패와 무료 핵심 진행은 동일하게 설계한다.\n\n이 내용은 참고 유형을 바탕으로 한 설계 제안입니다. 실제 흥행 원인·유지율·매출은 검증하지 않았습니다.",
+  "source": "type_analysis_llm",
+  "mode": "type_analysis",
+  "intent": "bm",
+  "guide_id": "rpg",
+  "reference_place_ids": [
+    2753915549,
+    4520749081,
+    1730877806,
+    4616652839,
+    77649408247578
+  ],
+  "sources": [
+    {
+      "title": "Blox Fruits",
+      "url": "https://www.roblox.com/games/2753915549",
+      "kind": "game"
+    },
+    {
+      "title": "[🐉UPD 11 PART 1🎃] King Legacy",
+      "url": "https://www.roblox.com/games/4520749081",
+      "kind": "game"
+    },
+    {
+      "title": "[🎃HALLOWEEN PT 3] Grand Piece Online",
+      "url": "https://www.roblox.com/games/1730877806",
+      "kind": "game"
+    },
+    {
+      "title": "Shindo Life [251]",
+      "url": "https://www.roblox.com/games/4616652839",
+      "kind": "game"
+    },
+    {
+      "title": "Dungeon Quest Reborn",
+      "url": "https://www.roblox.com/games/77649408247578",
+      "kind": "game"
+    },
+    {
+      "title": "게임패스",
+      "url": "https://create.roblox.com/docs/production/monetization/passes",
+      "kind": "documentation"
+    },
+    {
+      "title": "개발자 상품·영수증 처리",
+      "url": "https://create.roblox.com/docs/production/monetization/developer-products",
+      "kind": "documentation"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 602,
+    "completion_tokens": 250,
+    "total_tokens": 852
+  },
+  "model_called": true,
+  "quality_retry": false,
+  "seconds": 1.9,
+  "finish_reason": "stop",
+  "checks": {
+    "studio_execution": "not_performed",
+    "analysis_validity": "authored_hypotheses_not_measured",
+    "semantic_correctness": "requires_review",
+    "review_flags": []
+  },
+  "generated_utc": "2026-11-26T00:13:28.823469+00:00",
+  "case_id": "rpg-bm",
+  "elapsed_seconds": 1.97
+}

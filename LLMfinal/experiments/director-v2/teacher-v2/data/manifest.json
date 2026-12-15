@@ -1,0 +1,16 @@
+{
+  "status": "draft_input_corrected_not_trained",
+  "parent": "teacher-v1",
+  "target_examples": 100,
+  "splits": {
+    "train": 80,
+    "val": 20
+  },
+  "targets_changed": false,
+  "split_changed": false,
+  "max_total_tokens": 800,
+  "token_audit": "../../prompt-v2/token_audit.json",
+  "input_ablation_review": "../../prompt-v2/evidence/ablation-v1/content_review.json",
+  "approval_for_training": false,
+  "next_requirement": "Add and test API/app implementation grounding for remaining failures before further SFT"
+}

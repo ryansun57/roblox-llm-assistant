@@ -1,0 +1,16 @@
+{
+  "app": "buildmate-grounding-check-v1",
+  "status": "complete_review_required",
+  "stage": "complete",
+  "completed_cases": 5,
+  "total_cases": 5,
+  "updated_utc": "2026-11-25T23:13:14.081990+00:00",
+  "training_started": false,
+  "site_changed": false,
+  "free_mib_before": 9045,
+  "current_case": "reg_build_03",
+  "input_condition": "grounded",
+  "model_condition": "lora",
+  "actual_generations": 20,
+  "peak_reserved_mib": 3188
+}

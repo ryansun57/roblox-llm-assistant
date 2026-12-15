@@ -1,0 +1,8 @@
+{
+  "status": "failed",
+  "stage": "stopped",
+  "updated_utc": "2026-11-25T13:16:38.602193+00:00",
+  "adapter_applied": false,
+  "other_jobs_modified": false,
+  "error": "RuntimeError: Smoke subprocess failed; inspect its preserved log"
+}

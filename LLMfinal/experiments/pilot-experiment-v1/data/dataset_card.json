@@ -1,0 +1,12 @@
+{
+  "status": "limited_pilot_experiment_not_final_dataset",
+  "benchmark_note": "43 AI-reviewed candidates with scoped engine checks; 20 newly authored fixed development questions. No independent expert benchmark or human approval. General API patterns may be shared.",
+  "human_reviewed": false,
+  "counts": {
+    "train": 39,
+    "val": 4,
+    "eval": 20
+  },
+  "source_candidates": 50,
+  "excluded": 7
+}

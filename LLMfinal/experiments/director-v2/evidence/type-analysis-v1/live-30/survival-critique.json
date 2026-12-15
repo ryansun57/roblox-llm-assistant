@@ -1,0 +1,60 @@
+{
+  "http_status": 200,
+  "answer": "## 협동 생존 · 코어 루프·기획 비평\n\n### 코어 루프\n\n**반복 행동**: 자원을 모은다 → 공동 거점을 준비한다 → 위험 구간을 버틴다 → 보급·거점을 개선한다.\n\n### 구조적 위험 1\n\n**위험과 영향**: 첫 위험 전에 할 일이 없음 문제가 첫 성공을 막거나 재도전을 포기하게 할 수 있다.\n\n**수정안**: 위험 전 준비를 수집·운반·정비로 나눠 각 플레이어가 바로 기여할 행동을 제공한다.\n\n**관찰 방법**: 수정 전후 첫 목표 완료와 실패 후 재도전·퇴장을 같은 기준으로 기록하고 문제가 생긴 행동 구간을 비교한다.\n\n### 구조적 위험 2\n\n**위험과 영향**: 한 명이 자원을 독점하거나 낭비 문제가 반복 행동의 선택과 보상 가치를 약하게 만들 수 있다.\n\n**수정안**: 공유 자원의 기여 표시와 소비 권한을 나눠 한 명의 낭비로 팀 전체 준비가 사라지지 않게 한다.\n\n**관찰 방법**: 해당 규칙을 바꾸기 전후 행동 선택·완료 시간·보상 유입과 소비를 기록한다. 기록 자체를 문제 해결로 간주하지 않는다.\n\n### 첫 제작 범위\n\n**우선 구현**: 재료 하나, 공동 거점, 짧은 위험 구간부터 구현하고 이 흐름의 성공·실패를 확인한 뒤 기능을 확장한다.\n\n이 내용은 참고 유형을 바탕으로 한 설계 제안입니다. 실제 흥행 원인·유지율·매출은 검증하지 않았습니다.",
+  "source": "type_analysis_llm",
+  "mode": "type_analysis",
+  "intent": "critique",
+  "guide_id": "survival",
+  "reference_place_ids": [
+    79546208627805,
+    70411440483149,
+    116495829188952,
+    6516141723,
+    2768379856
+  ],
+  "sources": [
+    {
+      "title": "99 Nights in the Forest 🔦",
+      "url": "https://www.roblox.com/games/79546208627805",
+      "kind": "game"
+    },
+    {
+      "title": "100 Days at Sea ",
+      "url": "https://www.roblox.com/games/70411440483149",
+      "kind": "game"
+    },
+    {
+      "title": "Dead Rails ",
+      "url": "https://www.roblox.com/games/116495829188952",
+      "kind": "game"
+    },
+    {
+      "title": "DOORS 👁️",
+      "url": "https://www.roblox.com/games/6516141723",
+      "kind": "game"
+    },
+    {
+      "title": "3008 [2.75]",
+      "url": "https://www.roblox.com/games/2768379856",
+      "kind": "game"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 694,
+    "completion_tokens": 342,
+    "total_tokens": 1036
+  },
+  "model_called": true,
+  "quality_retry": false,
+  "seconds": 2.6,
+  "finish_reason": "stop",
+  "checks": {
+    "studio_execution": "not_performed",
+    "analysis_validity": "authored_hypotheses_not_measured",
+    "semantic_correctness": "requires_review",
+    "review_flags": []
+  },
+  "generated_utc": "2026-11-26T00:13:40.790828+00:00",
+  "case_id": "survival-critique",
+  "elapsed_seconds": 2.66
+}

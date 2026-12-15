@@ -1,0 +1,60 @@
+{
+  "http_status": 200,
+  "answer": "## 낚시·도감 수집 · 코어 루프·기획 비평\n\n### 코어 루프\n\n**반복 행동**: 낚시 → 어획 수집/판매 → 장비 개선 → 새로운 어종/장소 목표 설정\n\n### 구조적 위험 1\n\n**위험과 영향**: 입질 대기를 짧게 하면 초기 낚시를 끝내기 전에 멈추는 위험이 있다.\n\n**수정안**: 신호에 반응하는 조작을 넣되 단순 클릭 횟수 증가로 해결하지 않는다.\n\n**관찰 방법**: 수정 전후 첫 목표 완료와 실패 후 재도전·퇴장을 같은 기준으로 기록하고 문제가 생긴 행동 구간을 비교한다.\n\n### 구조적 위험 2\n\n**위험과 영향**: 희귀 종만 가치가 있음 문제가 반복 행동의 선택과 보상 가치를 약하게 만들 수 있다.\n\n**수정안**: 보통 어종에 판매 가치와 도감 목표를 부여해 희귀 종을 못 얻은 회차도 진행으로 남게 한다.\n\n**관찰 방법**: 해당 규칙을 바꾸기 전후 행동 선택·완료 시간·보상 유입과 소비를 기록한다. 기록 자체를 문제 해결으로 간주하지 않는다.\n\n### 첫 제작 범위\n\n**우선 구현**: 낚시 한 동작, 어종 두 가지, 판매·도감부터 구현하고 이 흐름의 성공·실패를 확인한 뒤 기능을 확장한다.\n\n이 내용은 참고 유형을 바탕으로 한 설계 제안입니다. 실제 흥행 원인·유지율·매출은 검증하지 않았습니다.",
+  "source": "type_analysis_llm",
+  "mode": "type_analysis",
+  "intent": "critique",
+  "guide_id": "fishing",
+  "reference_place_ids": [
+    121864768012064,
+    16732694052,
+    98502499119821,
+    116605585218149,
+    2866967438
+  ],
+  "sources": [
+    {
+      "title": "[🗝️UPD] Fish It! 🐟",
+      "url": "https://www.roblox.com/games/121864768012064",
+      "kind": "game"
+    },
+    {
+      "title": "Fisch 🧶 [FELINA]",
+      "url": "https://www.roblox.com/games/16732694052",
+      "kind": "game"
+    },
+    {
+      "title": "[👊UPD] Heavyweight Fishing",
+      "url": "https://www.roblox.com/games/98502499119821",
+      "kind": "game"
+    },
+    {
+      "title": "[🎅UPD ] GO FISHING 🐟",
+      "url": "https://www.roblox.com/games/116605585218149",
+      "kind": "game"
+    },
+    {
+      "title": "[🍂] Fishing Simulator!",
+      "url": "https://www.roblox.com/games/2866967438",
+      "kind": "game"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 768,
+    "completion_tokens": 329,
+    "total_tokens": 1097
+  },
+  "model_called": true,
+  "quality_retry": false,
+  "seconds": 2.6,
+  "finish_reason": "stop",
+  "checks": {
+    "studio_execution": "not_performed",
+    "analysis_validity": "authored_hypotheses_not_measured",
+    "semantic_correctness": "requires_review",
+    "review_flags": []
+  },
+  "generated_utc": "2026-11-26T00:16:46.023152+00:00",
+  "case_id": "fishing-critique",
+  "elapsed_seconds": 2.59
+}

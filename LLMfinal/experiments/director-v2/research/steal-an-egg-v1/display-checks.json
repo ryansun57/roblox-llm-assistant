@@ -1,0 +1,35 @@
+[
+  {
+    "file": "trend-complete.json",
+    "http_status": 200,
+    "displayable": true,
+    "seconds": 5.1,
+    "usage": {
+      "prompt_tokens": 935,
+      "completion_tokens": 678,
+      "total_tokens": 1613
+    }
+  },
+  {
+    "file": "critique.json",
+    "http_status": 200,
+    "displayable": true,
+    "seconds": 5.2,
+    "usage": {
+      "prompt_tokens": 947,
+      "completion_tokens": 693,
+      "total_tokens": 1640
+    }
+  },
+  {
+    "file": "bm.json",
+    "http_status": 200,
+    "displayable": true,
+    "seconds": 4.5,
+    "usage": {
+      "prompt_tokens": 857,
+      "completion_tokens": 600,
+      "total_tokens": 1457
+    }
+  }
+]

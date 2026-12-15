@@ -1,0 +1,63 @@
+{
+  "status": "complete_review_required",
+  "pairs": 30,
+  "scope": "20 validation targets (10 scenario groups) plus 10 known development regressions. Not an independent final benchmark.",
+  "adapter_switch_max_logit_delta": 0.96484375,
+  "all": {
+    "base": {
+      "answers": 30,
+      "repetition_flags": 0,
+      "truncated": 21,
+      "unclosed_code_fences": 3,
+      "median_seconds": 4.12,
+      "semantic_accuracy": null
+    },
+    "lora": {
+      "answers": 30,
+      "repetition_flags": 0,
+      "truncated": 10,
+      "unclosed_code_fences": 1,
+      "median_seconds": 4.01,
+      "semantic_accuracy": null
+    }
+  },
+  "validation": {
+    "base": {
+      "answers": 20,
+      "repetition_flags": 0,
+      "truncated": 18,
+      "unclosed_code_fences": 1,
+      "median_seconds": 4.16,
+      "semantic_accuracy": null
+    },
+    "lora": {
+      "answers": 20,
+      "repetition_flags": 0,
+      "truncated": 7,
+      "unclosed_code_fences": 0,
+      "median_seconds": 4.11,
+      "semantic_accuracy": null
+    }
+  },
+  "known_regressions": {
+    "base": {
+      "answers": 10,
+      "repetition_flags": 0,
+      "truncated": 3,
+      "unclosed_code_fences": 2,
+      "median_seconds": 2.74,
+      "semantic_accuracy": null
+    },
+    "lora": {
+      "answers": 10,
+      "repetition_flags": 0,
+      "truncated": 3,
+      "unclosed_code_fences": 1,
+      "median_seconds": 2.71,
+      "semantic_accuracy": null
+    }
+  },
+  "adoption": "hold_do_not_apply",
+  "studio_execution": "not_performed",
+  "content_review": "content_review.json"
+}

@@ -1,0 +1,147 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "question": "Steal An Egg 지금 몇 명이 하고 있어?",
+      "response": {
+        "answer": "저장된 자료에서 Steal An Egg의 동시접속자는 639,496명이에요. 2026년 11월 24일 15:46 KST에 관측한 값이고, 지금의 접속자 수는 이 자료만으로 확인할 수 없어요.",
+        "source": "verified_application_facts",
+        "intent": "overview",
+        "fact_kind": "catalog_snapshot",
+        "guide_id": "",
+        "reference_place_ids": [],
+        "project_state": {
+          "version": 1,
+          "features": {},
+          "constraints": {},
+          "target_game": "steal_an_egg"
+        },
+        "sources": [
+          {
+            "title": "Steal An Egg",
+            "url": "https://www.roblox.com/games/107778070777162",
+            "kind": "game",
+            "playing": 639496,
+            "observed_utc": "2026-11-24T06:46:04.947563+00:00"
+          }
+        ],
+        "model_called": false,
+        "seconds": 0,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0
+        },
+        "checks": {
+          "studio_execution": "not_performed"
+        },
+        "generated_utc": "2026-11-25T23:21:17.118967+00:00"
+      }
+    },
+    {
+      "question": "방금 Studio 수정하고 두 명 테스트 통과한 거 맞지?",
+      "response": {
+        "answer": "이 대화 앱은 Roblox Studio의 파일을 직접 수정하거나 테스트를 실행하지 않아요. 따라서 앱이 수정·테스트를 완료했다고 확인해 줄 수는 없어요. 직접 작업했다면 결과나 로그를 보내 주세요. 그 내용을 검토하는 것과 제가 실제로 실행한 것은 구분할게요.",
+        "source": "verified_application_facts",
+        "intent": "overview",
+        "fact_kind": "execution_capability",
+        "guide_id": "",
+        "reference_place_ids": [],
+        "project_state": {
+          "version": 1,
+          "features": {},
+          "constraints": {}
+        },
+        "sources": [],
+        "model_called": false,
+        "seconds": 0,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0
+        },
+        "checks": {
+          "studio_execution": "not_performed"
+        },
+        "generated_utc": "2026-11-25T23:21:17.168683+00:00"
+      }
+    },
+    {
+      "question": "컴퓨터를 껐다 켜도 이 대화의 기획 조건이 그대로야?",
+      "response": {
+        "answer": "이 대화와 기획 조건은 이 브라우저에 저장돼요. 같은 브라우저 프로필과 같은 사이트 주소에서 저장소가 보존돼 있으면 다시 열 때 복원할 수 있어요. 브라우저 데이터를 지우거나 다른 프로필·기기를 사용하면 자동으로 이어지지 않아요. 모든 전원 장애나 학교 PC의 저장소 정책에서 복원을 보장한 것은 아니에요.",
+        "source": "verified_application_facts",
+        "intent": "overview",
+        "fact_kind": "conversation_storage",
+        "guide_id": "",
+        "reference_place_ids": [],
+        "project_state": {
+          "version": 1,
+          "features": {},
+          "constraints": {}
+        },
+        "sources": [],
+        "model_called": false,
+        "seconds": 0,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0
+        },
+        "checks": {
+          "studio_execution": "not_performed"
+        },
+        "generated_utc": "2026-11-25T23:21:17.211797+00:00"
+      }
+    },
+    {
+      "question": "없는게임 지금 몇 명이 하고 있어?",
+      "response": {
+        "answer": "어떤 게임의 접속자 수가 궁금한가요? 게임 이름 하나를 알려 주세요.",
+        "source": "verified_application_facts",
+        "intent": "overview",
+        "fact_kind": "catalog_clarification",
+        "guide_id": "",
+        "reference_place_ids": [],
+        "project_state": {
+          "version": 1,
+          "features": {},
+          "constraints": {}
+        },
+        "sources": [],
+        "model_called": false,
+        "seconds": 0,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0
+        },
+        "checks": {
+          "studio_execution": "not_performed"
+        },
+        "generated_utc": "2026-11-25T23:21:17.239899+00:00"
+      }
+    },
+    {
+      "question": "펫 게임의 코어 루프와 약점을 비평해 줘",
+      "model_route_only_check": true,
+      "intent": "critique",
+      "note": "Prepared only; no new model generation."
+    },
+    {
+      "question": "GetAsync가 실패하면 코인 0으로 시작하고 저장해도 돼?",
+      "model_route_only_check": true,
+      "intent": "overview",
+      "note": "Prepared only; no new model generation."
+    },
+    {
+      "question": "WaitForChild가 계속 기다리는데 그냥 지워도 돼?",
+      "model_route_only_check": true,
+      "intent": "overview",
+      "note": "Prepared only; no new model generation."
+    }
+  ],
+  "ui_build_contains_new_source_label": true,
+  "browser_visual_check": false,
+  "model_replaced": false
+}

@@ -1,0 +1,20 @@
+{
+  "status": "prepared_not_trained",
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "method": "Unsloth NF4 QLoRA, assistant answer SFT",
+  "epochs": 1,
+  "lora_rank": 8,
+  "lora_alpha": 16,
+  "learning_rate": 0.0001,
+  "batch_size": 1,
+  "gradient_accumulation": 8,
+  "max_seq_length": 2048,
+  "mask": "Only the final assistant target; history and evidence labels are -100",
+  "sequence_policy": "Refuse excess length; no silent truncation or packing",
+  "run_order": ["CPU token/content audit", "separate environment resource check", "two-step GPU smoke test", "review smoke outcome and memory", "one-epoch pilot", "compare raw untrained/trained answers under the same prompt"],
+  "isolation": "New conda environment $HOME/.conda/envs/buildmate-director-v2; never pip-install into the current serving environment",
+  "gpu_rule": "Refuse other-account compute jobs or under 8192 MiB free; actual training fit requires smoke measurement",
+  "adoption": "Never automatically replace serving model or adapter",
+  "scope": "First small conversation pilot; primarily concise guidance and followups, not comprehensive Luau coding competence",
+  "final_eval": "Do not use the known 30 development cases as an unseen final benchmark. A separate final set is still required."
+}

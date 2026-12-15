@@ -1,0 +1,16 @@
+{
+  "http_status": 502,
+  "error": "분석 초안이 형식·중복·수익화 조건 검사를 통과하지 못했습니다. 잘못된 초안을 표시하지 않았습니다.",
+  "quality_faults": [
+    "motivation_1에 펫의 돌봄·반응이라는 구체 행동을 유지해야 합니다.",
+    "motivation_1에 펫의 돌봄·반응이라는 구체 행동을 유지해야 합니다."
+  ],
+  "usage": {
+    "prompt_tokens": 1530,
+    "completion_tokens": 583,
+    "total_tokens": 2113
+  },
+  "mode": "type_analysis",
+  "case_id": "pets-trend",
+  "elapsed_seconds": 4.54
+}

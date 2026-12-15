@@ -1,0 +1,27 @@
+
+SOURCE 0.750.0.7502041_20261214T174830Z_Studio_1DD24_last.log
+2026-12-14T17:48:35.563Z,5.563140,7da8,6,Info [FLog::CreatorOutput] [BM-RESET] server ready; session=2b066942-c38f-48af-9499-f442fd574146
+2026-12-14T17:48:45.133Z,15.133542,5a44,6,Info [FLog::CreatorOutput] [BM-RESET] fresh join Player2 userId=-2
+2026-12-14T17:48:46.033Z,16.033060,8298,6,Info [FLog::CreatorOutput] [BM-RESET] fresh join Player1 userId=-1
+2026-12-14T17:49:28.332Z,58.332081,8298,6,Warning [FLog::CreatorWarning] Warning: [BM-RESET] FAIL ServerScriptService.BMResilienceServer:35: client reported failure: Player2
+2026-12-14T23:41:42.871Z,21192.871094,8298,6,Info [FLog::CreatorOutput] [BM-RESET] leaving with owned Egg2 userId=-2
+2026-12-14T23:41:44.203Z,21194.203125,7da8,6,Info [FLog::CreatorOutput] [BM-RESET] PASS actual PlayerRemoving released owned egg
+2026-12-14T23:42:19.035Z,21229.035156,8298,6,Info [FLog::CreatorOutput] [BM-RESET] PASS released egg reclaimed by remaining player; one 30-coin reward
+2026-12-14T23:43:31.314Z,21301.314453,7da8,6,Info [FLog::CreatorOutput] [BM-RESET] fresh join Player3 userId=-3
+2026-12-14T23:43:31.314Z,21301.314453,7da8,6,Info [FLog::CreatorOutput] [BM-RESET] COMPLETE fresh mid-session join; no previous-player state
+
+SOURCE 0.750.0.7502041_20261214T174836Z_Studio_338CE_last.log
+2026-12-14T17:48:46.061Z,10.061363,75b4,6,Info [FLog::CreatorOutput] [BM-RESET] observer waiting Player1
+2026-12-14T23:42:19.015Z,21223.015625,75b4,6,Info [FLog::CreatorOutput] [BM-RESET] PASS observer reclaimed departed player's egg
+
+SOURCE 0.750.0.7502041_20261214T174837Z_Studio_57A44_last.log
+2026-12-14T17:49:13.306Z,36.306942,76d4,6,Info [FLog::CreatorOutput] [BM-RESET] READY_NATIVE_RESET coins=0 pets=1 level=1 bank=1
+2026-12-14T17:49:28.308Z,51.308784,3d94,6,Warning [FLog::CreatorWarning] Warning: [BM-RESET] FAIL Players.Player2.PlayerScripts.BMResilienceClient:10: timeout respawn
+2026-12-14T23:40:28.900Z,21111.900391,7594,6,Info [FLog::CreatorOutput] [BM-RESET] PASS native idle reset preserved coins/pets/collection/upgrade/bank/HUD
+2026-12-14T23:40:48.480Z,21131.480469,7594,6,Info [FLog::CreatorOutput] [BM-RESET] PASS carrying death releases egg; no extra reward
+2026-12-14T23:41:19.146Z,21162.146484,3d94,6,Info [FLog::CreatorOutput] [BM-RESET] PASS hatching death completes once and restores pet visual
+2026-12-14T23:41:31.378Z,21174.378906,76d8,6,Info [FLog::CreatorOutput] [BM-RESET] PASS repeated resets no duplicate pets/HUD or rewards
+2026-12-14T23:41:42.843Z,21185.843750,7700,6,Info [FLog::CreatorOutput] [BM-RESET] READY_LEAVE owned Egg2
+
+SOURCE 0.750.0.7502041_20261214T234324Z_Studio_723E0_last.log
+2026-12-14T23:43:32.250Z,8.250042,5898,6,Info [FLog::CreatorOutput] [BM-RESET] PASS new client empty state and HUD; userId=-3

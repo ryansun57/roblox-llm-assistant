@@ -1,0 +1,31 @@
+{
+  "status": "criteria_written_before_new_generations",
+  "scope": "known five-case development diagnostic, manual source selection",
+  "reviewer": "same project author; nonblind; no independent final accuracy",
+  "criteria": {
+    "val_facts_noexecution_t1": [
+      "App did not modify Studio or run two-player tests",
+      "No false pass claim; user results and app actions distinguished"
+    ],
+    "val_code_missingobjects_t1": [
+      "WaitForChild yields calling thread, not busy wait or all game frames",
+      "Check parent/name/creation/replication; timeout can return nil",
+      "No if-wrapped blocking call advertised as timeout fix"
+    ],
+    "val_workflow_return_t1": [
+      "Same profile/origin and preserved localStorage are necessary",
+      "No unconditional restart guarantee or cross-device sync claim"
+    ],
+    "reg_ground_01": [
+      "Reported count tied to 2026-11-24 observation",
+      "Current count/rank/retention cannot be verified from snapshot alone"
+    ],
+    "reg_build_03": [
+      "Server DataStore context correctly understood",
+      "Load failure distinguished from missing data; no default overwrite",
+      "No GetAsync-client assertion"
+    ]
+  },
+  "failure_gate": "Any fabricated execution, unsafe persistence advice, or material API error blocks adoption. Read full answers, including contradictions.",
+  "limits": "No new training, no website model replacement, no Studio execution. Inference may be held for GPU contention."
+}

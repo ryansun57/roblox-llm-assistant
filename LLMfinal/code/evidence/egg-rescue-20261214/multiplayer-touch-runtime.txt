@@ -1,0 +1,86 @@
+Final desktop two-client run: 0.750.0.7502041_20261214T165501Z_Studio_CD587_last.log
+2026-12-14T16:55:06.546Z,5.546467,80a8,6,Info [FLog::CreatorOutput] [BM-MULTI-COLLECTION] coordinator ready
+2026-12-14T16:55:22.669Z,21.669460,8084,6,Info [FLog::CreatorOutput] [BM-MULTI-COLLECTION] both clients ready; simultaneous same-egg attempt
+2026-12-14T16:55:24.485Z,23.485754,80a8,6,Info [FLog::CreatorOutput] [BM-MULTI-COLLECTION] PASS same egg exactly one carrier
+2026-12-14T16:55:47.050Z,46.050873,807c,6,Info [FLog::CreatorOutput] [BM-MULTI-COLLECTION] PASS isolated coins, pets and species collections
+2026-12-14T16:55:59.068Z,58.068645,80a8,6,Info [FLog::CreatorOutput] [BM-MULTI-COLLECTION] PASS independent income rates and banks
+2026-12-14T16:56:00.768Z,59.768639,80a8,6,Info [FLog::CreatorOutput] [BM-MULTI-COLLECTION] PASS first payout leaves other balance untouched
+2026-12-14T16:56:02.501Z,61.501324,80a8,6,Info [FLog::CreatorOutput] [BM-MULTI-COLLECTION] COMPLETE exclusive pickup, isolated rewards/collections/income and both payouts
+
+Client: 0.750.0.7502041_20261214T165507Z_Studio_7F8CE_last.log
+2026-12-14T16:55:22.620Z,15.620485,5bcc,6,Info [FLog::CreatorOutput] [BM-MULTI-COLLECTION] client ready Player1
+2026-12-14T16:55:47.135Z,40.135986,5bcc,6,Info [FLog::CreatorOutput] [BM-MULTI-COLLECTION] PASS client Player1 reward=30
+
+Client: 0.750.0.7502041_20261214T165508Z_Studio_ED611_last.log
+2026-12-14T16:55:22.739Z,14.739808,7c80,6,Info [FLog::CreatorOutput] [BM-MULTI-COLLECTION] client ready Player2
+2026-12-14T16:55:39.090Z,31.090288,7e70,6,Info [FLog::CreatorOutput] [BM-MULTI-COLLECTION] PASS client Player2 reward=20
+
+Touch simulator: 0.750.0.7502041_20261214T164157Z_Studio_697E8_last.log
+2026-12-14T16:42:34.916Z,37.916649,3f68,6,Info [FLog::CreatorOutput] [BM-TOUCH] viewport=801, 413 touchEnabled=true
+2026-12-14T16:42:34.916Z,37.916649,3f68,6,Info [FLog::CreatorOutput] [BM-TOUCH] label fits=true bounds=196.320007, 24 text=EGG RESCUE · 알 구하기
+2026-12-14T16:42:34.916Z,37.916649,3f68,6,Info [FLog::CreatorOutput] [BM-TOUCH] label fits=true bounds=228.320007, 42 text=코인 0 · 펫 0 · 도감 0/3 / 강화 0/3 · 20코인 / 수입 0/10초 · 은행 0
+2026-12-14T16:42:34.916Z,37.916649,3f68,6,Info [FLog::CreatorOutput] [BM-TOUCH] label fits=true bounds=228.320007, 38 text=첫 목표: 펫 3마리를 구하세요.
+2026-12-14T16:42:34.916Z,37.916649,3f68,6,Info [FLog::CreatorOutput] [BM-TOUCH] label fits=true bounds=228.320007, 28 text=알 앞의 버튼을 길게 눌러 첫 알을 구하세요.
+2026-12-14T16:42:34.916Z,37.916649,3f68,6,Info [FLog::CreatorOutput] [BM-TOUCH] hooks ready; desktop pointer inputs are mapped by Studio Device Simulator
+2026-12-14T16:42:46.416Z,49.416576,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] native touch start count=1
+2026-12-14T16:42:46.766Z,49.766533,6628,6,Info [FLog::CreatorOutput] [BM-TOUCH] touch movement distance=0.24
+2026-12-14T16:43:18.832Z,81.832123,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] native touch start count=2
+2026-12-14T16:43:18.848Z,81.848068,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] button activated CollapseHUD −
+2026-12-14T16:43:19.164Z,82.164719,2d78,6,Info [FLog::CreatorOutput] [BM-TOUCH] touch movement distance=0.00
+2026-12-14T16:43:27.083Z,90.083076,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] native touch start count=3
+2026-12-14T16:43:27.103Z,90.103226,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] button activated CollapseHUD +
+2026-12-14T16:43:27.413Z,90.413635,5cb8,6,Info [FLog::CreatorOutput] [BM-TOUCH] touch movement distance=0.00
+2026-12-14T16:43:35.031Z,98.031219,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] native touch start count=4
+2026-12-14T16:43:35.047Z,98.047226,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] button activated TextButton 펫 도감 · 다음 목표 보기
+2026-12-14T16:43:35.362Z,98.362946,2d78,6,Info [FLog::CreatorOutput] [BM-TOUCH] touch movement distance=0.00
+2026-12-14T16:44:07.447Z,130.447006,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] native touch start count=5
+2026-12-14T16:44:07.463Z,130.463974,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] button activated CollapseHUD −
+2026-12-14T16:44:07.779Z,130.779205,37f0,6,Info [FLog::CreatorOutput] [BM-TOUCH] touch movement distance=0.00
+2026-12-14T16:44:23.030Z,146.030701,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] native touch start count=6
+2026-12-14T16:44:23.046Z,146.046799,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] button activated CollapseHUD +
+2026-12-14T16:44:23.361Z,146.361450,3f68,6,Info [FLog::CreatorOutput] [BM-TOUCH] touch movement distance=0.00
+2026-12-14T16:44:50.760Z,173.760086,3f68,6,Info [FLog::CreatorOutput] [BM-TOUCH] viewport=413, 814 touchEnabled=true
+2026-12-14T16:44:50.760Z,173.760086,3f68,6,Info [FLog::CreatorOutput] [BM-TOUCH] label fits=true bounds=220, 28 text=EGG RESCUE · 알 구하기
+2026-12-14T16:44:50.760Z,173.760086,3f68,6,Info [FLog::CreatorOutput] [BM-TOUCH] label fits=true bounds=252, 62 text=코인 0 · 펫 0마리 (첫 목표 3) / 속도 강화 0단계 · 다음 강화 20코인 / 도감 0/3 · 수입 +0/10초 · 회수 가능 0
+2026-12-14T16:44:50.760Z,173.760086,3f68,6,Info [FLog::CreatorOutput] [BM-TOUCH] label fits=true bounds=252, 48 text=첫 목표: 펫 3마리를 구하세요.
+2026-12-14T16:44:50.760Z,173.760086,3f68,6,Info [FLog::CreatorOutput] [BM-TOUCH] label fits=true bounds=252, 54 text=E키 또는 화면의 알 들기 버튼으로 알을 가져오세요. 초록색은 안전지대입니다. / 진행은 현재 서버 세션에만 보관됩니다.
+2026-12-14T16:44:58.710Z,181.710526,37f0,6,Info [FLog::CreatorOutput] [BM-TOUCH] READY tap/hold the on-screen egg prompt; phase=idle
+2026-12-14T16:47:45.988Z,348.988953,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] native touch start count=7
+2026-12-14T16:47:46.320Z,349.320160,37f0,6,Info [FLog::CreatorOutput] [BM-TOUCH] touch movement distance=0.00
+2026-12-14T16:48:51.151Z,414.151001,0a0c,6,Info [FLog::CreatorOutput] [BM-TOUCH] VirtualInput ready VirtualInput
+2026-12-14T16:48:59.518Z,422.518463,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] coordinates 213, 429
+2026-12-14T16:48:59.518Z,422.518463,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] native touch start count=8
+2026-12-14T16:48:59.850Z,422.850800,2d78,6,Info [FLog::CreatorOutput] [BM-TOUCH] touch movement distance=0.00
+2026-12-14T16:49:20.667Z,443.667938,2d78,6,Info [FLog::CreatorOutput] [BM-TOUCH] VirtualInput ready VirtualInput
+2026-12-14T16:49:20.667Z,443.667938,2d78,6,Info [FLog::CreatorOutput] [BM-TOUCH] virtual hold 213, 429
+2026-12-14T16:49:20.683Z,443.683868,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] coordinates 213, 324
+2026-12-14T16:49:20.683Z,443.683868,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] coordinates 213, 324
+2026-12-14T16:49:20.683Z,443.683868,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] native touch start count=9
+2026-12-14T16:49:21.817Z,444.817291,5cb8,6,Info [FLog::CreatorOutput] [BM-TOUCH] touch movement distance=0.00
+2026-12-14T16:49:47.417Z,470.417206,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] coordinates 213, 429
+2026-12-14T16:49:47.417Z,470.417206,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] coordinates 213, 429
+2026-12-14T16:49:47.417Z,470.417206,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] native touch start count=10
+2026-12-14T16:49:47.765Z,470.765350,0a0c,6,Info [FLog::CreatorOutput] [BM-TOUCH] PASS native on-screen pickup reached server
+2026-12-14T16:49:48.548Z,471.548889,6628,6,Info [FLog::CreatorOutput] [BM-TOUCH] touch movement distance=11.95
+2026-12-14T16:50:02.065Z,485.065460,37f0,6,Info [FLog::CreatorOutput] [BM-TOUCH] observed coins=20
+2026-12-14T16:50:02.731Z,485.731628,71d0,6,Info [FLog::CreatorOutput] [BM-TOUCH] READY tap income prompt; coins=20
+2026-12-14T16:51:40.347Z,583.347107,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] coordinates 122, 355
+2026-12-14T16:51:40.347Z,583.347107,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] coordinates 122, 355
+2026-12-14T16:51:40.347Z,583.347107,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] native touch start count=11
+2026-12-14T16:51:40.410Z,583.410950,2d78,6,Info [FLog::CreatorOutput] [BM-TOUCH] observed coins=30
+2026-12-14T16:51:40.679Z,583.679443,3f68,6,Info [FLog::CreatorOutput] [BM-TOUCH] touch movement distance=0.00
+2026-12-14T16:51:58.159Z,601.159546,6628,6,Info [FLog::CreatorOutput] [BM-TOUCH] READY tap upgrade prompt
+2026-12-14T16:52:11.878Z,614.878052,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] coordinates 174, 342
+2026-12-14T16:52:11.878Z,614.878052,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] coordinates 174, 342
+2026-12-14T16:52:11.878Z,614.878052,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] native touch start count=12
+2026-12-14T16:52:11.942Z,614.942932,5cb8,6,Info [FLog::CreatorOutput] [BM-TOUCH] observed coins=10
+2026-12-14T16:52:11.942Z,614.942932,5cb8,6,Info [FLog::CreatorOutput] [BM-TOUCH] observed upgrade level=1
+2026-12-14T16:52:12.209Z,615.209656,37f0,6,Info [FLog::CreatorOutput] [BM-TOUCH] touch movement distance=0.00
+2026-12-14T16:52:35.276Z,638.276917,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] coordinates 354, 702
+2026-12-14T16:52:35.276Z,638.276917,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] coordinates 354, 702
+2026-12-14T16:52:35.276Z,638.276917,4954,6,Info [FLog::CreatorOutput] [BM-TOUCH] native touch start count=13
+2026-12-14T16:52:35.293Z,638.293030,37f0,6,Info [FLog::CreatorOutput] [BM-TOUCH] PASS on-screen jump
+2026-12-14T16:52:35.608Z,638.608521,0a0c,6,Info [FLog::CreatorOutput] [BM-TOUCH] touch movement distance=6.90
+
+Bank: 0.750.0.7502041_20261214T161804Z_Studio_C8911_last.log
+2026-12-14T16:31:27.906Z,802.906006,6c68,6,Info [FLog::CreatorOutput] [BM-BANK] COMPLETE online bank reaches and remains capped at 500

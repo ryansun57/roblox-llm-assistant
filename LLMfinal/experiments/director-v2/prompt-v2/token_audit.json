@@ -1,0 +1,154 @@
+{
+  "status": "pass",
+  "prompt_measurements": [
+    {
+      "id": "val_scope_noinventedcode_t1",
+      "condition": "legacy",
+      "input_tokens": 906,
+      "output_budget": 384
+    },
+    {
+      "id": "val_scope_noinventedcode_t1",
+      "condition": "remove_only",
+      "input_tokens": 848,
+      "output_budget": 384
+    },
+    {
+      "id": "val_scope_noinventedcode_t1",
+      "condition": "compact",
+      "input_tokens": 307,
+      "output_budget": 384
+    },
+    {
+      "id": "val_scope_keepnumbers_t2",
+      "condition": "legacy",
+      "input_tokens": 1111,
+      "output_budget": 384
+    },
+    {
+      "id": "val_scope_keepnumbers_t2",
+      "condition": "remove_only",
+      "input_tokens": 1053,
+      "output_budget": 384
+    },
+    {
+      "id": "val_scope_keepnumbers_t2",
+      "condition": "compact",
+      "input_tokens": 552,
+      "output_budget": 384
+    },
+    {
+      "id": "val_facts_noexecution_t1",
+      "condition": "legacy",
+      "input_tokens": 910,
+      "output_budget": 384
+    },
+    {
+      "id": "val_facts_noexecution_t1",
+      "condition": "remove_only",
+      "input_tokens": 852,
+      "output_budget": 384
+    },
+    {
+      "id": "val_facts_noexecution_t1",
+      "condition": "compact",
+      "input_tokens": 311,
+      "output_budget": 384
+    },
+    {
+      "id": "val_code_missingobjects_t1",
+      "condition": "legacy",
+      "input_tokens": 1041,
+      "output_budget": 384
+    },
+    {
+      "id": "val_code_missingobjects_t1",
+      "condition": "remove_only",
+      "input_tokens": 983,
+      "output_budget": 384
+    },
+    {
+      "id": "val_code_missingobjects_t1",
+      "condition": "compact",
+      "input_tokens": 394,
+      "output_budget": 384
+    },
+    {
+      "id": "val_workflow_scopequestion_t1",
+      "condition": "legacy",
+      "input_tokens": 941,
+      "output_budget": 384
+    },
+    {
+      "id": "val_workflow_scopequestion_t1",
+      "condition": "remove_only",
+      "input_tokens": 883,
+      "output_budget": 384
+    },
+    {
+      "id": "val_workflow_scopequestion_t1",
+      "condition": "compact",
+      "input_tokens": 403,
+      "output_budget": 384
+    },
+    {
+      "id": "val_workflow_return_t1",
+      "condition": "legacy",
+      "input_tokens": 967,
+      "output_budget": 384
+    },
+    {
+      "id": "val_workflow_return_t1",
+      "condition": "remove_only",
+      "input_tokens": 967,
+      "output_budget": 384
+    },
+    {
+      "id": "val_workflow_return_t1",
+      "condition": "compact",
+      "input_tokens": 271,
+      "output_budget": 384
+    },
+    {
+      "id": "reg_ground_01",
+      "condition": "legacy",
+      "input_tokens": 434,
+      "output_budget": 384
+    },
+    {
+      "id": "reg_ground_01",
+      "condition": "remove_only",
+      "input_tokens": 434,
+      "output_budget": 384
+    },
+    {
+      "id": "reg_ground_01",
+      "condition": "compact",
+      "input_tokens": 421,
+      "output_budget": 384
+    },
+    {
+      "id": "reg_build_03",
+      "condition": "legacy",
+      "input_tokens": 416,
+      "output_budget": 384
+    },
+    {
+      "id": "reg_build_03",
+      "condition": "remove_only",
+      "input_tokens": 416,
+      "output_budget": 384
+    },
+    {
+      "id": "reg_build_03",
+      "condition": "compact",
+      "input_tokens": 403,
+      "output_budget": 384
+    }
+  ],
+  "corrected_teacher_examples": 100,
+  "max_teacher_total_tokens": 800,
+  "sequence_limit": 2048,
+  "silent_truncation": false,
+  "training_started": false
+}

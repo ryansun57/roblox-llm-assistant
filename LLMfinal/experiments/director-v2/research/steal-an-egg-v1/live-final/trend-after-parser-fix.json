@@ -1,0 +1,14 @@
+{
+  "http_status": 502,
+  "error": "분석 초안이 형식·중복·수익화 조건 검사를 통과하지 못했습니다. 잘못된 초안을 표시하지 않았습니다.",
+  "quality_faults": [
+    "심층 분석 항목이 누락됐습니다.",
+    "심층 분석 항목이 누락됐습니다."
+  ],
+  "usage": {
+    "prompt_tokens": 1922,
+    "completion_tokens": 1356,
+    "total_tokens": 3278
+  },
+  "mode": "type_analysis"
+}

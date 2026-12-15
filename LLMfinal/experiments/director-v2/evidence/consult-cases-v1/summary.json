@@ -1,0 +1,181 @@
+[
+  {
+    "case": "initial_loss",
+    "status": 200,
+    "model_called": true,
+    "quality_retry": false,
+    "usage": {
+      "prompt_tokens": 869,
+      "completion_tokens": 465,
+      "total_tokens": 1334
+    },
+    "state": {
+      "version": "focused-consult-v1",
+      "topic": "first_loss",
+      "profile": {
+        "team": "solo",
+        "weeks": 1,
+        "style": "competitive",
+        "loss": "carried",
+        "monetization": "off"
+      },
+      "timebox": "selected_weeks"
+    },
+    "changes": []
+  },
+  {
+    "case": "lose_pet",
+    "status": 200,
+    "model_called": true,
+    "quality_retry": false,
+    "usage": {
+      "prompt_tokens": 896,
+      "completion_tokens": 468,
+      "total_tokens": 1364
+    },
+    "state": {
+      "version": "focused-consult-v1",
+      "topic": "first_loss",
+      "profile": {
+        "team": "solo",
+        "weeks": 1,
+        "style": "competitive",
+        "loss": "established",
+        "monetization": "off"
+      },
+      "timebox": "selected_weeks"
+    },
+    "changes": [
+      "운반 중 알만 손실 → 성장 자산까지 손실"
+    ]
+  },
+  {
+    "case": "one_day",
+    "status": 200,
+    "model_called": true,
+    "quality_retry": false,
+    "usage": {
+      "prompt_tokens": 1001,
+      "completion_tokens": 563,
+      "total_tokens": 1564
+    },
+    "state": {
+      "version": "focused-consult-v1",
+      "topic": "first_loss",
+      "profile": {
+        "team": "solo",
+        "weeks": 1,
+        "style": "competitive",
+        "loss": "established",
+        "monetization": "off"
+      },
+      "timebox": "one_day"
+    },
+    "changes": [
+      "집중 상담 목표: 하루"
+    ]
+  },
+  {
+    "case": "hatch",
+    "status": 200,
+    "model_called": true,
+    "quality_retry": false,
+    "usage": {
+      "prompt_tokens": 805,
+      "completion_tokens": 529,
+      "total_tokens": 1334
+    },
+    "state": {
+      "version": "focused-consult-v1",
+      "topic": "hatch_wait",
+      "profile": {
+        "team": "solo",
+        "weeks": 1,
+        "style": "competitive",
+        "loss": "established",
+        "monetization": "off"
+      },
+      "timebox": "one_day"
+    },
+    "changes": [
+      "분석 주제 변경: 첫 손실·재도전 → 부화 대기"
+    ]
+  },
+  {
+    "case": "two_weeks",
+    "status": 200,
+    "model_called": true,
+    "quality_retry": true,
+    "usage": {
+      "prompt_tokens": 1469,
+      "completion_tokens": 736,
+      "total_tokens": 2205
+    },
+    "state": {
+      "version": "focused-consult-v1",
+      "topic": "hatch_wait",
+      "profile": {
+        "team": "solo",
+        "weeks": 2,
+        "style": "competitive",
+        "loss": "established",
+        "monetization": "off"
+      },
+      "timebox": "selected_weeks"
+    },
+    "changes": [
+      "1주 → 2주",
+      "집중 상담 목표: 2주"
+    ]
+  },
+  {
+    "case": "gap",
+    "status": 200,
+    "model_called": true,
+    "quality_retry": false,
+    "usage": {
+      "prompt_tokens": 709,
+      "completion_tokens": 451,
+      "total_tokens": 1160
+    },
+    "state": {
+      "version": "focused-consult-v1",
+      "topic": "growth_gap",
+      "profile": {
+        "team": "solo",
+        "weeks": 2,
+        "style": "competitive",
+        "loss": "established",
+        "monetization": "off"
+      },
+      "timebox": "selected_weeks"
+    },
+    "changes": [
+      "분석 주제 변경: 부화 대기 → 성장 격차"
+    ]
+  },
+  {
+    "case": "unknown",
+    "status": 200,
+    "model_called": false,
+    "quality_retry": null,
+    "usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "state": {
+      "version": "focused-consult-v1",
+      "topic": "growth_gap",
+      "profile": {
+        "team": "solo",
+        "weeks": 2,
+        "style": "competitive",
+        "loss": "established",
+        "monetization": "off"
+      },
+      "timebox": "selected_weeks"
+    },
+    "changes": null
+  }
+]

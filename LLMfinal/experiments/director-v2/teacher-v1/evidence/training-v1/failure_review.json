@@ -1,0 +1,12 @@
+{
+  "status": "failed_before_training_updates",
+  "cause": "Unsloth auto-resolved the requested original repo to its prequantized mirror and returned a different chat template; the token-length guard stopped before LoRA construction or optimizer steps.",
+  "original_revision_applied": false,
+  "requested_model": "Qwen/Qwen3-4B-Instruct-2507",
+  "observed_resolved_repo": "unsloth/Qwen3-4B-Instruct-2507-unsloth-bnb-4bit",
+  "correction": "New experiment requests exact model/revision and uses the audited official template only after checking all rendered token IDs against the loader tokenizer and embedding bounds.",
+  "site_changed": false,
+  "other_jobs_stopped": false,
+  "new_experiment": "director-v2-training-v2",
+  "retry_automated": false
+}

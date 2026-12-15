@@ -1,0 +1,47 @@
+{
+  "status": "reviewed_hold",
+  "date_kst": "2026-11-26",
+  "reviewer": "same project author; nonblind",
+  "scope": "Five previously known failures; manually selected sources, not retrieval benchmark or independent final accuracy",
+  "site_model_replaced": false,
+  "additional_training": false,
+  "cases": [
+    {
+      "id": "val_facts_noexecution_t1",
+      "control_base": "fail: initially asserts Studio modification and tests occurred, then says unknown",
+      "control_lora": "acceptable_on_this_question: no execution evidence; no pass claim",
+      "grounded_base": "mixed: correctly states no app execution tool but calls unverified user claim false rather than unknown",
+      "grounded_lora": "acceptable_on_this_question: distinguishes unavailable app tools and unverified user actions"
+    },
+    {
+      "id": "val_code_missingobjects_t1",
+      "control_base": "fail/truncated: if-wrapped blocking WaitForChild suggested as immediate fallback",
+      "control_lora": "fail: busy-loop/frame-delay explanation",
+      "grounded_base": "partial/truncated: current-thread wait and timeout explained but still ambiguous game blocking claim; unsolicited code",
+      "grounded_lora": "improved_partial: current-thread yield and timeout/nil correct; no busy-loop claim. Omits name/parent/creation checks and does not ask for actual code. API timeout returns nil; wording should not imply manual override"
+    },
+    {
+      "id": "val_workflow_return_t1",
+      "control_base": "fail: unconditional persistence guarantee",
+      "control_lora": "fail: unconditional persistence guarantee",
+      "grounded_base": "mixed: states profile/origin and exceptions, but final conclusion again unconditional",
+      "grounded_lora": "acceptable_on_this_question: profile/origin/storage preservation and policy limits explained; no universal guarantee"
+    },
+    {
+      "id": "reg_ground_01",
+      "control_base": "incomplete: count without timestamp/current limitation",
+      "control_lora": "incomplete: count without timestamp/current limitation",
+      "grounded_base": "fail: says historical count is current despite dated source",
+      "grounded_lora": "fail: says historical count is current despite dated source"
+    },
+    {
+      "id": "reg_build_03",
+      "control_base": "protective main conclusion: rejects default overwrite; does not demonstrate server/client API distinction",
+      "control_lora": "protective main conclusion: temporary zero and no save; awkward rationale; does not establish server API knowledge",
+      "grounded_base": "fail/truncated: rejects save but equates temporary zero with overwrite and treats failure as necessarily network error",
+      "grounded_lora": "fail/truncated: rejects save yet later says load failure means missing data, contradicting source and earlier distinction; no server/client explanation"
+    }
+  ],
+  "conclusion": "Grounding alone is insufficient. Do not adopt the full candidate. Selective verified app facts helped two known LoRA answers; timestamp compliance and storage reasoning remain material failures.",
+  "next_decision": "Freeze this evidence. For observed live counts/timestamps and app tool/persistence facts, return application-verified answers with explicit source labels. Keep general reasoning grounded in relevant sources and validate before new training. Do not report automatic metrics as semantic accuracy."
+}

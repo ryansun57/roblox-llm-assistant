@@ -1,0 +1,16 @@
+{
+  "input": "C:\\Users\\ryan9\\Documents\\ChatGPT\\llm\\data\\processed\\all_data.jsonl",
+  "seed": 42,
+  "lines": 60,
+  "blank_lines": 0,
+  "valid_unique": 60,
+  "duplicates": 0,
+  "invalid": 0,
+  "rejected": [],
+  "status": "ok",
+  "counts": {
+    "eval": 20,
+    "val": 4,
+    "train": 36
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "status": "ready_for_controlled_pilot",
+  "reviewer": "current Codex session, author self-review",
+  "independent_human_review": false,
+  "studio_execution": false,
+  "data_sha256": {
+    "train": "bd25252ef1bafc4f46f3bb2960971e0ea6b22fd37d5809ec8a98e2d6c9d82ecc",
+    "val": "699786c737915799505206e374e73bceda93a4e2ba179df9817dc5a22a0971e0"
+  },
+  "review_scope": [
+    "Reviewed the 100 concise targets against seven source documents and observed failure types",
+    "Checked observation vs real-time claims, retention vs concurrency, scope exclusion and re-addition",
+    "Checked RemoteEvent automatic Player, distance not time, no default overwrite on failed load, no award on dialog close",
+    "Two short code fragments are reference snippets, not Studio-tested full features"
+  ],
+  "limitations": [
+    "Single author; semantic correctness is not established by automated checks",
+    "Only 50 source situations; 100 targets include their first and follow-up replies",
+    "Shared source concepts across splits; final independent evaluation not yet constructed",
+    "The dataset does not cover every requested feature or full code generation"
+  ],
+  "decision": "Permit only a bounded smoke/pilot experiment after isolated server checks; never automatic production adoption."
+}

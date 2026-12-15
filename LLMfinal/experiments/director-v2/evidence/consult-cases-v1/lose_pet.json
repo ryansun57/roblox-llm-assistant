@@ -1,0 +1,225 @@
+{
+  "request": {
+    "mode": "type_analysis",
+    "analysis_type": "steal_egg_deep",
+    "analysis_task": "consult",
+    "question": "기본 펫도 잃게 하고 싶어",
+    "design_profile": {
+      "team": "solo",
+      "weeks": 1,
+      "style": "competitive",
+      "loss": "carried",
+      "monetization": "off"
+    },
+    "case_state": {
+      "version": "focused-consult-v1",
+      "topic": "first_loss",
+      "profile": {
+        "team": "solo",
+        "weeks": 1,
+        "style": "competitive",
+        "loss": "carried",
+        "monetization": "off"
+      },
+      "timebox": "selected_weeks"
+    }
+  },
+  "status": 200,
+  "response": {
+    "answer": "## 기존 설계에서 바뀌는 점\n\n- 운반 중 알만 손실 → 성장 자산까지 손실\n\n### 수정한 추천과 대가\n\n성장 자산 손실의 긴장을 유지하려는 조건에서는 C안으로 첫 학습만 분리하는 안을 권한다. A안은 기본 펫 손실 예외를 새로 정해야 하고 B안은 이미 잃은 성장 가치를 복원하지 못한다. 별도 연습 회차·경계 비용을 감수하는 선택이다.\n\n### 새로 확인할 악용·실패\n\n연습 보호를 유지한 채 일반 희귀 알을 운반하거나 연습 보상을 반복 수령하면 성장·약탈 경쟁을 우회한다. 서버에서 연습 보상 ID·계정 졸업 상태·경로 경계를 구분하고 공개 경쟁 대상은 보호 구간으로 들이지 않는다.\n\n### 유지할 관찰과 판단\n\n첫 손실을 관찰한 사람 전체를 분모로 같은 세션 재획득 시도를 기록하고 퇴장도 남긴다. 재도전하지 않는 이유가 재원 소실인지 경로·조작인지 관찰한다. 성공까지 시간·미완료·중복 지급을 나눠 보고 즉시 D1 개선이라고 결론내리지 않는다.\n\n### 이 안을 다시 바꿀 때\n\n연습에서는 성공하지만 공개 경쟁 진입 직후 다시 퇴장한다면 연습을 더 길게 늘리기보다 실제 경쟁 격차를 확인한다. 성장 자산 손실로 회복이 막히는 관찰이 남으면 기본 펫 예외인 A안을 사용자와 비교한다.\n\n**유지한 조건**: 혼자 개발 / 1주 목표 / 경쟁 중심 / 성장 자산까지 손실 / 첫 버전 결제 제외\n\n작성한 사례·조건 해석 규칙을 Qwen이 정리한 제안이다. 임의의 질문을 완벽히 이해하거나 실제 게임·Studio를 실행한 결과는 아니다.",
+    "source": "type_analysis_llm",
+    "mode": "type_analysis",
+    "intent": "first_loss",
+    "generation_method": "model_edits_retrieved_design_case",
+    "new_lora_training": false,
+    "design_profile": {
+      "team": "solo",
+      "weeks": 1,
+      "style": "competitive",
+      "loss": "established",
+      "monetization": "off"
+    },
+    "decision_plan": {
+      "version": "egg-conditional-v1",
+      "profile": {
+        "team": "solo",
+        "weeks": 1,
+        "style": "competitive",
+        "loss": "established",
+        "monetization": "off"
+      },
+      "summary": "혼자 개발 / 1주 목표 / 경쟁 중심 / 성장 자산까지 손실 / 첫 버전 결제 제외",
+      "recommendation": "성장 자산 손실을 포함하되 손실 상한과 회복 경로를 먼저 정하는 경쟁 시제품",
+      "reason": "사용자가 선택한 높은 손실을 유지하려면 소유권 이전과 실패 후 회복을 같은 기능으로 설계해야 한다.",
+      "tradeoff": "기지 방어의 긴장은 커지지만 반복 패배가 다음 성장 기회까지 막을 수 있다.",
+      "alternative": "기간 안에 회복·동시 요청 시험을 못 하면 운반 중 알 손실로 줄이는 변경안을 권한다. 선택을 자동 변경한 것은 아니다.",
+      "included": [
+        "알 하나 획득·귀환",
+        "짧은 부화와 펫 하나의 수입",
+        "강화 한 번과 다음 목표",
+        "성장 자산 한 종류의 손실",
+        "손실 상한·회복 경로·소유권 이전 검증"
+      ],
+      "excluded": [
+        "거래",
+        "여러 지역·이벤트 상점",
+        "자동 매칭",
+        "실제 결제·상점·영수증 처리"
+      ],
+      "capacity": "혼자 짧게 제작하므로 맵·알·펫은 각각 하나, 동시 개발보다 순서대로 검증하는 범위를 권한다.",
+      "payment_decision": "이번 버전에는 결제를 구현하지 않는다. BM 분석은 원작 이해와 향후 설계 기록으로만 남긴다.",
+      "risks": [
+        "짧은 1인 개발과 성장 자산 손실은 구현 부담이 크다. 회복·동시 요청 검증이 불가능하면 손실 범위 축소를 결정해야 한다."
+      ],
+      "roadmap": [
+        {
+          "phase": "먼저",
+          "work": "알 하나 획득·귀환 → 짧은 부화와 펫 하나의 수입 → 강화 한 번과 다음 목표"
+        },
+        {
+          "phase": "그다음",
+          "work": "성장 자산 한 종류의 손실 / 손실 상한·회복 경로·소유권 이전 검증"
+        },
+        {
+          "phase": "마지막",
+          "work": "이번 버전에는 결제를 구현하지 않는다. BM 분석은 원작 이해와 향후 설계 기록으로만 남긴다. 성공·실패 경로를 시험하고 결과를 기록한다."
+        }
+      ],
+      "next_task": "알 하나를 가져와 부화하고 첫 수입을 얻는 흐름을 정의한다. 성공과 운반 실패 때의 소유 상태를 나란히 적는다.",
+      "acceptance": [
+        "성장 자산을 잃은 사람에게 재시도 경로가 남는가",
+        "동시 요청·퇴장에도 소유권이 복제되지 않는가",
+        "첫 강화 전후의 차이를 관찰할 수 있는가"
+      ],
+      "schedule_note": "1주는 사용자가 정한 목표 기간이다. 완료 가능성을 보장한 일정은 아니다.",
+      "origin": "application_decision_rules_not_model_inference",
+      "plan_id": "6a098a4abfcdb11e"
+    },
+    "case_state": {
+      "version": "focused-consult-v1",
+      "topic": "first_loss",
+      "profile": {
+        "team": "solo",
+        "weeks": 1,
+        "style": "competitive",
+        "loss": "established",
+        "monetization": "off"
+      },
+      "timebox": "selected_weeks"
+    },
+    "case_changes": [
+      "운반 중 알만 손실 → 성장 자산까지 손실"
+    ],
+    "design_artifact": {
+      "plan": {
+        "version": "egg-conditional-v1",
+        "profile": {
+          "team": "solo",
+          "weeks": 1,
+          "style": "competitive",
+          "loss": "established",
+          "monetization": "off"
+        },
+        "summary": "혼자 개발 / 1주 목표 / 경쟁 중심 / 성장 자산까지 손실 / 첫 버전 결제 제외",
+        "recommendation": "성장 자산 손실을 포함하되 손실 상한과 회복 경로를 먼저 정하는 경쟁 시제품",
+        "reason": "사용자가 선택한 높은 손실을 유지하려면 소유권 이전과 실패 후 회복을 같은 기능으로 설계해야 한다.",
+        "tradeoff": "기지 방어의 긴장은 커지지만 반복 패배가 다음 성장 기회까지 막을 수 있다.",
+        "alternative": "기간 안에 회복·동시 요청 시험을 못 하면 운반 중 알 손실로 줄이는 변경안을 권한다. 선택을 자동 변경한 것은 아니다.",
+        "included": [
+          "알 하나 획득·귀환",
+          "짧은 부화와 펫 하나의 수입",
+          "강화 한 번과 다음 목표",
+          "성장 자산 한 종류의 손실",
+          "손실 상한·회복 경로·소유권 이전 검증"
+        ],
+        "excluded": [
+          "거래",
+          "여러 지역·이벤트 상점",
+          "자동 매칭",
+          "실제 결제·상점·영수증 처리"
+        ],
+        "capacity": "혼자 짧게 제작하므로 맵·알·펫은 각각 하나, 동시 개발보다 순서대로 검증하는 범위를 권한다.",
+        "payment_decision": "이번 버전에는 결제를 구현하지 않는다. BM 분석은 원작 이해와 향후 설계 기록으로만 남긴다.",
+        "risks": [
+          "짧은 1인 개발과 성장 자산 손실은 구현 부담이 크다. 회복·동시 요청 검증이 불가능하면 손실 범위 축소를 결정해야 한다."
+        ],
+        "roadmap": [
+          {
+            "phase": "먼저",
+            "work": "알 하나 획득·귀환 → 짧은 부화와 펫 하나의 수입 → 강화 한 번과 다음 목표"
+          },
+          {
+            "phase": "그다음",
+            "work": "성장 자산 한 종류의 손실 / 손실 상한·회복 경로·소유권 이전 검증"
+          },
+          {
+            "phase": "마지막",
+            "work": "이번 버전에는 결제를 구현하지 않는다. BM 분석은 원작 이해와 향후 설계 기록으로만 남긴다. 성공·실패 경로를 시험하고 결과를 기록한다."
+          }
+        ],
+        "next_task": "알 하나를 가져와 부화하고 첫 수입을 얻는 흐름을 정의한다. 성공과 운반 실패 때의 소유 상태를 나란히 적는다.",
+        "acceptance": [
+          "성장 자산을 잃은 사람에게 재시도 경로가 남는가",
+          "동시 요청·퇴장에도 소유권이 복제되지 않는가",
+          "첫 강화 전후의 차이를 관찰할 수 있는가"
+        ],
+        "schedule_note": "1주는 사용자가 정한 목표 기간이다. 완료 가능성을 보장한 일정은 아니다.",
+        "origin": "application_decision_rules_not_model_inference",
+        "plan_id": "6a098a4abfcdb11e"
+      },
+      "task": "first_loss",
+      "analysis_sections": {
+        "choice_id": "practice",
+        "diagnosis": "첫 알 손실이 부화·첫 수입보다 앞서면 다음 시도의 재원과 목표를 이해하기 전에 진행이 끊길 수 있다. 이는 우리 설계 가설이다. 실제 원작 이탈 원인으로 단정하지 않고 조작 실패·대기·접속 종료라는 다른 설명을 나눠 확인한다.",
+        "choice_reason": "성장 자산 손실의 긴장을 유지하려는 조건에서는 C안으로 첫 학습만 분리하는 안을 권한다. A안은 기본 펫 손실 예외를 새로 정해야 하고 B안은 이미 잃은 성장 가치를 복원하지 못한다. 별도 연습 회차·경계 비용을 감수하는 선택이다.",
+        "abuse_response": "연습 보호를 유지한 채 일반 희귀 알을 운반하거나 연습 보상을 반복 수령하면 성장·약탈 경쟁을 우회한다. 서버에서 연습 보상 ID·계정 졸업 상태·경로 경계를 구분하고 공개 경쟁 대상은 보호 구간으로 들이지 않는다.",
+        "test_decision": "첫 손실을 관찰한 사람 전체를 분모로 같은 세션 재획득 시도를 기록하고 퇴장도 남긴다. 재도전하지 않는 이유가 재원 소실인지 경로·조작인지 관찰한다. 성공까지 시간·미완료·중복 지급을 나눠 보고 즉시 D1 개선이라고 결론내리지 않는다.",
+        "revise_when": "연습에서는 성공하지만 공개 경쟁 진입 직후 다시 퇴장한다면 연습을 더 길게 늘리기보다 실제 경쟁 격차를 확인한다. 성장 자산 손실로 회복이 막히는 관찰이 남으면 기본 펫 예외인 A안을 사용자와 비교한다."
+      },
+      "analysis_origin": "qwen_generated_from_conditioned_research_notes",
+      "studio_execution": "not_performed"
+    },
+    "guide_id": "base",
+    "reference_place_ids": [
+      107778070777162
+    ],
+    "sources": [
+      {
+        "title": "Steal An Egg · 제작자 공개 설명",
+        "url": "https://www.roblox.com/games/107778070777162/Steal-An-Egg"
+      },
+      {
+        "title": "서버 입력·권한 검증",
+        "url": "https://create.roblox.com/docs/scripting/security/client-server-boundary"
+      },
+      {
+        "title": "진행 단계 분석",
+        "url": "https://create.roblox.com/docs/production/analytics/funnel-events"
+      },
+      {
+        "title": "복귀율 정의",
+        "url": "https://create.roblox.com/docs/production/analytics/retention"
+      },
+      {
+        "title": "서버 데이터 저장",
+        "url": "https://create.roblox.com/docs/cloud-services/data-stores"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 896,
+      "completion_tokens": 468,
+      "total_tokens": 1364
+    },
+    "model_called": true,
+    "quality_retry": false,
+    "seconds": 3.5,
+    "finish_reason": "stop",
+    "checks": {
+      "studio_execution": "not_performed",
+      "analysis_validity": "authored_hypotheses_not_measured",
+      "semantic_correctness": "requires_review",
+      "review_flags": []
+    },
+    "generated_utc": "2026-11-26T02:30:53.654630+00:00"
+  }
+}

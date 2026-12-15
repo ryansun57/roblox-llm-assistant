@@ -1,0 +1,63 @@
+{
+  "status": "trained_pending_answer_evaluation",
+  "model_requested": "Qwen/Qwen3-4B-Instruct-2507",
+  "tokenizer_contract": {
+    "official_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "exact_model_requested": true,
+    "all_training_token_ids_checked": true,
+    "canonical_official_template": true
+  },
+  "data_sha256": {
+    "train": "bd25252ef1bafc4f46f3bb2960971e0ea6b22fd37d5809ec8a98e2d6c9d82ecc",
+    "val": "699786c737915799505206e374e73bceda93a4e2ba179df9817dc5a22a0971e0"
+  },
+  "counts": {
+    "train": 80,
+    "validation": 20
+  },
+  "epochs": 1,
+  "optimizer_step_logs": 10,
+  "smoke_metrics": {
+    "losses": [
+      3.2090044021606445,
+      3.531270980834961
+    ],
+    "grad_norms": [
+      2.530233144760132,
+      2.624502658843994
+    ],
+    "peak_reserved_mib": 3124,
+    "probe_answer": "안녕하세요!"
+  },
+  "pilot_peak_reserved_mib": 3102,
+  "pilot_peak_allocated_mib": 3008,
+  "training_metrics": {
+    "train_runtime": 58.3709,
+    "train_samples_per_second": 1.371,
+    "train_steps_per_second": 0.171,
+    "total_flos": 1979249045250048.0,
+    "train_loss": 2.9251512050628663,
+    "epoch": 1.0,
+    "step": 10
+  },
+  "validation_metrics": [
+    {
+      "eval_loss": 2.5051321983337402,
+      "eval_runtime": 4.5382,
+      "eval_samples_per_second": 4.407,
+      "eval_steps_per_second": 4.407,
+      "epoch": 1.0,
+      "step": 10
+    }
+  ],
+  "answer_accuracy": null,
+  "studio_execution": "not_performed",
+  "adapter_applied": false,
+  "first_attempt": "Stopped before optimizer updates because Unsloth auto-resolved the base repo and changed tokenizer formatting. Preserved as training-v1.",
+  "limitations": [
+    "Single small authored dataset",
+    "Validation loss is not answer accuracy",
+    "Need same-model untrained/adapter answer comparison and held-out review",
+    "No claim that all earlier errors are fixed"
+  ]
+}

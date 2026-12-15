@@ -1,0 +1,60 @@
+{
+  "http_status": 200,
+  "answer": "## 협동 생존 · 트렌드·초기 몰입\n\n### 몰입 가설\n\n**행동과 동기 1**: 내가 넣은 재료로 공동 거점이 바뀌는 모습을 보여주면 작은 기여도 팀 생존에 연결된다는 느낌을 준다.\n\n**행동과 동기 2**: 준비·수집·방어 역할을 나누면 같은 위기를 서로의 행동으로 넘기는 협동 경험을 만들 수 있다.\n\n### 첫 5분 설계 제안\n\n**0~1분**: 공동 목표와 첫 재료 수집. 행동 직후 결과를 화면으로 확인하게 한다.\n\n**1~3분**: 재료 기여와 거점 변화. 행동 직후 결과를 화면으로 확인하게 한다.\n\n**3~5분**: 짧은 위험 구간과 생존 결과. 행동 직후 결과를 화면으로 확인하게 한다.\n\n### 검증 계획\n\n**관찰 1**: 첫 목표를 안내한 시점부터 첫 성공까지 시간을 기록하고 어느 행동에서 멈췄는지 관찰한다. 이 값만으로 다음 날 유지율을 입증하지 않는다.\n\n**관찰 2**: 첫 목표를 시작한 사람 중 완료한 사람과 중간에 나간 구간을 기록한다. 안내를 바꾼 뒤 같은 조건에서 비교하며 흥행 원인으로 단정하지 않는다.\n\n이 내용은 참고 유형을 바탕으로 한 설계 제안입니다. 실제 흥행 원인·유지율·매출은 검증하지 않았습니다.",
+  "source": "type_analysis_llm",
+  "mode": "type_analysis",
+  "intent": "trend",
+  "guide_id": "survival",
+  "reference_place_ids": [
+    79546208627805,
+    70411440483149,
+    116495829188952,
+    6516141723,
+    2768379856
+  ],
+  "sources": [
+    {
+      "title": "99 Nights in the Forest 🔦",
+      "url": "https://www.roblox.com/games/79546208627805",
+      "kind": "game"
+    },
+    {
+      "title": "100 Days at Sea ",
+      "url": "https://www.roblox.com/games/70411440483149",
+      "kind": "game"
+    },
+    {
+      "title": "Dead Rails ",
+      "url": "https://www.roblox.com/games/116495829188952",
+      "kind": "game"
+    },
+    {
+      "title": "DOORS 👁️",
+      "url": "https://www.roblox.com/games/6516141723",
+      "kind": "game"
+    },
+    {
+      "title": "3008 [2.75]",
+      "url": "https://www.roblox.com/games/2768379856",
+      "kind": "game"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 656,
+    "completion_tokens": 303,
+    "total_tokens": 959
+  },
+  "model_called": true,
+  "quality_retry": false,
+  "seconds": 2.3,
+  "finish_reason": "stop",
+  "checks": {
+    "studio_execution": "not_performed",
+    "analysis_validity": "authored_hypotheses_not_measured",
+    "semantic_correctness": "requires_review",
+    "review_flags": []
+  },
+  "generated_utc": "2026-11-26T00:13:38.143502+00:00",
+  "case_id": "survival-trend",
+  "elapsed_seconds": 2.37
+}

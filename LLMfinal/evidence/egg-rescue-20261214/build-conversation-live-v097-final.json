@@ -1,0 +1,181 @@
+{
+  "scope": "four revised development cases routed to authored clarification/rules; one new live model error question; not a model accuracy score",
+  "results": [
+    {
+      "request": {
+        "id": "ambiguous_death",
+        "stage": 4,
+        "question": "죽고 나니까 알이 없어졌어"
+      },
+      "status": 200,
+      "response": {
+        "answer": "알이 없어진 시점을 먼저 확인할게요. 알을 들고 돌아오는 중이었나요, 안전지대에서 부화 중이었나요, 이미 부화한 펫이 사라진 건가요? 상황에 따라 정상 동작과 오류 확인 방법이 달라집니다.",
+        "source": "case_clarification",
+        "intent": "build",
+        "stage": 4,
+        "model_called": false,
+        "seconds": 0,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        },
+        "checks": {
+          "studio_execution": "not_verified",
+          "truncated": false,
+          "review_flags": []
+        },
+        "sources": []
+      }
+    },
+    {
+      "request": {
+        "id": "hatch_followup",
+        "stage": 4,
+        "question": "부화 중이었어",
+        "history": [
+          {
+            "role": "user",
+            "content": "죽고 나니까 알이 없어졌어"
+          }
+        ]
+      },
+      "status": 200,
+      "response": {
+        "answer": "부화 중 캐릭터가 죽거나 리셋되어도 부화는 취소되지 않습니다. 서버에 접속해 있으면 귀환 후 5초가 지났을 때 보상을 한 번 받습니다. 기존 펫·도감·코인·강화·은행 수입은 유지되고, 새 캐릭터에 펫 모형이 복원됩니다. 게임 퇴장은 별개이며 퇴장 후 진행 저장은 아직 지원하지 않습니다.",
+        "source": "reviewed_build_rules",
+        "intent": "build",
+        "stage": 4,
+        "model_called": false,
+        "seconds": 0,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        },
+        "checks": {
+          "studio_execution": "not_verified",
+          "truncated": false,
+          "review_flags": []
+        },
+        "sources": []
+      }
+    },
+    {
+      "request": {
+        "id": "carry_death",
+        "stage": 3,
+        "question": "알을 들고 돌아오다 죽었는데 알이 사라졌어. 기존 펫도 없어지는 거야?"
+      },
+      "status": 200,
+      "response": {
+        "answer": "알을 들고 돌아오다가 죽거나 리셋되면 운반은 취소되고 그 알은 다시 획득할 수 있도록 반납됩니다. 그 알의 부화 보상은 받지 못하지만, 이전에 얻은 펫·도감·코인·강화·은행 수입은 유지됩니다. 새 캐릭터에 기존 펫 모형이 복원됩니다. 게임 퇴장 후에는 진행이 저장되지 않습니다.",
+        "source": "reviewed_build_rules",
+        "intent": "build",
+        "stage": 3,
+        "model_called": false,
+        "seconds": 0,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        },
+        "checks": {
+          "studio_execution": "not_verified",
+          "truncated": false,
+          "review_flags": []
+        },
+        "sources": []
+      }
+    },
+    {
+      "request": {
+        "id": "income_stage",
+        "stage": 6,
+        "question": "수입이 자동으로 코인에 들어오지 않아. 어디서 받아?"
+      },
+      "status": 200,
+      "response": {
+        "answer": "펫 수입은 코인에 바로 더해지지 않고 서버의 은행에 쌓입니다. 10초마다 펫 종류별 1·2·4 × 보유 수량이 적립되며 은행 상한은 500입니다. 노란 수입대로 가서 E키 또는 화면의 상호작용 버튼을 누르면 은행 수입을 코인으로 회수합니다. 게임을 나가면 진행은 저장되지 않으며 오프라인 수입은 없습니다.",
+        "source": "reviewed_build_rules",
+        "intent": "build",
+        "stage": 6,
+        "model_called": false,
+        "seconds": 0,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        },
+        "checks": {
+          "studio_execution": "not_verified",
+          "truncated": false,
+          "review_flags": []
+        },
+        "sources": []
+      }
+    },
+    {
+      "request": {
+        "id": "new_error_context",
+        "stage": 5,
+        "question": "강화 오류를 어디서 확인해야 해?",
+        "error": "ServerScriptService.EggRescue.Server: attempt to index nil with prompt"
+      },
+      "status": 200,
+      "response": {
+        "answer": "ServerScriptService.EggRescue.Server 스크립트를 확인하세요.",
+        "source": "local_llm_generation",
+        "intent": "build",
+        "stage": 5,
+        "model_called": true,
+        "quality_retry": false,
+        "initial_quality_faults": [],
+        "seconds": 0.41,
+        "usage": {
+          "prompt_tokens": 1168,
+          "completion_tokens": 19,
+          "total_tokens": 1187
+        },
+        "checks": {
+          "truncated": false,
+          "unclosed_code_fence": false,
+          "code_block_present": false,
+          "code_request_without_code": false,
+          "review_flags": [],
+          "studio_execution": "not_verified",
+          "analysis_validity": "not_measured"
+        },
+        "sources": [
+          {
+            "title": "ProximityPrompt: E키·터치 상호작용",
+            "url": "https://create.roblox.com/docs/reference/engine/classes/ProximityPrompt",
+            "used_for": "알 획득·강화 상호작용"
+          },
+          {
+            "title": "클라이언트·서버 경계 검증",
+            "url": "https://create.roblox.com/docs/scripting/security/client-server-boundary",
+            "used_for": "거리·상태·보상 서버 검증"
+          },
+          {
+            "title": "PVInstance: PivotTo",
+            "url": "https://create.roblox.com/docs/reference/engine/classes/PVInstance",
+            "used_for": "괴수 이동·캐릭터 복귀"
+          },
+          {
+            "title": "Studio 설치·코드 편집",
+            "url": "https://create.roblox.com/docs/studio/overview",
+            "used_for": "편집 모드 설치 코드"
+          },
+          {
+            "title": "프로젝트 저장과 게시",
+            "url": "https://create.roblox.com/docs/production/publishing/publish-games-and-places",
+            "used_for": "본인 계정 게시·접근 권한 확인"
+          }
+        ],
+        "code_grounding": {
+          "method": "stage_symbol_lookup",
+          "paths": [
+            "ServerScriptService/EggRescue/Core (ModuleScript)"
+          ]
+        }
+      }
+    }
+  ]
+}

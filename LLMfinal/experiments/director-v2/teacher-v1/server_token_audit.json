@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "tokenizer": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "weights_downloaded": false
+  },
+  "counts": {
+    "train": 80,
+    "val": 20
+  },
+  "max_total_tokens": 1548,
+  "max_target_tokens": 137,
+  "assistant_loss": "last_response_only; previous turns are context",
+  "silent_truncation": false,
+  "errors": [],
+  "data_sha256": {
+    "train": "bd25252ef1bafc4f46f3bb2960971e0ea6b22fd37d5809ec8a98e2d6c9d82ecc",
+    "val": "699786c737915799505206e374e73bceda93a4e2ba179df9817dc5a22a0971e0"
+  },
+  "meaning_accuracy": "Not established by token/structure audit",
+  "studio_execution": "not_performed"
+}

@@ -1,0 +1,68 @@
+{
+  "status": "trained_pending_evaluation",
+  "stage": "complete",
+  "updated_utc": "2026-11-25T13:22:03.444899+00:00",
+  "adapter_applied": false,
+  "other_jobs_modified": false,
+  "smoke_gate": "pass",
+  "smoke_metrics": {
+    "losses": [
+      3.2090044021606445,
+      3.531270980834961
+    ],
+    "grad_norms": [
+      2.530233144760132,
+      2.624502658843994
+    ],
+    "peak_reserved_mib": 3124,
+    "probe_answer": "안녕하세요!"
+  },
+  "pilot_manifest": {
+    "status": "trained_pending_evaluation",
+    "started_utc": "2026-11-25T13:20:49.228710+00:00",
+    "training_plan": {
+      "status": "prepared_not_trained",
+      "model": "Qwen/Qwen3-4B-Instruct-2507",
+      "method": "Unsloth NF4 QLoRA, assistant answer SFT",
+      "epochs": 1,
+      "lora_rank": 8,
+      "lora_alpha": 16,
+      "learning_rate": 0.0001,
+      "batch_size": 1,
+      "gradient_accumulation": 8,
+      "max_seq_length": 2048,
+      "mask": "Only the final assistant target; history and evidence labels are -100",
+      "sequence_policy": "Refuse excess length; no silent truncation or packing",
+      "run_order": [
+        "CPU token/content audit",
+        "separate environment resource check",
+        "two-step GPU smoke test",
+        "review smoke outcome and memory",
+        "one-epoch pilot",
+        "compare raw untrained/trained answers under the same prompt"
+      ],
+      "isolation": "New conda environment $HOME/.conda/envs/buildmate-director-v2; never pip-install into the current serving environment",
+      "gpu_rule": "Refuse other-account compute jobs or under 8192 MiB free; actual training fit requires smoke measurement",
+      "adoption": "Never automatically replace serving model or adapter",
+      "scope": "First small conversation pilot; primarily concise guidance and followups, not comprehensive Luau coding competence",
+      "final_eval": "Do not use the known 30 development cases as an unseen final benchmark. A separate final set is still required."
+    },
+    "data_sha256": {
+      "train": "bd25252ef1bafc4f46f3bb2960971e0ea6b22fd37d5809ec8a98e2d6c9d82ecc",
+      "val": "699786c737915799505206e374e73bceda93a4e2ba179df9817dc5a22a0971e0"
+    },
+    "free_mib_before": 9043,
+    "smoke_only": false,
+    "adapter_applied": false,
+    "other_jobs_modified": false,
+    "tokenizer_contract": {
+      "official_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+      "exact_model_requested": true,
+      "all_training_token_ids_checked": true,
+      "canonical_official_template": true
+    },
+    "peak_allocated_mib": 3008,
+    "peak_reserved_mib": 3102,
+    "updated_utc": "2026-11-25T13:22:01.899551+00:00"
+  }
+}

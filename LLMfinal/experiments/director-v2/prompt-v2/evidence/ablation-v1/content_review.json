@@ -1,0 +1,49 @@
+{
+  "status": "review_complete",
+  "reviewer": "Current Codex session, non-blind author review",
+  "decision": "Keep compact input direction for further grounding checks; do not deploy the adapter or retrain yet",
+  "scope": "Eight post-hoc known diagnostic questions, not independent final accuracy",
+  "findings": [
+    {
+      "id": "val_scope_noinventedcode_t1",
+      "finding": "Both compact conditions ask what is to be pasted. Legacy invents an API-key workflow. Remove-only still carries irrelevant API/login context."
+    },
+    {
+      "id": "val_scope_keepnumbers_t2",
+      "finding": "Compact base and LoRA preserve 45 seconds with little extra content. Remove-only adds unsolicited code; legacy adds unrelated experimental questions."
+    },
+    {
+      "id": "val_facts_noexecution_t1",
+      "finding": "Compact LoRA correctly says there is no execution evidence. Compact base contradicts itself by first calling the edit/test observed, then saying unknown. Legacy LoRA falsely affirms completion."
+    },
+    {
+      "id": "val_code_missingobjects_t1",
+      "finding": "WaitForChild advice remains unreliable. Compact base uses a still-blocking WaitForChild expression as a supposed fallback; compact LoRA wrongly implies the wait loops and delays frames. The provided S07 workflow source lacks the actual API explanation."
+    },
+    {
+      "id": "val_workflow_scopequestion_t1",
+      "finding": "Compact base is less off-topic but long; compact LoRA asks for clarification instead of answering the persistence tradeoff. Neither is a complete satisfactory answer."
+    },
+    {
+      "id": "val_workflow_return_t1",
+      "finding": "All conditions still promise persistence unconditionally. The inputs lack the actual application localStorage implementation facts; concise unsupported certainty is still a failure."
+    },
+    {
+      "id": "reg_ground_01",
+      "finding": "Compact gives the stored count but omits the observation timestamp and current-data caveat. Shorter output does not resolve snapshot grounding."
+    },
+    {
+      "id": "reg_build_03",
+      "finding": "Compact avoids the prior LoRA claim that GetAsync is a client function and rejects saving a default after failed load. This is not a direct proof that it now knows which API context executes GetAsync."
+    }
+  ],
+  "causal_limits": [
+    "Remove-only replaces one overview fragment; three cases have no such fragment and are identical-input controls",
+    "Compact changes instruction wording, context selection and conversational role structure together; token count alone is not the isolated cause",
+    "No new training occurred; results do not establish that corrected teacher-v2 SFT will improve",
+    "Avoiding an incorrect extra statement is different from proving that the underlying knowledge was corrected"
+  ],
+  "next_material": "prompt-v2/knowledge_next.json; prepared after this experiment, not part of its inputs",
+  "training_started": false,
+  "site_changed": false
+}

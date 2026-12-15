@@ -1,0 +1,64 @@
+{
+  "status": "pass",
+  "checks": [
+    "unchanged controls",
+    "only evidence added",
+    "no review answers in inputs",
+    "official tokenizer context budget",
+    "separate finite deployment no training"
+  ],
+  "token_lengths": [
+    {
+      "id": "val_facts_noexecution_t1",
+      "condition": "compact_control",
+      "input_tokens": 311
+    },
+    {
+      "id": "val_facts_noexecution_t1",
+      "condition": "grounded",
+      "input_tokens": 493
+    },
+    {
+      "id": "val_code_missingobjects_t1",
+      "condition": "compact_control",
+      "input_tokens": 394
+    },
+    {
+      "id": "val_code_missingobjects_t1",
+      "condition": "grounded",
+      "input_tokens": 639
+    },
+    {
+      "id": "val_workflow_return_t1",
+      "condition": "compact_control",
+      "input_tokens": 271
+    },
+    {
+      "id": "val_workflow_return_t1",
+      "condition": "grounded",
+      "input_tokens": 479
+    },
+    {
+      "id": "reg_ground_01",
+      "condition": "compact_control",
+      "input_tokens": 421
+    },
+    {
+      "id": "reg_ground_01",
+      "condition": "grounded",
+      "input_tokens": 891
+    },
+    {
+      "id": "reg_build_03",
+      "condition": "compact_control",
+      "input_tokens": 403
+    },
+    {
+      "id": "reg_build_03",
+      "condition": "grounded",
+      "input_tokens": 610
+    }
+  ],
+  "max_total_with_output": 1275,
+  "inputs_sha256": "600d4c3737fcaa9267cc1c271f4bfc2c76ccf885a41d7ec01079556d75051a19"
+}

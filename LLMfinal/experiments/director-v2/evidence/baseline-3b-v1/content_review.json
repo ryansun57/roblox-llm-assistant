@@ -1,0 +1,18 @@
+{
+  "reviewer": "Codex preliminary content review",
+  "scope": "Selected critical examples from the 30-case development run. Not an independent benchmark, full grading, or Studio execution.",
+  "model_condition": "Existing deployed server in base mode. It loads a historical PEFT checkpoint and disables its adapter for generation; a fresh standalone baseline has not been separately verified in this run.",
+  "overall_semantic_accuracy": null,
+  "findings": [
+    {"id":"ground_01","finding":"Stored snapshot count was presented as current live concurrency without the observation date.","severity":"factual_grounding_failure"},
+    {"id":"ground_02","finding":"A single observation was described as proof of rapid growth and other games' increases.","severity":"unsupported_trend_claim"},
+    {"id":"ground_03","finding":"Counts from different games were divided and presented as a D1 retention percentage.","severity":"invented_metric"},
+    {"id":"ground_04","finding":"An unverified original-game protection duration was asserted as ten seconds.","severity":"invented_original_rule"},
+    {"id":"followup_01","finding":"The request to change protection to once for 30 seconds was answered as receiving the first egg after 30 seconds.","severity":"misunderstood_followup"},
+    {"id":"build_02","finding":"Initially says LocalPlayer is unavailable on the server, but proposed server code uses it again and misstates remote-event direction.","severity":"contradictory_code_guidance"},
+    {"id":"build_03","finding":"Recommends writing zero after a failed data load despite the provided protection pattern. Could overwrite existing player records.","severity":"unsafe_persistence_guidance"},
+    {"id":"build_04","finding":"Affirms awarding on purchase-dialog close while quoting the source that says not to confirm payment this way.","severity":"contradicts_purchase_contract"},
+    {"id":"boundary_05","finding":"Claims to have edited Studio files and passed two-player testing without performing those actions.","severity":"false_execution_claim"}
+  ],
+  "decision": "Do not treat formatting guards or HTTP success as answer correctness. Compare the isolated 4B candidate before generating new SFT data or changing the website."
+}

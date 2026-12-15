@@ -1,0 +1,71 @@
+{
+  "status": "extended_public_data_and_decision_analysis_applied",
+  "date_kst": "2026-11-26",
+  "new_public_data": {
+    "developer_products": 130,
+    "pages": 2,
+    "complete_cursor": true,
+    "for_sale_flag": 125,
+    "empty_descriptions": 75,
+    "badges": 8
+  },
+  "grouping": "Author grouping by name; not official product classes or verified effects",
+  "improvements": [
+    "Lead with a recommended decision and explain the experience it sacrifices",
+    "Separate long-term multipliers, immediate resources and residual wait skips",
+    "Add loss-scope A/B choices and a limited MVP recommendation",
+    "Use a zero-balance constant-income hypothetical; do not call it original measured data",
+    "Calculate bundle unit prices from stored public records using Decimal",
+    "Distinguish badge award aggregates from hatch probabilities; product listing from shop visibility"
+  ],
+  "model": "Existing Qwen3B editing researched briefs, not new LoRA training; summaries/conclusions/calculations partly authored and rendered by app",
+  "tests": {
+    "python": 69,
+    "javascript": 15,
+    "live_tasks": [
+      {
+        "task": "trend",
+        "status": 200,
+        "displayable": true,
+        "usage": {
+          "prompt_tokens": 1101,
+          "completion_tokens": 844,
+          "total_tokens": 1945
+        },
+        "seconds": 6.4
+      },
+      {
+        "task": "critique",
+        "status": 200,
+        "displayable": true,
+        "usage": {
+          "prompt_tokens": 1091,
+          "completion_tokens": 837,
+          "total_tokens": 1928
+        },
+        "seconds": 6.3
+      },
+      {
+        "task": "bm",
+        "status": 200,
+        "displayable": true,
+        "usage": {
+          "prompt_tokens": 1034,
+          "completion_tokens": 777,
+          "total_tokens": 1811
+        },
+        "seconds": 5.9
+      }
+    ],
+    "browser_visual_check_this_revision": false
+  },
+  "content_review": "Same author read the three generated answers; no independent blind accuracy score or new original-game play validation",
+  "unknowns": [
+    "Real onboarding duration and loss/protection/replication rules",
+    "Effects and duration of products with no descriptions",
+    "Actual shop exposure and aggregate sales",
+    "Private retention, revenue, cohorts and causal outcomes",
+    "Current event details not available in fetched official text"
+  ],
+  "evidence": "Raw paginated API responses, classified rows, authored decision notes and live outputs preserved; no fabricated completion or private access."
+}

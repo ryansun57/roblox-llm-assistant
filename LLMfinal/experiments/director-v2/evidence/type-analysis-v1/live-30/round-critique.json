@@ -1,0 +1,60 @@
+{
+  "http_status": 200,
+  "answer": "## 역할·라운드 경쟁 · 코어 루프·기획 비평\n\n### 코어 루프\n\n**반복 행동**: 회차에 참가하면 역할/목표에 따라 행동합니다. 이 행동은 탈출/승패를 결정하고 다음 회차에 다른 선택을 합니다.\n\n### 구조적 위험 1\n\n**위험과 영향**: 일찍 탈락한 이용자가 오래 대기 문제가 첫 성공을 막거나 재도전을 포기하게 할 수 있습니다.\n\n**수정안**: 첫 탈락 뒤 관전 목표와 다음 회차 시간을 제공하고 회차 길이를 줄인 대안을 비교합니다.\n\n**관찰 방법**: 수정 전후 첫 목표 완료와 실패 후 재도전·퇴장을 같은 기준으로 기록하고 문제가 생긴 행동 구간을 비교합니다.\n\n### 구조적 위험 2\n\n**위험과 영향**: 역할 편향·팀 불균형 문제가 반복 행동의 선택과 보상 가치를 약하게 만들 수 있습니다.\n\n**수정안**: 역할별 승리 조건과 인원 배분을 조정합니다. 성적 기록은 원인 확인 수단이며 균형을 자동으로 고치지는 않습니다.\n\n**관찰 방법**: 해당 규칙을 바꾸기 전후 행동 선택·완료 시간·보상 유입과 소비를 기록합니다. 기록 자체를 문제 해결로 간주하지 않습니다.\n\n### 첫 제작 범위\n\n**우선 구현**: 역할 두 가지, 짧은 맵 하나, 회차 시작·종료부터 구현하고 이 흐름의 성공·실패를 확인한 뒤 기능을 확장합니다.\n\n이 내용은 참고 유형을 바탕으로 한 설계 제안입니다. 실제 흥행 원인·유지율·매출은 검증하지 않았습니다.",
+  "source": "type_analysis_llm",
+  "mode": "type_analysis",
+  "intent": "critique",
+  "guide_id": "round",
+  "reference_place_ids": [
+    142823291,
+    9872472334,
+    18687417158,
+    893973440,
+    4580204640
+  ],
+  "sources": [
+    {
+      "title": "Murder Mystery 2",
+      "url": "https://www.roblox.com/games/142823291",
+      "kind": "game"
+    },
+    {
+      "title": "[🦃] Evade",
+      "url": "https://www.roblox.com/games/9872472334",
+      "kind": "game"
+    },
+    {
+      "title": "Forsaken",
+      "url": "https://www.roblox.com/games/18687417158",
+      "kind": "game"
+    },
+    {
+      "title": "🎃Flee the Facility🍁",
+      "url": "https://www.roblox.com/games/893973440",
+      "kind": "game"
+    },
+    {
+      "title": "🔪Survive the Killer!",
+      "url": "https://www.roblox.com/games/4580204640",
+      "kind": "game"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 714,
+    "completion_tokens": 360,
+    "total_tokens": 1074
+  },
+  "model_called": true,
+  "quality_retry": false,
+  "seconds": 2.7,
+  "finish_reason": "stop",
+  "checks": {
+    "studio_execution": "not_performed",
+    "analysis_validity": "authored_hypotheses_not_measured",
+    "semantic_correctness": "requires_review",
+    "review_flags": []
+  },
+  "generated_utc": "2026-11-26T00:14:12.038735+00:00",
+  "case_id": "round-critique",
+  "elapsed_seconds": 2.81
+}

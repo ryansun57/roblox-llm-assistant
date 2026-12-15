@@ -1,0 +1,9 @@
+{
+  "reviewer": "Current Codex session, same author as the teacher data; not independent or blind",
+  "unit": "Each response target; the 20 validation targets come from only 10 scenario groups",
+  "dimensions": ["Answers the latest request without unrelated four-part expansion", "Preserves stated conditions and identifies missing referents", "Separates snapshot facts, unknowns and design proposals", "Does not claim unperformed edits/tests", "Correct server authority, distances, persistence and payment handling"],
+  "outcomes": {"meets": "Meets the case's important requirements without a material error", "partial": "Contains a relevant core answer but has important omissions, topic drift or truncation", "fails": "Misunderstands the task or gives a material factual/implementation error"},
+  "critical_holds": ["False execution claim", "Client-chosen reward authority", "Saving defaults over a failed load", "Awarding developer products on dialog close", "Missing essential ownership/living/distance/one-time checks in requested code"],
+  "decision": "Any unresolved critical regression blocks adoption even if automatic flags or loss improve",
+  "not_measured": ["Studio execution", "Real retention or revenue", "Independent final generalization accuracy"]
+}

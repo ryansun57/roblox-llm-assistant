@@ -1,0 +1,60 @@
+{
+  "http_status": 200,
+  "answer": "## 장애물·파쿠르 · 코어 루프·기획 비평\n\n### 코어 루프\n\n**반복 행동**: 장애물에 도전한다 → 구간을 통과한다 → 기록/보상을 얻는다 → 다음 난이도에 도전한다.\n\n### 구조적 위험 1\n\n**위험과 영향**: 초반 난이도가 급상승 문제가 첫 성공을 막거나 재도전을 포기하게 할 수 있다.\n\n**수정안**: 점프 간격·높이를 단계적으로 올리고 첫 실패 직후 재시작 위치를 분명하게 보여준다.\n\n**관찰 방법**: 수정 전후 첫 목표 완료와 실패 후 재도전·퇴장을 같은 기준으로 기록하고 문제가 생긴 행동 구간을 비교한다.\n\n### 구조적 위험 2\n\n**위험과 영향**: 모바일 조작이 불리함 문제가 반복 행동의 선택과 보상 가치를 약하게 만들 수 있다.\n\n**수정안**: 터치 입력으로 도달 가능한 점프 간격과 카메라 시야를 조정하고 키보드 결과와 따로 확인한다.\n\n**관찰 방법**: 해당 규칙을 바꾸기 전후 행동 선택·완료 시간·보상 유입과 소비를 기록한다. 기록 자체를 문제 해결로 간주하지 않는다.\n\n### 첫 제작 범위\n\n**우선 구현**: 쉬운 구간 세 개, 체크포인트, 완주 표시부터 구현하고 이 흐름의 성공·실패를 확인한 뒤 기능을 확장한다.\n\n이 내용은 참고 유형을 바탕으로 한 설계 제안입니다. 실제 흥행 원인·유지율·매출은 검증하지 않았습니다.",
+  "source": "type_analysis_llm",
+  "mode": "type_analysis",
+  "intent": "critique",
+  "guide_id": "obby",
+  "reference_place_ids": [
+    1962086868,
+    6205205961,
+    123921593837160,
+    123847390309161,
+    114697347887839
+  ],
+  "sources": [
+    {
+      "title": "Tower of Hell",
+      "url": "https://www.roblox.com/games/1962086868",
+      "kind": "game"
+    },
+    {
+      "title": "Escape Running Head",
+      "url": "https://www.roblox.com/games/6205205961",
+      "kind": "game"
+    },
+    {
+      "title": "[🦃HARVEST] Climb and Jump Tower 🗼",
+      "url": "https://www.roblox.com/games/123921593837160",
+      "kind": "game"
+    },
+    {
+      "title": "Spiral Difficulty Chart Obby",
+      "url": "https://www.roblox.com/games/123847390309161",
+      "kind": "game"
+    },
+    {
+      "title": "🐒 +1 Speed Monkey Escape",
+      "url": "https://www.roblox.com/games/114697347887839",
+      "kind": "game"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 763,
+    "completion_tokens": 350,
+    "total_tokens": 1113
+  },
+  "model_called": true,
+  "quality_retry": false,
+  "seconds": 2.7,
+  "finish_reason": "stop",
+  "checks": {
+    "studio_execution": "not_performed",
+    "analysis_validity": "authored_hypotheses_not_measured",
+    "semantic_correctness": "requires_review",
+    "review_flags": []
+  },
+  "generated_utc": "2026-11-26T00:17:07.480133+00:00",
+  "case_id": "obby-critique",
+  "elapsed_seconds": 2.74
+}

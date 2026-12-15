@@ -1,0 +1,224 @@
+{
+  "scope": "four development checks, not a general accuracy benchmark",
+  "results": [
+    {
+      "request": {
+        "id": "ambiguous_death",
+        "stage": 4,
+        "question": "죽고 나니까 알이 없어졌어"
+      },
+      "status": 200,
+      "response": {
+        "answer": "알이 없어진 시점을 먼저 확인할게요. 알을 들고 돌아오는 중이었나요, 안전지대에서 부화 중이었나요, 이미 부화한 펫이 사라진 건가요? 상황에 따라 정상 동작과 오류 확인 방법이 달라집니다.",
+        "source": "case_clarification",
+        "intent": "build",
+        "stage": 4,
+        "model_called": false,
+        "seconds": 0,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        },
+        "checks": {
+          "studio_execution": "not_verified",
+          "truncated": false,
+          "review_flags": []
+        },
+        "sources": []
+      }
+    },
+    {
+      "request": {
+        "id": "hatch_followup",
+        "stage": 4,
+        "question": "부화 중이었어",
+        "history": [
+          {
+            "role": "user",
+            "content": "죽고 나니까 알이 없어졌어"
+          }
+        ]
+      },
+      "status": 200,
+      "response": {
+        "answer": "부화 중 죽으면 퇴장 후 세션 초기화됩니다. 재접속하면 펫과 코인은 초기화됩니다. 부화를 취소하려면 phase=carrying일 때만 가능합니다.",
+        "source": "local_llm_generation",
+        "intent": "build",
+        "stage": 4,
+        "model_called": true,
+        "seconds": 0.67,
+        "usage": {
+          "prompt_tokens": 1430,
+          "completion_tokens": 53,
+          "total_tokens": 1483
+        },
+        "checks": {
+          "truncated": false,
+          "unclosed_code_fence": false,
+          "code_block_present": false,
+          "code_request_without_code": false,
+          "review_flags": [],
+          "studio_execution": "not_verified",
+          "analysis_validity": "not_measured"
+        },
+        "sources": [
+          {
+            "title": "ProximityPrompt: E키·터치 상호작용",
+            "url": "https://create.roblox.com/docs/reference/engine/classes/ProximityPrompt",
+            "used_for": "알 획득·강화 상호작용"
+          },
+          {
+            "title": "클라이언트·서버 경계 검증",
+            "url": "https://create.roblox.com/docs/scripting/security/client-server-boundary",
+            "used_for": "거리·상태·보상 서버 검증"
+          },
+          {
+            "title": "PVInstance: PivotTo",
+            "url": "https://create.roblox.com/docs/reference/engine/classes/PVInstance",
+            "used_for": "괴수 이동·캐릭터 복귀"
+          },
+          {
+            "title": "Studio 설치·코드 편집",
+            "url": "https://create.roblox.com/docs/studio/overview",
+            "used_for": "편집 모드 설치 코드"
+          },
+          {
+            "title": "프로젝트 저장과 게시",
+            "url": "https://create.roblox.com/docs/production/publishing/publish-games-and-places",
+            "used_for": "본인 계정 게시·접근 권한 확인"
+          }
+        ],
+        "code_grounding": {
+          "method": "stage_symbol_lookup",
+          "paths": [
+            "ServerScriptService/EggRescue/Core (ModuleScript)"
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "id": "carry_death",
+        "stage": 3,
+        "question": "알을 들고 돌아오다 죽었는데 알이 사라졌어. 기존 펫도 없어지는 거야?"
+      },
+      "status": 200,
+      "response": {
+        "answer": "알을 들고 돌아오다가 죽었을 때 알이 사라진 이유는 다음과 같습니다:\n\n1. **알의 사라짐**: 알을 들고 돌아오다가 죽었을 때, 알은 그 순간 사라집니다. 이는 Roblox의 기본 동작입니다. 캐릭터가 죽으면 그 캐릭터의 모든 아이템이 사라집니다.\n\n2. **펫의 사라짐**: 사용자가 죽었을 때, 사용자의 펫도 사라집니다. 펫은 사용자의 캐릭터와 함께 생성되며, 사용자가 죽으면 펫도 함께 사라집니다.\n\n3. **플레이어의 사라짐**: 사용자가 죽었을 때, 사용자의 플레이어도 사라집니다. 플레이어는 사용자의 캐릭터와 함께 생성되며, 사용자가 죽으면 플레이어도 함께 사라집니다.\n\n4. **세션의 종료**: 사용자가 죽었을 때, 세션 자체가 종료됩니다. 세션 종료는 사용자의 모든 정보가 사라집니다. 펫, 코인, 강화 등이 저장되지 않습니다.\n\n5. **재접속**: 사용자가 죽었을 때, 사용자는 다시 접속할 수 없습니다. 세션 종료로 인해 모든 정보가 사라져서 새로운 세션을 시작해야 합니다.\n\n6. **보상**: 사용자가 죽었을 때, 보상이 지급되지 않습니다. 보상은 사용자가 죽지 않고 게임을 완료했을 때 지급됩니다.\n\n7. **게임 진행**: 사용자가 죽었을 때, 게임 진행은 중단됩니다. 사용자가 죽지 않고 게임을 완료했을 때, 게임 진행이 계속됩니다.\n\n8. **서버 상태**: 사용자가 죽었을 때, 서버 상태는 변경되지 않습니다. 사용자가 죽지 않고 게임을 완료했을 때, 서버 상태는 변경됩니다.\n\n9. **게임 재시작**: 사용자가 죽었을 때, 게임은 재시작되지 않습니다. 사용자가 죽지 않고 게임을 완료했을 때, 게임은 재시작됩니다.\n\n10. **게임 재시작**: 사용자가 죽었을 때, 게임은 재시작되지 않습니다. 사용자가 �",
+        "source": "local_llm_generation",
+        "intent": "build",
+        "stage": 3,
+        "model_called": true,
+        "seconds": 4.23,
+        "usage": {
+          "prompt_tokens": 1169,
+          "completion_tokens": 550,
+          "total_tokens": 1719
+        },
+        "checks": {
+          "truncated": true,
+          "unclosed_code_fence": false,
+          "code_block_present": false,
+          "code_request_without_code": false,
+          "review_flags": [],
+          "studio_execution": "not_verified",
+          "analysis_validity": "not_measured"
+        },
+        "sources": [
+          {
+            "title": "ProximityPrompt: E키·터치 상호작용",
+            "url": "https://create.roblox.com/docs/reference/engine/classes/ProximityPrompt",
+            "used_for": "알 획득·강화 상호작용"
+          },
+          {
+            "title": "클라이언트·서버 경계 검증",
+            "url": "https://create.roblox.com/docs/scripting/security/client-server-boundary",
+            "used_for": "거리·상태·보상 서버 검증"
+          },
+          {
+            "title": "PVInstance: PivotTo",
+            "url": "https://create.roblox.com/docs/reference/engine/classes/PVInstance",
+            "used_for": "괴수 이동·캐릭터 복귀"
+          },
+          {
+            "title": "Studio 설치·코드 편집",
+            "url": "https://create.roblox.com/docs/studio/overview",
+            "used_for": "편집 모드 설치 코드"
+          },
+          {
+            "title": "프로젝트 저장과 게시",
+            "url": "https://create.roblox.com/docs/production/publishing/publish-games-and-places",
+            "used_for": "본인 계정 게시·접근 권한 확인"
+          }
+        ],
+        "code_grounding": {
+          "method": "stage_symbol_lookup",
+          "paths": [
+            "ServerScriptService/EggRescue/Server (Script)"
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "id": "income_stage",
+        "stage": 6,
+        "question": "수입이 자동으로 코인에 들어오지 않아. 어디서 받아?"
+      },
+      "status": 200,
+      "response": {
+        "answer": "수입은 ServerScriptService/EggRescue/Core.lua에서 collect 함수를 호출하여 서버 bank에 쌓입니다.",
+        "source": "local_llm_generation",
+        "intent": "build",
+        "stage": 6,
+        "model_called": true,
+        "seconds": 0.41,
+        "usage": {
+          "prompt_tokens": 1012,
+          "completion_tokens": 28,
+          "total_tokens": 1040
+        },
+        "checks": {
+          "truncated": false,
+          "unclosed_code_fence": false,
+          "code_block_present": false,
+          "code_request_without_code": false,
+          "review_flags": [],
+          "studio_execution": "not_verified",
+          "analysis_validity": "not_measured"
+        },
+        "sources": [
+          {
+            "title": "ProximityPrompt: E키·터치 상호작용",
+            "url": "https://create.roblox.com/docs/reference/engine/classes/ProximityPrompt",
+            "used_for": "알 획득·강화 상호작용"
+          },
+          {
+            "title": "클라이언트·서버 경계 검증",
+            "url": "https://create.roblox.com/docs/scripting/security/client-server-boundary",
+            "used_for": "거리·상태·보상 서버 검증"
+          },
+          {
+            "title": "PVInstance: PivotTo",
+            "url": "https://create.roblox.com/docs/reference/engine/classes/PVInstance",
+            "used_for": "괴수 이동·캐릭터 복귀"
+          },
+          {
+            "title": "Studio 설치·코드 편집",
+            "url": "https://create.roblox.com/docs/studio/overview",
+            "used_for": "편집 모드 설치 코드"
+          },
+          {
+            "title": "프로젝트 저장과 게시",
+            "url": "https://create.roblox.com/docs/production/publishing/publish-games-and-places",
+            "used_for": "본인 계정 게시·접근 권한 확인"
+          }
+        ],
+        "code_grounding": {
+          "method": "stage_symbol_lookup",
+          "paths": []
+        }
+      }
+    }
+  ]
+}

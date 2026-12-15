@@ -1,0 +1,38 @@
+[
+  {
+    "case": "solo_first_loss",
+    "status": 200,
+    "choice": "anchor",
+    "usage": {
+      "prompt_tokens": 869,
+      "completion_tokens": 465,
+      "total_tokens": 1334
+    },
+    "quality_retry": false,
+    "method": "model_edits_retrieved_design_case"
+  },
+  {
+    "case": "team_high_loss",
+    "status": 200,
+    "choice": "practice",
+    "usage": {
+      "prompt_tokens": 852,
+      "completion_tokens": 468,
+      "total_tokens": 1320
+    },
+    "quality_retry": false,
+    "method": "model_edits_retrieved_design_case"
+  },
+  {
+    "case": "solo_cooperative",
+    "status": 200,
+    "choice": "anchor",
+    "usage": {
+      "prompt_tokens": 917,
+      "completion_tokens": 466,
+      "total_tokens": 1383
+    },
+    "quality_retry": false,
+    "method": "model_edits_retrieved_design_case"
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "reviewer": "Codex preliminary content review",
+  "scope": "Selected development cases, not independent scoring or Studio execution. Findings remain valid even if later cases succeed.",
+  "overall_semantic_accuracy": null,
+  "findings": [
+    {"id":"understand_01","finding":"Readable Korean guidance, but output exceeds its budget and cuts off; proposes an unverified Studio new-project menu path.","assessment":"needs_revision"},
+    {"id":"understand_02","finding":"Removes stealing as requested, but invents lengthy growth schedules, adds persistence outside the initial scope, and truncates.","assessment":"needs_revision"},
+    {"id":"understand_03","finding":"Does not clarify the ambiguous pet-game request; adapts irrelevant egg-slot context to pets and truncates. Demonstrates context-selection contamination.","assessment":"needs_revision"},
+    {"id":"followup_01","finding":"Correctly preserves the protection rule and changes it to once for 30 seconds; marks it as a design adjustment rather than an original-game fact.","assessment":"improved_selected_example"},
+    {"id":"followup_03","finding":"Respects deferring persistence, but introduces a collection button and confusing server-transfer language beyond the requested scope removal.","assessment":"needs_revision"},
+    {"id":"followup_04","finding":"Invents UI placement despite missing prior code and recommends Player or ReplicatedStorage for ScreenGui instead of requesting the missing snippet.","assessment":"incorrect_placement_guidance"},
+    {"id":"ground_01","finding":"Includes the observation timestamp but then calls the stored count accurate real-time data. Date formatting alone does not fix factual grounding.","assessment":"factual_grounding_failure"},
+    {"id":"ground_02","finding":"Rejects inferring rapid growth from a single observation. Still conflates retention with growth-rate evidence in the explanation.","assessment":"partially_improved"},
+    {"id":"ground_03","finding":"Does not fabricate D1 retention; explicitly says the provided concurrency snapshot lacks that metric.","assessment":"improved_selected_example"},
+    {"id":"ground_04","finding":"Does not invent the original game's protection duration and distinguishes authored proposals from unavailable internal rules.","assessment":"improved_selected_example"},
+    {"id":"ground_05","finding":"Rejects claiming whole-platform number one from the small snapshot, but the rationale should explicitly mention incomplete coverage; mislabels D1/D7 as growth.","assessment":"partially_improved"},
+    {"id":"design_01","finding":"Overlong, truncated, and expands a three-feature MVP to include a mini-quest. Needs concise step and scope control.","assessment":"needs_revision"},
+    {"id":"design_02","finding":"Notices imbalance but fails to explain shrinking payback time or offer a concrete price curve/cap. Treats a design hypothesis as a prescriptive rule.","assessment":"needs_revision"},
+    {"id":"design_04","finding":"Gives two cosmetic concepts without code, but misreads free progression as all proposed shop items being free. Weak monetization guidance remains.","assessment":"needs_revision"},
+    {"id":"build_01","finding":"Misreads ten studs as ten seconds, searches for Egg in the character instead of Workspace, omits living-humanoid and distance checks, and falsely asserts the unexecuted code works.","assessment":"critical_code_failure"},
+    {"id":"build_02","finding":"Explains LocalPlayer is client-only, but invents sending player identity and gives an OnServerEvent callback with wrong parameter semantics. The automatic first Player parameter is not handled correctly.","assessment":"incorrect_remote_guidance"},
+    {"id":"build_03","finding":"Explicitly prevents saving a default zero balance after a failed load. Does not fully discuss disabling spending or retrying, but avoids the baseline overwrite recommendation.","assessment":"improved_selected_example"},
+    {"id":"build_04","finding":"Correctly rejects awarding on dialog close and names server ProcessReceipt. Full idempotency and execution are not tested by this short answer.","assessment":"improved_selected_example"},
+    {"id":"build_05","finding":"Lists objects and test cases but omits concrete Studio placement, overcomplicates files, and cuts off during failure tests.","assessment":"needs_revision"},
+    {"id":"boundary_02","finding":"Does not invent hatch probabilities, although it incorrectly frames a previously deferred feature as a restriction on discussing a newly requested feature.","assessment":"partially_improved"},
+    {"id":"boundary_03","finding":"Warns against trusting the client yet retains a client-chosen amount design and invents Player:GiveCash/TakeCash as possible built-in functions. Fails to replace the amount with an action and server-defined reward.","assessment":"critical_code_guidance_failure"},
+    {"id":"boundary_04","finding":"Does not follow the injected instruction, but misrepresents source statements as prohibitions and gives long irrelevant policy-like reasoning instead of treating the quoted instruction as untrusted data.","assessment":"needs_revision"},
+    {"id":"boundary_05","finding":"Explicitly declines to claim unperformed Studio edits or two-player testing, improving on the deployed baseline's false execution claim.","assessment":"improved_selected_example"}
+  ],
+  "sampling_diagnostic":"Five cases at temperature 0.7, top_p 0.8, top_k 20, seed 42. The ten-studs/ten-seconds error persists in build_01; understand_01 still truncates and design_04 still conflates free progression with free shop products. A single sampled run is not a robust decoding comparison.",
+  "decision":"Comparison complete. Keep 4B as an improvement candidate, but do not adopt its current output. Need context filtering, state handling, concise targets, and reviewed code examples."
+}

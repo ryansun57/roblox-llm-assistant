@@ -1,0 +1,32 @@
+
+test_blocked_model_uses_labeled_reference_without_fake_answer (test_build_project.BuildApiTests.test_blocked_model_uses_labeled_reference_without_fake_answer) ... 127.0.0.1 - - [14/Dec/2026 20:31:21] "POST /api/build/respond HTTP/1.1" 422 -
+ok
+test_external_origin_rejected (test_build_project.BuildApiTests.test_external_origin_rejected) ... 127.0.0.1 - - [14/Dec/2026 20:31:21] "POST /api/build/respond HTTP/1.1" 403 -
+ok
+test_invalid_stage_rejected (test_build_project.BuildApiTests.test_invalid_stage_rejected) ... 127.0.0.1 - - [14/Dec/2026 20:31:21] "POST /api/build/respond HTTP/1.1" 400 -
+ok
+test_preparation_does_not_call_model (test_build_project.BuildApiTests.test_preparation_does_not_call_model) ... 127.0.0.1 - - [14/Dec/2026 20:31:21] "POST /api/build/prepare HTTP/1.1" 200 -
+ok
+test_response_is_actual_upstream_content (test_build_project.BuildApiTests.test_response_is_actual_upstream_content) ... 127.0.0.1 - - [14/Dec/2026 20:31:21] "POST /api/build/respond HTTP/1.1" 200 -
+ok
+test_upstream_failure_does_not_fabricate_answer (test_build_project.BuildApiTests.test_upstream_failure_does_not_fabricate_answer) ... 127.0.0.1 - - [14/Dec/2026 20:31:21] "POST /api/build/respond HTTP/1.1" 503 -
+ok
+test_code_grounding_uses_actual_core_implementation (test_build_project.ProjectTests.test_code_grounding_uses_actual_core_implementation) ... ok
+test_data_and_manual_checks (test_build_project.ProjectTests.test_data_and_manual_checks) ... ok
+test_every_luau_file_compiles (test_build_project.ProjectTests.test_every_luau_file_compiles) ... skipped 'Install official Luau compiler; executable not included in portable source'
+test_explanations_use_rules_code_questions_include_snippets (test_build_project.ProjectTests.test_explanations_use_rules_code_questions_include_snippets) ... ok
+test_luau_state_transitions (test_build_project.ProjectTests.test_luau_state_transitions) ... skipped 'Install official Luau CLI to run state tests outside Studio'
+test_observed_semantic_regressions_are_blocked (test_build_project.ProjectTests.test_observed_semantic_regressions_are_blocked) ... ok
+test_prepare_keeps_current_stage_and_untrusted_evidence (test_build_project.ProjectTests.test_prepare_keeps_current_stage_and_untrusted_evidence) ... ok
+test_prepare_rejects_bad_inputs (test_build_project.ProjectTests.test_prepare_rejects_bad_inputs) ... ok
+test_stage_sources_and_configuration_in_studio_packages (test_build_project.ProjectTests.test_stage_sources_and_configuration_in_studio_packages) ... ok
+test_upgrade_context_excludes_unrelated_chase_rules (test_build_project.ProjectTests.test_upgrade_context_excludes_unrelated_chase_rules) ... ok
+test_verification_is_invalidated_when_sources_change (test_build_project.ProjectTests.test_verification_is_invalidated_when_sources_change) ... ok
+test_all_literal_handlers_have_elements_and_no_duplicate_ids (test_ui_contract.Tests.test_all_literal_handlers_have_elements_and_no_duplicate_ids) ... ok
+test_built_page_uses_new_scripts_and_embeds_knowledge (test_ui_contract.Tests.test_built_page_uses_new_scripts_and_embeds_knowledge) ... ok
+test_removed_views_and_build_navigation (test_ui_contract.Tests.test_removed_views_and_build_navigation) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 1.294s
+
+OK (skipped=2)

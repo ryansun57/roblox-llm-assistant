@@ -1,0 +1,21 @@
+{
+  "status": "server_prepared_not_trained",
+  "local_token_audit": "pass",
+  "server_token_audit": "pass",
+  "diagnostic": {
+    "transformers": "5.17.0",
+    "default_type": "BatchEncoding",
+    "explicit_type": "list",
+    "prefix_match": true
+  },
+  "counts": {
+    "train": 80,
+    "val": 20
+  },
+  "max_total_tokens": 1548,
+  "max_target_tokens": 137,
+  "separate_environment_prepared": true,
+  "training_started": false,
+  "adapter_applied": false,
+  "next_step": "bounded GPU smoke then pilot and separate evaluation"
+}

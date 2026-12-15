@@ -1,0 +1,31 @@
+{
+  "status": "single_player_smoke_passed",
+  "summary": "Studio 1인 도감·온라인 수입·회수·강화·목표 보상 확인",
+  "tested_date": "2026-12-15",
+  "method": "Actual Studio Play client; Humanoid movement and normal ProximityPrompt hold input; mouse opening/closing collection UI. No currency, phase or ownership edits.",
+  "checks": [
+    "알 획득·안전 귀환·부화",
+    "같은 종류 도감 수량과 발견 종류 구분",
+    "온라인 수입 적립·회수",
+    "세 종류 발견과 펫 모형 3개",
+    "강화 비용 차감·3회 상한",
+    "수집·강화 목표 보상 100코인 1회",
+    "도감 버튼 열기·닫기",
+    "최대 강화 표시 오류 수정 확인"
+  ],
+  "pending": [
+    "2인 동시 획득·보상 분리",
+    "터치 기기",
+    "캐릭터 리셋·퇴장·재접속",
+    "은행 상한의 장시간 Studio 확인"
+  ],
+  "evidence": "evidence/egg-rescue-20261214/collection-runtime.txt",
+  "proof_image": "evidence/egg-rescue-20261214/collection-goal-verified.png",
+  "source_sha256": {
+    "Config.luau": "0c7030eefed0e0c43db8a7a68e95c5d2831b9e4e165012a9798930eb43694c04",
+    "Core.luau": "47bc0ca19bbaf64c0045b3a8485592efacf02d5e4619148ca2f1dadbe59a01cb",
+    "World.luau": "7690b72ec62d48e0fc95dd33442b2d0b90f9c79c92a1283cb87e73d2f2312de1",
+    "Server.server.luau": "09b256c393ca9a33912fe21aed677b2e0389d1e46855dff02acde12edf22db6c",
+    "Client.client.luau": "1946afa8b04820fc00e0d594f92140d630513a9a95d30d134b34e2ebe7d742ad"
+  }
+}

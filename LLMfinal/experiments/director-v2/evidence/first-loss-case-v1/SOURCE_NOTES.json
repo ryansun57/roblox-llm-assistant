@@ -1,0 +1,39 @@
+{
+  "date_kst": "2026-11-26",
+  "method": "Official webpages opened and read; no gameplay or private analytics access",
+  "sources": [
+    {
+      "url": "https://www.roblox.com/games/107778070777162/Steal-An-Egg",
+      "supports": "Creator description connects egg acquisition, hatching, pet income, upgrades and stealing. Does not establish first-loss recovery policy."
+    },
+    {
+      "url": "https://create.roblox.com/docs/scripting/security/client-server-boundary",
+      "supports": "Server validates client-supplied requests, context and permissions."
+    },
+    {
+      "url": "https://create.roblox.com/docs/cloud-services/data-stores",
+      "supports": "Persistent state through server scripts; calls may fail; multi-server update semantics require care."
+    },
+    {
+      "url": "https://create.roblox.com/docs/production/analytics/funnel-events",
+      "supports": "Server and published-game events; previous steps may be automatically counted, so raw loss/retry events are needed."
+    },
+    {
+      "url": "https://create.roblox.com/docs/production/analytics/retention",
+      "supports": "D1 measures next-day return, distinct from same-session retry."
+    }
+  ],
+  "not_observed": [
+    "new-account first play",
+    "actual protected/lost assets",
+    "disconnect recovery",
+    "game-specific retry rate",
+    "causal retention effect"
+  ],
+  "authored_not_source_facts": [
+    "three proposed recovery variants",
+    "selection rules by scope",
+    "abuse paths and implementation prompts",
+    "measurement and acceptance plan"
+  ]
+}

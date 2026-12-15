@@ -1,0 +1,80 @@
+[
+  {
+    "request": {
+      "question": "그 보호는 한 번만 30초로 바꿔줘",
+      "project_state": {
+        "topic": "protection"
+      }
+    },
+    "response": {
+      "answer": "기획 조건에 반영했어요.\n\n- 보호 시간: 30초\n- 보호 지급: 한 번만\n\n다음 안내에도 이 조건을 사용합니다. Studio 파일을 수정한 결과는 아닙니다.",
+      "source": "project_state_confirmation",
+      "intent": "overview",
+      "guide_id": "",
+      "reference_place_ids": [],
+      "project_state": {
+        "version": 1,
+        "features": {},
+        "constraints": {
+          "protection_seconds": 30,
+          "protection_once": true
+        },
+        "topic": "protection"
+      },
+      "sources": [],
+      "model_called": false,
+      "seconds": 0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0
+      },
+      "checks": {
+        "studio_execution": "not_performed",
+        "state_confirmation": true
+      },
+      "generated_utc": "2026-11-25T13:08:20.798865+00:00"
+    }
+  },
+  {
+    "request": {
+      "question": "저장은 아까 나중에 하기로 했잖아. 지금 그거 빼줘",
+      "project_state": {
+        "features": {
+          "storage": "deferred",
+          "placement": "requested"
+        },
+        "topic": "storage"
+      }
+    },
+    "response": {
+      "answer": "기획 조건에 반영했어요.\n\n- 영속 저장: 이번 범위에서 제외\n\n다음 안내에도 이 조건을 사용합니다. Studio 파일을 수정한 결과는 아닙니다.",
+      "source": "project_state_confirmation",
+      "intent": "overview",
+      "guide_id": "",
+      "reference_place_ids": [],
+      "project_state": {
+        "version": 1,
+        "features": {
+          "storage": "excluded",
+          "placement": "requested"
+        },
+        "constraints": {},
+        "topic": "storage"
+      },
+      "sources": [],
+      "model_called": false,
+      "seconds": 0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0
+      },
+      "checks": {
+        "studio_execution": "not_performed",
+        "state_confirmation": true
+      },
+      "generated_utc": "2026-11-25T13:08:20.825756+00:00"
+    }
+  }
+]

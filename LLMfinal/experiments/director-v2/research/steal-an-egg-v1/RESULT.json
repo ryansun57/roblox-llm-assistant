@@ -1,0 +1,63 @@
+{
+  "status": "research_and_optional_case_study_applied",
+  "date_kst": "2026-11-26",
+  "official_checks": [
+    "creator identity and description from Games API",
+    "public pass replacement API names, descriptions, prices and complete page token",
+    "official retention, funnel, economy and passes documentation"
+  ],
+  "key_corrections": [
+    "Original pet income follows hatching; simplified prototype egg placement is not the original full loop",
+    "Original exposed passes sell money/growth efficiency; cosmetic-only items were our alternatives",
+    "Egg growth wording does not establish character movement or training multiplier",
+    "High CCU, favorable votes, and currency accumulation do not establish retention causality or inflation by themselves"
+  ],
+  "causal_claims": "Authored hypotheses, not measured outcomes. Direct game play, video frames, private retention, full in-game store and realized pass stacking not verified.",
+  "model_role": "Existing deployed Qwen3B edits detailed authored/source-grounded notes; frequently copies them. No new LoRA or model adoption.",
+  "failures_preserved": [
+    "Old game-pass route returned 404; official deprecation announcement led to replacement",
+    "Output 2000 exceeds existing 1536 cap; reduced to supported cap",
+    "Trend response used natural headings or two key aliases; parser accepts only complete known sections, not missing sections"
+  ],
+  "live_checks": [
+    {
+      "name": "trend-complete",
+      "evidence": "director-v2/research/steal-an-egg-v1/live-final/trend-complete.json",
+      "usage": {
+        "prompt_tokens": 935,
+        "completion_tokens": 678,
+        "total_tokens": 1613
+      },
+      "seconds": 5.1
+    },
+    {
+      "name": "critique",
+      "evidence": "director-v2/research/steal-an-egg-v1/live-final/critique.json",
+      "usage": {
+        "prompt_tokens": 947,
+        "completion_tokens": 693,
+        "total_tokens": 1640
+      },
+      "seconds": 5.2
+    },
+    {
+      "name": "bm",
+      "evidence": "director-v2/research/steal-an-egg-v1/live-final/bm.json",
+      "usage": {
+        "prompt_tokens": 857,
+        "completion_tokens": 600,
+        "total_tokens": 1457
+      },
+      "seconds": 4.5
+    }
+  ],
+  "browser_check": "Selected Steal An Egg deep option and generated BM; complete visible body, named passes and source links, no raw JSON displayed.",
+  "automated_checks": "Full Python suite 66 and JS 15 passed before final alias normalization; targeted 5 research tests passed after alias normalization. Client cleaner accepts three final answers.",
+  "limitations": [
+    "Research is not original-source code recovery or performance validation",
+    "Official description is creator-stated behavior; public product text is not independent in-game test",
+    "Popular-game strategy suggestions are not proven optimal",
+    "No new independent benchmark, full free-chat improvement or code generation"
+  ],
+  "next": "User review of depth and useful decisions; actual original-game observation needed for precise onboarding timing, loss rules and pass mechanics."
+}

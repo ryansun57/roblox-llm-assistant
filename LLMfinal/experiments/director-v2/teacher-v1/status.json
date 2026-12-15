@@ -1,0 +1,8 @@
+{
+  "status": "evaluated_hold",
+  "training_completed": true,
+  "answer_evaluation_completed": true,
+  "adapter_applied": false,
+  "decision": "hold_do_not_apply",
+  "results": "evidence/evaluation-v1/RESULT.txt"
+}

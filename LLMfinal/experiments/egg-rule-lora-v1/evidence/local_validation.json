@@ -1,0 +1,65 @@
+{
+  "version": "0.7.0",
+  "local_tests_passed": 12,
+  "actual_gpu_training_executed": true,
+  "actual_qwen_classification_accuracy_measured": true,
+  "server_job_registered": true,
+  "browser_checks": [
+    "one game only",
+    "10 aligned roadmap stages",
+    "stage-specific prompt displayed",
+    "source references and provenance",
+    "base model connection status visible",
+    "no console errors observed"
+  ],
+  "resource_observation": "2026-11-24 17:01 KST: free 61 MiB; two other-account Jupyter GPU processes, not modified. Not a fresh GPU reading.",
+  "note": "Local contract/API tests and browser checks are separate from the real server run. Two GPU training rounds completed; validation accuracy 13/18, adapter held. Frozen final-score details not yet retrieved.",
+  "server_verified_status": {
+    "status": "complete_hold",
+    "stage": null,
+    "started_utc": "2026-11-24T09:24:24.058895+00:00",
+    "codex_calls": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "directory": "/home/YOUR_USER/roblox-pd/egg-rule-lora-v1/outputs/round-01",
+        "base": {
+          "correct": 3,
+          "valid": 8,
+          "count": 18
+        },
+        "finetuned": {
+          "correct": 13,
+          "valid": 18,
+          "count": 18
+        }
+      },
+      {
+        "round": 2,
+        "directory": "/home/YOUR_USER/roblox-pd/egg-rule-lora-v1/outputs/round-02",
+        "base": {
+          "correct": 3,
+          "valid": 8,
+          "count": 18
+        },
+        "finetuned": {
+          "correct": 13,
+          "valid": 18,
+          "count": 18
+        }
+      }
+    ],
+    "other_jobs_modified": false,
+    "updated_utc": "2026-11-24T10:33:18.827120+00:00",
+    "gpu": {
+      "free_mib": 8987,
+      "own_model_mib": 2808,
+      "other_gpu_processes": []
+    },
+    "active_round": 2,
+    "selected_round": 1,
+    "accepted": false,
+    "serving_model": "original_base",
+    "model_restore_ok": true
+  }
+}

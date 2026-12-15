@@ -1,0 +1,60 @@
+{
+  "http_status": 200,
+  "answer": "## 알 운반·기지 성장 · 코어 루프·기획 비평\n\n### 코어 루프\n\n**반복 행동**: 알/캐릭터를 운반하고, 기지에 배치하여 수입을 얻는다. 이 수입을 통해 기지를 강화하고, 다음 수집에 도전한다.\n\n### 구조적 위험 1\n\n**위험과 영향**: 첫 획득물을 즉시 약탈당할 수 있어 첫 성공을 막거나 재도전을 포기할 수 있다.\n\n**수정안**: 첫 안전 운반 전에는 약탈을 열지 않고 보호 종료를 알린다. 경쟁 도입 후에는 한 번의 실패 손실을 제한해 첫 성과 전부를 잃지 않게 제안한다.\n\n**관찰 방법**: 수정 전후 첫 목표 완료와 실패 후 재도전·퇴장을 같은 기준으로 기록하고 문제가 생긴 행동 구간을 비교한다.\n\n### 구조적 위험 2\n\n**위험과 영향**: 수입의 무한 증폭이 반복 행동의 선택과 보상 가치를 약하게 만들 수 있다.\n\n**수정안**: 강화 비용·수입 증가 폭·재투자 간격을 함께 조정한다. 기록만으로 경제가 고쳐지는 것은 아니며 유입이 소비를 계속 넘는 구간의 곡선을 수정한다.\n\n**관찰 방법**: 해당 규칙을 바꾸기 전후 행동 선택·완료 시간·보상 유입과 소비를 기록한다. 기록 자체를 문제 해결로 간주하지 않는다.\n\n### 첫 제작 범위\n\n**우선 구현**: 알 하나 획득·운반, 자기 슬롯 배치, 수입·강화 한 번부터 구현하고 이 흐름의 성공·실패를 확인한 뒤 기능을 확장한다.\n\n이 내용은 참고 유형을 바탕으로 한 설계 제안입니다. 실제 흥행 원인·유지율·매출은 검증하지 않았습니다.",
+  "source": "type_analysis_llm",
+  "mode": "type_analysis",
+  "intent": "critique",
+  "guide_id": "base",
+  "reference_place_ids": [
+    107778070777162,
+    114326934417838,
+    109983668079237,
+    133151378618377,
+    95168737547508
+  ],
+  "sources": [
+    {
+      "title": "Steal An Egg",
+      "url": "https://www.roblox.com/games/107778070777162",
+      "kind": "game"
+    },
+    {
+      "title": "Break and Steal an Egg",
+      "url": "https://www.roblox.com/games/114326934417838",
+      "kind": "game"
+    },
+    {
+      "title": "[💀] Steal a Brainrot",
+      "url": "https://www.roblox.com/games/109983668079237",
+      "kind": "game"
+    },
+    {
+      "title": "Steal an Anime Pack",
+      "url": "https://www.roblox.com/games/133151378618377",
+      "kind": "game"
+    },
+    {
+      "title": "[🌸] Steal A Pet And Ride It!",
+      "url": "https://www.roblox.com/games/95168737547508",
+      "kind": "game"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 756,
+    "completion_tokens": 406,
+    "total_tokens": 1162
+  },
+  "model_called": true,
+  "quality_retry": false,
+  "seconds": 3.1,
+  "finish_reason": "stop",
+  "checks": {
+    "studio_execution": "not_performed",
+    "analysis_validity": "authored_hypotheses_not_measured",
+    "semantic_correctness": "requires_review",
+    "review_flags": []
+  },
+  "generated_utc": "2026-11-26T00:13:19.638816+00:00",
+  "case_id": "base-critique",
+  "elapsed_seconds": 3.11
+}

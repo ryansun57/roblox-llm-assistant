@@ -1,0 +1,1107 @@
+{
+  "observed_utc": "2026-11-26T01:24:42.541197+00:00",
+  "all_pages_received": true,
+  "total_records": 130,
+  "for_sale": 125,
+  "descriptions_missing": 75,
+  "classification": "Name-based author grouping; not a Roblox taxonomy or verified effect contract",
+  "families": {
+    "재화": 10,
+    "속도 관련": 22,
+    "훈련기·트레일 해금": 23,
+    "한정 알 묶음": 28,
+    "DNA 복제": 10,
+    "부화·성장 단축": 11,
+    "기타·설명 확인 필요": 15,
+    "광고 표기": 5,
+    "선물 표기": 6
+  },
+  "products": [
+    {
+      "id": 3611606470,
+      "name": "200k Money",
+      "description": "Purchase bonus money!",
+      "price": 99,
+      "for_sale": true,
+      "family": "재화"
+    },
+    {
+      "id": 3611606487,
+      "name": "24k Money",
+      "description": "Purchase bonus money!",
+      "price": 49,
+      "for_sale": true,
+      "family": "재화"
+    },
+    {
+      "id": 3611606493,
+      "name": "4m Money",
+      "description": "Purchase bonus money!",
+      "price": 499,
+      "for_sale": true,
+      "family": "재화"
+    },
+    {
+      "id": 3611606501,
+      "name": "800k Money",
+      "description": "Purchase bonus money!",
+      "price": 249,
+      "for_sale": true,
+      "family": "재화"
+    },
+    {
+      "id": 3611606507,
+      "name": "8m Money",
+      "description": "Purchase bonus money!",
+      "price": 799,
+      "for_sale": true,
+      "family": "재화"
+    },
+    {
+      "id": 3611606516,
+      "name": "Speed Pack II",
+      "description": "",
+      "price": 249,
+      "for_sale": true,
+      "family": "속도 관련"
+    },
+    {
+      "id": 3611606528,
+      "name": "Speed Pack III",
+      "description": "",
+      "price": 699,
+      "for_sale": true,
+      "family": "속도 관련"
+    },
+    {
+      "id": 3611606539,
+      "name": "Speed Pack VI",
+      "description": "",
+      "price": 2999,
+      "for_sale": true,
+      "family": "속도 관련"
+    },
+    {
+      "id": 3611606545,
+      "name": "Speed Pack I",
+      "description": "",
+      "price": 79,
+      "for_sale": true,
+      "family": "속도 관련"
+    },
+    {
+      "id": 3611606552,
+      "name": "Speed Pack IV",
+      "description": "",
+      "price": 1499,
+      "for_sale": true,
+      "family": "속도 관련"
+    },
+    {
+      "id": 3611606562,
+      "name": "Speed Pack V",
+      "description": "",
+      "price": 1999,
+      "for_sale": true,
+      "family": "속도 관련"
+    },
+    {
+      "id": 3611606570,
+      "name": "SPEED MULTIPLIER (Tier 1)",
+      "description": "",
+      "price": 3,
+      "for_sale": true,
+      "family": "속도 관련"
+    },
+    {
+      "id": 3611606588,
+      "name": "SPEED MULTIPLIER (Tier 10)",
+      "description": "",
+      "price": 489,
+      "for_sale": true,
+      "family": "속도 관련"
+    },
+    {
+      "id": 3611606597,
+      "name": "SPEED MULTIPLIER (Tier 11)",
+      "description": "",
+      "price": 715,
+      "for_sale": true,
+      "family": "속도 관련"
+    },
+    {
+      "id": 3611606604,
+      "name": "SPEED MULTIPLIER (Tier 12)",
+      "description": "",
+      "price": 1035,
+      "for_sale": true,
+      "family": "속도 관련"
+    },
+    {
+      "id": 3611606611,
+      "name": "SPEED MULTIPLIER (Tier 2)",
+      "description": "",
+      "price": 7,
+      "for_sale": true,
+      "family": "속도 관련"
+    },
+    {
+      "id": 3611606618,
+      "name": "SPEED MULTIPLIER (Tier 3)",
+      "description": "",
+      "price": 20,
+      "for_sale": true,
+      "family": "속도 관련"
+    },
+    {
+      "id": 3611606628,
+      "name": "SPEED MULTIPLIER (Tier 4)",
+      "description": "",
+      "price": 29,
+      "for_sale": true,
+      "family": "속도 관련"
+    },
+    {
+      "id": 3611606636,
+      "name": "SPEED MULTIPLIER (Tier 5)",
+      "description": "",
+      "price": 59,
+      "for_sale": true,
+      "family": "속도 관련"
+    },
+    {
+      "id": 3611606645,
+      "name": "SPEED MULTIPLIER (Tier 6)",
+      "description": "",
+      "price": 99,
+      "for_sale": true,
+      "family": "속도 관련"
+    },
+    {
+      "id": 3611606648,
+      "name": "SPEED MULTIPLIER (Tier 7)",
+      "description": "",
+      "price": 149,
+      "for_sale": true,
+      "family": "속도 관련"
+    },
+    {
+      "id": 3611606653,
+      "name": "SPEED MULTIPLIER (Tier 8)",
+      "description": "",
+      "price": 225,
+      "for_sale": true,
+      "family": "속도 관련"
+    },
+    {
+      "id": 3611606661,
+      "name": "SPEED MULTIPLIER (Tier 9)",
+      "description": "",
+      "price": 375,
+      "for_sale": true,
+      "family": "속도 관련"
+    },
+    {
+      "id": 3611606667,
+      "name": "Sci-Fi Treadmill",
+      "description": "Unlock the Sci-Fi Treadmill treadmill.",
+      "price": 15,
+      "for_sale": true,
+      "family": "훈련기·트레일 해금"
+    },
+    {
+      "id": 3611606677,
+      "name": "Flame Treadmill",
+      "description": "Unlock the Flame Treadmill treadmill.",
+      "price": 29,
+      "for_sale": true,
+      "family": "훈련기·트레일 해금"
+    },
+    {
+      "id": 3611606688,
+      "name": "Celebrity Treadmill",
+      "description": "Unlock the Celebrity Treadmill treadmill.",
+      "price": 55,
+      "for_sale": true,
+      "family": "훈련기·트레일 해금"
+    },
+    {
+      "id": 3611606694,
+      "name": "Golden Treadmill",
+      "description": "Unlock the Golden Treadmill treadmill.",
+      "price": 89,
+      "for_sale": true,
+      "family": "훈련기·트레일 해금"
+    },
+    {
+      "id": 3611606701,
+      "name": "The Freeze Treadmill",
+      "description": "Unlock the The Freeze Treadmill treadmill.",
+      "price": 149,
+      "for_sale": true,
+      "family": "훈련기·트레일 해금"
+    },
+    {
+      "id": 3611606706,
+      "name": "Lucky Block Treadmill",
+      "description": "Unlock the Lucky Block Treadmill treadmill.",
+      "price": 225,
+      "for_sale": true,
+      "family": "훈련기·트레일 해금"
+    },
+    {
+      "id": 3611606718,
+      "name": "Hacker Treadmill",
+      "description": "Unlock the Hacker Treadmill treadmill.",
+      "price": 375,
+      "for_sale": true,
+      "family": "훈련기·트레일 해금"
+    },
+    {
+      "id": 3611606728,
+      "name": "Demonic Treadmill",
+      "description": "Unlock the Demonic Treadmill treadmill.",
+      "price": 599,
+      "for_sale": true,
+      "family": "훈련기·트레일 해금"
+    },
+    {
+      "id": 3611606732,
+      "name": "Angelic Treadmill",
+      "description": "Unlock the Angelic Treadmill treadmill.",
+      "price": 975,
+      "for_sale": true,
+      "family": "훈련기·트레일 해금"
+    },
+    {
+      "id": 3611606739,
+      "name": "Green Trail",
+      "description": "Unlock the Green Trail trail.",
+      "price": 15,
+      "for_sale": true,
+      "family": "훈련기·트레일 해금"
+    },
+    {
+      "id": 3611606747,
+      "name": "Blue Trail",
+      "description": "Unlock the Blue Trail trail.",
+      "price": 25,
+      "for_sale": true,
+      "family": "훈련기·트레일 해금"
+    },
+    {
+      "id": 3611606754,
+      "name": "Purple Trail",
+      "description": "Unlock the Purple Trail trail.",
+      "price": 39,
+      "for_sale": true,
+      "family": "훈련기·트레일 해금"
+    },
+    {
+      "id": 3611606764,
+      "name": "Golden Trail",
+      "description": "Unlock the Golden Trail trail.",
+      "price": 59,
+      "for_sale": true,
+      "family": "훈련기·트레일 해금"
+    },
+    {
+      "id": 3611606768,
+      "name": "Red Trail",
+      "description": "Unlock the Red Trail trail.",
+      "price": 89,
+      "for_sale": true,
+      "family": "훈련기·트레일 해금"
+    },
+    {
+      "id": 3611606773,
+      "name": "Galaxy Trail",
+      "description": "Unlock the Galaxy Trail trail.",
+      "price": 149,
+      "for_sale": true,
+      "family": "훈련기·트레일 해금"
+    },
+    {
+      "id": 3611606784,
+      "name": "Secret Trail",
+      "description": "Unlock the Secret Trail trail.",
+      "price": 265,
+      "for_sale": true,
+      "family": "훈련기·트레일 해금"
+    },
+    {
+      "id": 3611606787,
+      "name": "Eternal Trail",
+      "description": "Unlock the Eternal Trail trail.",
+      "price": 449,
+      "for_sale": true,
+      "family": "훈련기·트레일 해금"
+    },
+    {
+      "id": 3611606791,
+      "name": "Divine Trail",
+      "description": "Unlock the Divine Trail trail.",
+      "price": 749,
+      "for_sale": true,
+      "family": "훈련기·트레일 해금"
+    },
+    {
+      "id": 3611606795,
+      "name": "Limited Egg x1",
+      "description": "A limited pet egg.",
+      "price": 99,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3611606803,
+      "name": "Limited Egg x3",
+      "description": "3 limited pet eggs.",
+      "price": 249,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3611606812,
+      "name": "Limited Egg x10",
+      "description": "10 limited pet eggs.",
+      "price": 799,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3611606819,
+      "name": "Limited Egg x50",
+      "description": "50 limited pet eggs.",
+      "price": 3499,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3611606824,
+      "name": "Steal DNA Common",
+      "description": "Create an exact egg from another player's Common asset DNA.",
+      "price": 49,
+      "for_sale": true,
+      "family": "DNA 복제"
+    },
+    {
+      "id": 3611606832,
+      "name": "Steal DNA Uncommon",
+      "description": "Create an exact egg from another player's Uncommon asset DNA.",
+      "price": 79,
+      "for_sale": true,
+      "family": "DNA 복제"
+    },
+    {
+      "id": 3611606840,
+      "name": "Steal DNA Rare",
+      "description": "Create an exact egg from another player's Rare asset DNA.",
+      "price": 149,
+      "for_sale": true,
+      "family": "DNA 복제"
+    },
+    {
+      "id": 3611606843,
+      "name": "Steal DNA Epic",
+      "description": "Create an exact egg from another player's Epic asset DNA.",
+      "price": 249,
+      "for_sale": true,
+      "family": "DNA 복제"
+    },
+    {
+      "id": 3611606849,
+      "name": "Steal DNA Legendary",
+      "description": "Create an exact egg from another player's Legendary asset DNA.",
+      "price": 399,
+      "for_sale": true,
+      "family": "DNA 복제"
+    },
+    {
+      "id": 3611606854,
+      "name": "Steal DNA Mythic",
+      "description": "Create an exact egg from another player's Mythic asset DNA.",
+      "price": 599,
+      "for_sale": true,
+      "family": "DNA 복제"
+    },
+    {
+      "id": 3611606859,
+      "name": "Steal DNA Cosmic",
+      "description": "Create an exact egg from another player's Cosmic asset DNA.",
+      "price": 999,
+      "for_sale": true,
+      "family": "DNA 복제"
+    },
+    {
+      "id": 3611606864,
+      "name": "Steal DNA Secret",
+      "description": "Create an exact egg from another player's Secret asset DNA.",
+      "price": 1499,
+      "for_sale": true,
+      "family": "DNA 복제"
+    },
+    {
+      "id": 3611606875,
+      "name": "Steal DNA Eternal",
+      "description": "Create an exact egg from another player's Eternal asset DNA.",
+      "price": 2499,
+      "for_sale": true,
+      "family": "DNA 복제"
+    },
+    {
+      "id": 3611606880,
+      "name": "Steal DNA Divine",
+      "description": "Create an exact egg from another player's Divine asset DNA.",
+      "price": 4999,
+      "for_sale": true,
+      "family": "DNA 복제"
+    },
+    {
+      "id": 3611606887,
+      "name": "Instant Hatch (1)",
+      "description": "Instantly hatch an egg with up to 15 minutes remaining.",
+      "price": 9,
+      "for_sale": true,
+      "family": "부화·성장 단축"
+    },
+    {
+      "id": 3611606895,
+      "name": "Instant Hatch (2)",
+      "description": "Instantly hatch an egg with up to 30 minutes remaining.",
+      "price": 19,
+      "for_sale": true,
+      "family": "부화·성장 단축"
+    },
+    {
+      "id": 3611606898,
+      "name": "Instant Hatch (3)",
+      "description": "Instantly hatch an egg with up to 1 hour remaining.",
+      "price": 29,
+      "for_sale": true,
+      "family": "부화·성장 단축"
+    },
+    {
+      "id": 3611606901,
+      "name": "Instant Hatch (4)",
+      "description": "Instantly hatch an egg with up to 2 hours remaining.",
+      "price": 39,
+      "for_sale": true,
+      "family": "부화·성장 단축"
+    },
+    {
+      "id": 3611606906,
+      "name": "Instant Hatch (5)",
+      "description": "Instantly hatch an egg with up to 3 hours remaining.",
+      "price": 69,
+      "for_sale": true,
+      "family": "부화·성장 단축"
+    },
+    {
+      "id": 3611606912,
+      "name": "Instant Hatch (6)",
+      "description": "Instantly hatch an egg with up to 4 hours remaining.",
+      "price": 99,
+      "for_sale": true,
+      "family": "부화·성장 단축"
+    },
+    {
+      "id": 3611606918,
+      "name": "Instant Hatch (7)",
+      "description": "Instantly hatch an egg with up to 6 hours remaining.",
+      "price": 149,
+      "for_sale": true,
+      "family": "부화·성장 단축"
+    },
+    {
+      "id": 3611606926,
+      "name": "Instant Hatch (8)",
+      "description": "Instantly hatch an egg with up to 8 hours remaining.",
+      "price": 199,
+      "for_sale": true,
+      "family": "부화·성장 단축"
+    },
+    {
+      "id": 3611606930,
+      "name": "Instant Hatch (9)",
+      "description": "Instantly hatch an egg with up to 10 hours remaining.",
+      "price": 189,
+      "for_sale": true,
+      "family": "부화·성장 단축"
+    },
+    {
+      "id": 3611606938,
+      "name": "Instant Hatch (10)",
+      "description": "Instantly hatch an egg with up to 12 hours remaining.",
+      "price": 299,
+      "for_sale": true,
+      "family": "부화·성장 단축"
+    },
+    {
+      "id": 3611613592,
+      "name": "INSTANT GROW ALL!",
+      "description": "",
+      "price": 199,
+      "for_sale": true,
+      "family": "부화·성장 단축"
+    },
+    {
+      "id": 3612508008,
+      "name": "Speed 5 Minutes",
+      "description": "",
+      "price": 90,
+      "for_sale": true,
+      "family": "속도 관련"
+    },
+    {
+      "id": 3612508088,
+      "name": "Speed 30 Minutes",
+      "description": "",
+      "price": 120,
+      "for_sale": true,
+      "family": "속도 관련"
+    },
+    {
+      "id": 3612508192,
+      "name": "Speed 1 Hour",
+      "description": "",
+      "price": 250,
+      "for_sale": true,
+      "family": "속도 관련"
+    },
+    {
+      "id": 3612508244,
+      "name": "Speed 4 Hours",
+      "description": "",
+      "price": 499,
+      "for_sale": true,
+      "family": "속도 관련"
+    },
+    {
+      "id": 3709207454,
+      "name": "Luck Boost 1",
+      "description": "",
+      "price": 49,
+      "for_sale": true,
+      "family": "기타·설명 확인 필요"
+    },
+    {
+      "id": 3709207509,
+      "name": "Luck Boost 2",
+      "description": "",
+      "price": 99,
+      "for_sale": true,
+      "family": "기타·설명 확인 필요"
+    },
+    {
+      "id": 3709207563,
+      "name": "Luck Boost 3",
+      "description": "",
+      "price": 199,
+      "for_sale": true,
+      "family": "기타·설명 확인 필요"
+    },
+    {
+      "id": 3709963353,
+      "name": "2x Earnings",
+      "description": "",
+      "price": 99,
+      "for_sale": true,
+      "family": "기타·설명 확인 필요"
+    },
+    {
+      "id": 3710888247,
+      "name": "Rift Refresh",
+      "description": "",
+      "price": 49,
+      "for_sale": true,
+      "family": "기타·설명 확인 필요"
+    },
+    {
+      "id": 3711313393,
+      "name": "[AD] RVB Control",
+      "description": "No reward assignment - hides the RV Billboard",
+      "price": null,
+      "for_sale": false,
+      "family": "광고 표기"
+    },
+    {
+      "id": 3711313465,
+      "name": "[AD] 2x Cash Reward",
+      "description": "Gives a one time reward of 2X your current earnings/second for (30) seconds.",
+      "price": null,
+      "for_sale": false,
+      "family": "광고 표기"
+    },
+    {
+      "id": 3711313519,
+      "name": "[AD] 4x Cash Reward",
+      "description": "Gives a one time reward of 2X your current earnings/second for (30) seconds.",
+      "price": null,
+      "for_sale": false,
+      "family": "광고 표기"
+    },
+    {
+      "id": 3712487399,
+      "name": "Moonbloom Trail",
+      "description": "",
+      "price": 899,
+      "for_sale": true,
+      "family": "훈련기·트레일 해금"
+    },
+    {
+      "id": 3712487576,
+      "name": "Astral Treadmill",
+      "description": "Unlock the Astral Treadmill.",
+      "price": 1170,
+      "for_sale": true,
+      "family": "훈련기·트레일 해금"
+    },
+    {
+      "id": 3713243987,
+      "name": "Sample Pack 1",
+      "description": "",
+      "price": 1,
+      "for_sale": true,
+      "family": "기타·설명 확인 필요"
+    },
+    {
+      "id": 3713244009,
+      "name": "Sample Pack 2",
+      "description": "",
+      "price": 1,
+      "for_sale": true,
+      "family": "기타·설명 확인 필요"
+    },
+    {
+      "id": 3713244032,
+      "name": "Sample Pack 3",
+      "description": "",
+      "price": 1,
+      "for_sale": true,
+      "family": "기타·설명 확인 필요"
+    },
+    {
+      "id": 3714309175,
+      "name": "Sample Pack 4",
+      "description": "",
+      "price": 1,
+      "for_sale": true,
+      "family": "기타·설명 확인 필요"
+    },
+    {
+      "id": 3714369091,
+      "name": "[AD] 2x Egg Growth (5 Min)",
+      "description": "",
+      "price": null,
+      "for_sale": false,
+      "family": "광고 표기"
+    },
+    {
+      "id": 3714500805,
+      "name": "Cash Pack I",
+      "description": "",
+      "price": 39,
+      "for_sale": true,
+      "family": "재화"
+    },
+    {
+      "id": 3714500817,
+      "name": "Cash Pack II",
+      "description": "",
+      "price": 75,
+      "for_sale": true,
+      "family": "재화"
+    },
+    {
+      "id": 3714500825,
+      "name": "Cash Pack III",
+      "description": "",
+      "price": 189,
+      "for_sale": true,
+      "family": "재화"
+    },
+    {
+      "id": 3714500832,
+      "name": "Cash Pack IV",
+      "description": "",
+      "price": 375,
+      "for_sale": true,
+      "family": "재화"
+    },
+    {
+      "id": 3714500837,
+      "name": "Cash Pack V",
+      "description": "",
+      "price": 599,
+      "for_sale": true,
+      "family": "재화"
+    },
+    {
+      "id": 3716090292,
+      "name": "Guardian Treadmill",
+      "description": "",
+      "price": 1315,
+      "for_sale": true,
+      "family": "훈련기·트레일 해금"
+    },
+    {
+      "id": 3717079594,
+      "name": "1 Star",
+      "description": "Get 1 Star from the Star Handler!",
+      "price": 399,
+      "for_sale": true,
+      "family": "기타·설명 확인 필요"
+    },
+    {
+      "id": 3717079596,
+      "name": "3 Stars",
+      "description": "Get 3 Stars from the Star Handler!",
+      "price": 899,
+      "for_sale": true,
+      "family": "기타·설명 확인 필요"
+    },
+    {
+      "id": 3717079601,
+      "name": "5 Stars",
+      "description": "Get 5 Stars from the Star Handler!",
+      "price": 1399,
+      "for_sale": true,
+      "family": "기타·설명 확인 필요"
+    },
+    {
+      "id": 3717648487,
+      "name": "2x Trophies",
+      "description": "Earn double Trophies from every race. Forever!",
+      "price": 299,
+      "for_sale": true,
+      "family": "기타·설명 확인 필요"
+    },
+    {
+      "id": 3729087809,
+      "name": "Alien Trail",
+      "description": "",
+      "price": 1999,
+      "for_sale": true,
+      "family": "훈련기·트레일 해금"
+    },
+    {
+      "id": 3729092519,
+      "name": "Alien Treadmill",
+      "description": "",
+      "price": 2999,
+      "for_sale": true,
+      "family": "훈련기·트레일 해금"
+    },
+    {
+      "id": 3729162379,
+      "name": "[Crystal] Limited Egg x1",
+      "description": "",
+      "price": 99,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3730694160,
+      "name": "Shop Reroll",
+      "description": "",
+      "price": 49,
+      "for_sale": true,
+      "family": "기타·설명 확인 필요"
+    },
+    {
+      "id": 3734030161,
+      "name": "[AD] HUD Reward",
+      "description": "",
+      "price": null,
+      "for_sale": false,
+      "family": "광고 표기"
+    },
+    {
+      "id": 3710352195,
+      "name": "[Monster] Limited Egg x1",
+      "description": "",
+      "price": 99,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3710352270,
+      "name": "[Monster] Limited Egg x3",
+      "description": "",
+      "price": 249,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3710352297,
+      "name": "[Monster] Limited Egg x10",
+      "description": "",
+      "price": 799,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3710352345,
+      "name": "[Monster] Limited Egg x50",
+      "description": "",
+      "price": 3499,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3712138341,
+      "name": "[GIFT] X2 MONEY!",
+      "description": "",
+      "price": 299,
+      "for_sale": true,
+      "family": "선물 표기"
+    },
+    {
+      "id": 3712138389,
+      "name": "[GIFT] X2 GROWTH SPEED!",
+      "description": "",
+      "price": 467,
+      "for_sale": true,
+      "family": "선물 표기"
+    },
+    {
+      "id": 3712476038,
+      "name": "[Luminous] Limited Egg x1",
+      "description": "",
+      "price": 99,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3712476039,
+      "name": "[Luminous] Limited Egg x3",
+      "description": "",
+      "price": 249,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3712476044,
+      "name": "[Luminous] Limited Egg x10",
+      "description": "",
+      "price": 799,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3712476050,
+      "name": "[Luminous] Limited Egg x50",
+      "description": "",
+      "price": 3499,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3714749344,
+      "name": "[Extinction] Limited Egg x1",
+      "description": "",
+      "price": 99,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3714749375,
+      "name": "[Extinction] Limited Egg x3",
+      "description": "",
+      "price": 249,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3714749397,
+      "name": "[Extinction] Limited Egg x10",
+      "description": "",
+      "price": 799,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3714749414,
+      "name": "[Extinction] Limited Egg x50",
+      "description": "",
+      "price": 3499,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3718848856,
+      "name": "[Halloween] Limited Egg x1",
+      "description": "",
+      "price": 99,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3718848909,
+      "name": "[Halloween] Limited Egg x3",
+      "description": "",
+      "price": 249,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3718848926,
+      "name": "[Halloween] Limited Egg x10",
+      "description": "",
+      "price": 799,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3718848956,
+      "name": "[Halloween] Limited Egg x50",
+      "description": "",
+      "price": 3499,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3718849262,
+      "name": "[Gift][Halloween] Limited Egg x1",
+      "description": "",
+      "price": 99,
+      "for_sale": true,
+      "family": "선물 표기"
+    },
+    {
+      "id": 3718849356,
+      "name": "[Gift][Halloween] Limited Egg x3",
+      "description": "",
+      "price": 249,
+      "for_sale": true,
+      "family": "선물 표기"
+    },
+    {
+      "id": 3718849452,
+      "name": "[Gift][Halloween] Limited Egg x10",
+      "description": "",
+      "price": 799,
+      "for_sale": true,
+      "family": "선물 표기"
+    },
+    {
+      "id": 3718849572,
+      "name": "[Gift][Halloween] Limited Egg x50",
+      "description": "",
+      "price": 3499,
+      "for_sale": true,
+      "family": "선물 표기"
+    },
+    {
+      "id": 3724663277,
+      "name": "[EXCLUSIVE] Burnin' Shell",
+      "description": "",
+      "price": 999,
+      "for_sale": true,
+      "family": "기타·설명 확인 필요"
+    },
+    {
+      "id": 3729162397,
+      "name": "[Crystal] Limited Egg x3",
+      "description": "",
+      "price": 249,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3729162410,
+      "name": "[Crystal] Limited Egg x10",
+      "description": "",
+      "price": 799,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3729162428,
+      "name": "[Crystal] Limited Egg x50",
+      "description": "",
+      "price": 3499,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3733948793,
+      "name": "[Royal] Limited Egg x1",
+      "description": "",
+      "price": 99,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3733948795,
+      "name": "[Royal] Limited Egg x3",
+      "description": "",
+      "price": 249,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3733948796,
+      "name": "[Royal] Limited Egg x10",
+      "description": "",
+      "price": 799,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    },
+    {
+      "id": 3733948798,
+      "name": "[Royal] Limited Egg x50",
+      "description": "",
+      "price": 3499,
+      "for_sale": true,
+      "family": "한정 알 묶음"
+    }
+  ],
+  "badges": [
+    {
+      "id": 2590480615884365,
+      "name": "WELCOME!",
+      "enabled": true
+    },
+    {
+      "id": 4448343437950888,
+      "name": "Hatched Eternal!",
+      "enabled": true
+    },
+    {
+      "id": 383815774941459,
+      "name": "Hatched Secret!",
+      "enabled": true
+    },
+    {
+      "id": 1521646775064072,
+      "name": "Hatched Divine!",
+      "enabled": true
+    },
+    {
+      "id": 1701163841407856,
+      "name": "Divine Trail!",
+      "enabled": true
+    },
+    {
+      "id": 2940582970403757,
+      "name": "Angelic Treadmill!",
+      "enabled": true
+    },
+    {
+      "id": 1123072533658443,
+      "name": "The Hollow 26",
+      "enabled": true
+    },
+    {
+      "id": 4147949174938817,
+      "name": "The Jonas Brother Concert",
+      "enabled": true
+    }
+  ],
+  "source_urls": [
+    "https://apis.roblox.com/developer-products/v2/universes/10563114921/developerproducts?limit=100",
+    "https://badges.roblox.com/v1/universes/10563114921/badges?limit=100&sortOrder=Asc"
+  ]
+}

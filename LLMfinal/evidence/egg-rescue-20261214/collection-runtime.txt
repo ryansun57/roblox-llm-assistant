@@ -1,0 +1,9 @@
+2026-12-14T16:19:10.054Z,65.054146,67f4,6,Info [FLog::CreatorOutput] [BM-COLLECTION] PASS hatch/collection egg=1 pets=1
+2026-12-14T16:19:17.301Z,72.301888,765c,6,Info [FLog::CreatorOutput] [BM-COLLECTION] PASS online bank accrual and collection
+2026-12-14T16:19:41.385Z,96.385780,4d28,6,Info [FLog::CreatorOutput] [BM-COLLECTION] PASS hatch/collection egg=1 pets=2
+2026-12-14T16:19:41.385Z,96.385780,4d28,6,Info [FLog::CreatorOutput] [BM-COLLECTION] PASS duplicate species increments count/rate, not unique
+2026-12-14T16:20:10.133Z,125.133072,13f0,6,Info [FLog::CreatorOutput] [BM-COLLECTION] PASS hatch/collection egg=2 pets=3
+2026-12-14T16:20:40.866Z,155.866974,13f0,6,Info [FLog::CreatorOutput] [BM-COLLECTION] PASS hatch/collection egg=3 pets=4
+2026-12-14T16:20:40.866Z,155.866974,13f0,6,Info [FLog::CreatorOutput] [BM-COLLECTION] PASS three species and three pet models
+2026-12-14T16:20:55.382Z,170.382217,4d94,6,Info [FLog::CreatorOutput] [BM-COLLECTION] PASS capped upgrade, goal reward exactly once
+2026-12-14T16:20:57.232Z,172.232285,6c68,6,Info [FLog::CreatorOutput] [BM-COLLECTION] COMPLETE collection/income/upgrade-goal; UI manual tap, multiplayer and bank-cap timing remain separate checks

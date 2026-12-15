@@ -1,0 +1,17 @@
+"""Finite read-only status/results for prompt ablation."""
+import json
+from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
+from pathlib import Path
+ROOT=Path(__file__).resolve().parent/'outputs'
+class Handler(BaseHTTPRequestHandler):
+    def do_GET(self):
+        data={'app':'buildmate-grounding-check-v1'}
+        if self.path=='/status':
+            p=ROOT/'status.json';data.update(json.loads(p.read_text(encoding='utf-8')) if p.exists() else {'status':'not_started'})
+        elif self.path=='/results':
+            p=ROOT/'answers.json';data['report']=json.loads(p.read_text(encoding='utf-8')) if p.exists() else None
+            p=ROOT/'run.log';data['log_tail']=p.read_bytes()[-10000:].decode('utf-8',errors='replace') if p.exists() else ''
+        else:self.send_error(404);return
+        body=json.dumps(data,ensure_ascii=False).encode();self.send_response(200);self.send_header('Content-Type','application/json');self.send_header('Content-Length',str(len(body)));self.send_header('Cache-Control','no-store');self.end_headers();self.wfile.write(body)
+    def log_message(self,*args):pass
+if __name__=='__main__':ThreadingHTTPServer(('127.0.0.1',8898),Handler).serve_forever()

@@ -1,0 +1,70 @@
+{
+  "http_status": 200,
+  "answer": "## 역할·라운드 경쟁 · 수익화 제안\n\n### 대기 공간 장식 패스\n\n**구매 가치**: 개인 전시 장식을 바꾸는 대기 공간의 역할 배정과 회차 승리 조건은 동일하다.\n\n**노출 시점**: 첫 기본 보상을 경험한 뒤 사용자가 직접 상점을 열었을 때 미리보기와 함께 제안한다.\n\n**검증 방법**: 같은 행동을 무료·유료 외형으로 각각 수행해 시간·보상·판정이 같은지 확인하고 외형 차이만 남긴다.\n\n**구매 종류**: 일회 구매 게임패스 제안.\n\n**무료 이용자 영향**: 외형만 달라지며 이동·수입·성장·승패와 무료 핵심 진행은 동일하게 설계한다.\n\n### 승리 표현 패스\n\n**구매 가치**: 회차 결과 화면의 포즈와 색 효과를 바꾸는 것은 숨겨진 정보나 생존 능력을 제공하지 않는다.\n\n**노출 시점**: 핵심 행동을 한 번 성공한 뒤 선택형 꾸미기 목록에서 연출 미리보기를 제공한다.\n\n**검증 방법**: 연출을 켜고 끈 조건에서 결과와 조작 시야를 비교한다. 효과가 다른 사람의 플레이를 방해하지 않는지도 확인한다.\n\n**구매 종류**: 일회 구매 게임패스 제안.\n\n**무료 이용자 영향**: 외형만 달라지며 이동·수입·성장·승패와 무료 핵심 진행은 동일하게 설계한다.\n\n이 내용은 참고 유형을 바탕으로 한 설계 제안입니다. 실제 흥행 원인·유지율·매출은 검증하지 않았습니다.",
+  "source": "type_analysis_llm",
+  "mode": "type_analysis",
+  "intent": "bm",
+  "guide_id": "round",
+  "reference_place_ids": [
+    142823291,
+    9872472334,
+    18687417158,
+    893973440,
+    4580204640
+  ],
+  "sources": [
+    {
+      "title": "Murder Mystery 2",
+      "url": "https://www.roblox.com/games/142823291",
+      "kind": "game"
+    },
+    {
+      "title": "[🦃] Evade",
+      "url": "https://www.roblox.com/games/9872472334",
+      "kind": "game"
+    },
+    {
+      "title": "Forsaken",
+      "url": "https://www.roblox.com/games/18687417158",
+      "kind": "game"
+    },
+    {
+      "title": "🎃Flee the Facility🍁",
+      "url": "https://www.roblox.com/games/893973440",
+      "kind": "game"
+    },
+    {
+      "title": "🔪Survive the Killer!",
+      "url": "https://www.roblox.com/games/4580204640",
+      "kind": "game"
+    },
+    {
+      "title": "게임패스",
+      "url": "https://create.roblox.com/docs/production/monetization/passes",
+      "kind": "documentation"
+    },
+    {
+      "title": "개발자 상품·영수증 처리",
+      "url": "https://create.roblox.com/docs/production/monetization/developer-products",
+      "kind": "documentation"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 664,
+    "completion_tokens": 250,
+    "total_tokens": 914
+  },
+  "model_called": true,
+  "quality_retry": false,
+  "seconds": 2.0,
+  "finish_reason": "stop",
+  "checks": {
+    "studio_execution": "not_performed",
+    "analysis_validity": "authored_hypotheses_not_measured",
+    "semantic_correctness": "requires_review",
+    "review_flags": []
+  },
+  "generated_utc": "2026-11-26T00:16:55.223858+00:00",
+  "case_id": "round-bm",
+  "elapsed_seconds": 2.02
+}

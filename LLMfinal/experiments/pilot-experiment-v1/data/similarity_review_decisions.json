@@ -1,0 +1,542 @@
+[
+  {
+    "eval": "dev20-party-teleport",
+    "candidate": "pilot50-horror-objectives",
+    "similarity": 0.365,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "파티 이동 부분 실패와 단서 수집은 다른 작업. 공유 표현은 협동·설계 요청 문구다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-npc-repath",
+    "candidate": "pilot50-ready-vote",
+    "similarity": 0.35,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "길찾기 막힘·재탐색 작업이며 준비 투표·근접 공격·이동 이상 탐지의 코드나 질문 복제가 아니다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-npc-repath",
+    "candidate": "pilot50-revive-channel",
+    "similarity": 0.366,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "길찾기 막힘·재탐색 작업이며 준비 투표·근접 공격·이동 이상 탐지의 코드나 질문 복제가 아니다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-npc-repath",
+    "candidate": "pilot50-upgrade-price",
+    "similarity": 0.359,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "길찾기 막힘·재탐색 작업이며 준비 투표·근접 공격·이동 이상 탐지의 코드나 질문 복제가 아니다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-npc-repath",
+    "candidate": "pilot50-receipt-idempotency",
+    "similarity": 0.362,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "길찾기 막힘·재탐색 작업이며 준비 투표·근접 공격·이동 이상 탐지의 코드나 질문 복제가 아니다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-npc-repath",
+    "candidate": "pilot50-melee-hitbox",
+    "similarity": 0.397,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "길찾기 막힘·재탐색 작업이며 준비 투표·근접 공격·이동 이상 탐지의 코드나 질문 복제가 아니다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-npc-repath",
+    "candidate": "pilot50-trade-atomic",
+    "similarity": 0.368,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "길찾기 막힘·재탐색 작업이며 준비 투표·근접 공격·이동 이상 탐지의 코드나 질문 복제가 아니다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-npc-repath",
+    "candidate": "pilot50-movement-budget",
+    "similarity": 0.375,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "길찾기 막힘·재탐색 작업이며 준비 투표·근접 공격·이동 이상 탐지의 코드나 질문 복제가 아니다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-npc-repath",
+    "candidate": "pilot50-wave-completion",
+    "similarity": 0.351,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "길찾기 막힘·재탐색 작업이며 준비 투표·근접 공격·이동 이상 탐지의 코드나 질문 복제가 아니다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-ball-network-owner",
+    "candidate": "pilot50-snapshot-evidence",
+    "similarity": 0.361,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "물리 소유권과 득점 권한 문제이며 시장 CCU 스냅샷 주장 검증과 다른 작업이다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-badge-award",
+    "candidate": "pilot50-melee-hitbox",
+    "similarity": 0.415,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "외부 배지 서비스의 자격·실패 처리다. 근접 타격 판정과는 다른 작업이며 서버 자격 원칙만 공유한다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-tool-equip",
+    "candidate": "pilot50-melee-hitbox",
+    "similarity": 0.371,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "장비 허용 목록·소유권 작업으로 근접 판정·요청 ID 필터와 다르다. 서버 신뢰 경계 원칙은 공유한다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-tool-equip",
+    "candidate": "pilot50-request-dedup",
+    "similarity": 0.395,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "장비 허용 목록·소유권 작업으로 근접 판정·요청 ID 필터와 다르다. 서버 신뢰 경계 원칙은 공유한다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-pet-follow",
+    "candidate": "pilot50-bounded-pool",
+    "similarity": 0.351,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "펫 추종 복제 구조와 이펙트 풀은 다른 구현이다. 클라이언트 시각 효과 최적화라는 공통 원칙은 공유한다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-branch-choice",
+    "candidate": "pilot50-ready-vote",
+    "similarity": 0.4,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "임무 분기 선택의 고정 상태다. 준비 투표·관전·예약·경제 집계 질문과 같은 원형으로 보지 않았다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-branch-choice",
+    "candidate": "pilot50-spectator",
+    "similarity": 0.381,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "임무 분기 선택의 고정 상태다. 준비 투표·관전·예약·경제 집계 질문과 같은 원형으로 보지 않았다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-branch-choice",
+    "candidate": "pilot50-disconnect-grace",
+    "similarity": 0.371,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "임무 분기 선택의 고정 상태다. 준비 투표·관전·예약·경제 집계 질문과 같은 원형으로 보지 않았다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-branch-choice",
+    "candidate": "pilot50-soft-currency-ledger",
+    "similarity": 0.386,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "임무 분기 선택의 고정 상태다. 준비 투표·관전·예약·경제 집계 질문과 같은 원형으로 보지 않았다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-audio-settings",
+    "candidate": "pilot50-ready-vote",
+    "similarity": 0.354,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "오디오 그룹·음량 제어이며 준비 투표·관전·분해·이동·예약·실험 배정과 다른 기능이다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-audio-settings",
+    "candidate": "pilot50-spectator",
+    "similarity": 0.403,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "오디오 그룹·음량 제어이며 준비 투표·관전·분해·이동·예약·실험 배정과 다른 기능이다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-audio-settings",
+    "candidate": "pilot50-salvage-duplicates",
+    "similarity": 0.35,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "오디오 그룹·음량 제어이며 준비 투표·관전·분해·이동·예약·실험 배정과 다른 기능이다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-audio-settings",
+    "candidate": "pilot50-movement-budget",
+    "similarity": 0.362,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "오디오 그룹·음량 제어이며 준비 투표·관전·분해·이동·예약·실험 배정과 다른 기능이다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-audio-settings",
+    "candidate": "pilot50-disconnect-grace",
+    "similarity": 0.379,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "오디오 그룹·음량 제어이며 준비 투표·관전·분해·이동·예약·실험 배정과 다른 기능이다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-audio-settings",
+    "candidate": "pilot50-ab-assignment",
+    "similarity": 0.357,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "오디오 그룹·음량 제어이며 준비 투표·관전·분해·이동·예약·실험 배정과 다른 기능이다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-animation-failure",
+    "candidate": "pilot50-tutorial-order",
+    "similarity": 0.408,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "공격 애니메이션 실패와 서버 판정을 분리하는 작업. 튜토리얼·웨이브 완료의 답변 복제가 아니다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-animation-failure",
+    "candidate": "pilot50-wave-completion",
+    "similarity": 0.378,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "공격 애니메이션 실패와 서버 판정을 분리하는 작업. 튜토리얼·웨이브 완료의 답변 복제가 아니다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-asset-preload",
+    "candidate": "pilot50-ready-vote",
+    "similarity": 0.351,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "클라이언트 자산 로드 타임아웃과 로비 준비 투표는 다른 상태·서비스 문제다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-leaderboard-fetch",
+    "candidate": "pilot50-horror-objectives",
+    "similarity": 0.351,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "캐시된 전역 랭킹 조회가 핵심. 기존 로드 실패와 저장 서비스 실패 개념은 공유하지만 해당 후보는 제외했다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-leaderboard-fetch",
+    "candidate": "pilot50-ready-vote",
+    "similarity": 0.383,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "캐시된 전역 랭킹 조회가 핵심. 기존 로드 실패와 저장 서비스 실패 개념은 공유하지만 해당 후보는 제외했다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-leaderboard-fetch",
+    "candidate": "pilot50-craft-transaction",
+    "similarity": 0.373,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "캐시된 전역 랭킹 조회가 핵심. 기존 로드 실패와 저장 서비스 실패 개념은 공유하지만 해당 후보는 제외했다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-leaderboard-fetch",
+    "candidate": "pilot50-load-failure",
+    "similarity": 0.366,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "캐시된 전역 랭킹 조회가 핵심. 기존 로드 실패와 저장 서비스 실패 개념은 공유하지만 해당 후보는 제외했다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-leaderboard-fetch",
+    "candidate": "pilot50-connection-cleanup",
+    "similarity": 0.365,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "캐시된 전역 랭킹 조회가 핵심. 기존 로드 실패와 저장 서비스 실패 개념은 공유하지만 해당 후보는 제외했다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-map-vote-weight",
+    "candidate": "pilot50-revive-channel",
+    "similarity": 0.35,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "최근 맵 제외와 빈 후보 대체 정책이 핵심이다. 구조·제작과 다른 작업. 일반 추첨 패턴 학습은 공유될 수 있다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-map-vote-weight",
+    "candidate": "pilot50-craft-transaction",
+    "similarity": 0.368,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "최근 맵 제외와 빈 후보 대체 정책이 핵심이다. 구조·제작과 다른 작업. 일반 추첨 패턴 학습은 공유될 수 있다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-squad-spawn",
+    "candidate": "pilot50-mobile-action",
+    "similarity": 0.365,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "서버 팀별 스폰 위치가 핵심이며 모바일 입력·대화·가격·근접·큐·퀘스트·예약 문제와 다른 작업이다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-squad-spawn",
+    "candidate": "pilot50-skip-dialogue",
+    "similarity": 0.373,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "서버 팀별 스폰 위치가 핵심이며 모바일 입력·대화·가격·근접·큐·퀘스트·예약 문제와 다른 작업이다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-squad-spawn",
+    "candidate": "pilot50-upgrade-price",
+    "similarity": 0.354,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "서버 팀별 스폰 위치가 핵심이며 모바일 입력·대화·가격·근접·큐·퀘스트·예약 문제와 다른 작업이다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-squad-spawn",
+    "candidate": "pilot50-melee-hitbox",
+    "similarity": 0.391,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "서버 팀별 스폰 위치가 핵심이며 모바일 입력·대화·가격·근접·큐·퀘스트·예약 문제와 다른 작업이다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-squad-spawn",
+    "candidate": "pilot50-queue-cancel",
+    "similarity": 0.418,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "서버 팀별 스폰 위치가 핵심이며 모바일 입력·대화·가격·근접·큐·퀘스트·예약 문제와 다른 작업이다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-squad-spawn",
+    "candidate": "pilot50-quest-progress",
+    "similarity": 0.362,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "서버 팀별 스폰 위치가 핵심이며 모바일 입력·대화·가격·근접·큐·퀘스트·예약 문제와 다른 작업이다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-squad-spawn",
+    "candidate": "pilot50-disconnect-grace",
+    "similarity": 0.371,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "서버 팀별 스폰 위치가 핵심이며 모바일 입력·대화·가격·근접·큐·퀘스트·예약 문제와 다른 작업이다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-damage-over-time",
+    "candidate": "pilot50-ready-vote",
+    "similarity": 0.356,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "생명 주기를 고정한 지속 피해 취소 작업이다. 근접 공격과 전투 원칙, 리스폰 예제와 세대 개념은 공유된다. 독립 능력 증명으로 확대 해석하지 않는다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-damage-over-time",
+    "candidate": "pilot50-melee-hitbox",
+    "similarity": 0.385,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "생명 주기를 고정한 지속 피해 취소 작업이다. 근접 공격과 전투 원칙, 리스폰 예제와 세대 개념은 공유된다. 독립 능력 증명으로 확대 해석하지 않는다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-damage-over-time",
+    "candidate": "pilot50-wave-completion",
+    "similarity": 0.357,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "생명 주기를 고정한 지속 피해 취소 작업이다. 근접 공격과 전투 원칙, 리스폰 예제와 세대 개념은 공유된다. 독립 능력 증명으로 확대 해석하지 않는다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-touch-pickup",
+    "candidate": "pilot50-autosave-budget",
+    "similarity": 0.373,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "Touched 신체 부위 검증·획득 잠금 문제다. 전리품 단일 수령과 공통 멱등 원칙이 있으나 그 후보는 제외했다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-touch-pickup",
+    "candidate": "pilot50-loot-claim",
+    "similarity": 0.364,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "Touched 신체 부위 검증·획득 잠금 문제다. 전리품 단일 수령과 공통 멱등 원칙이 있으나 그 후보는 제외했다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-team-invite",
+    "candidate": "pilot50-revive-channel",
+    "similarity": 0.385,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "초대 대상·만료·소비를 한 작업으로 검증한다. 예약·요청 중복 같은 일반 상태 원칙은 공유하므로 완전히 새로운 개념 평가라고 주장하지 않는다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-team-invite",
+    "candidate": "pilot50-craft-transaction",
+    "similarity": 0.373,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "초대 대상·만료·소비를 한 작업으로 검증한다. 예약·요청 중복 같은 일반 상태 원칙은 공유하므로 완전히 새로운 개념 평가라고 주장하지 않는다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-team-invite",
+    "candidate": "pilot50-upgrade-price",
+    "similarity": 0.364,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "초대 대상·만료·소비를 한 작업으로 검증한다. 예약·요청 중복 같은 일반 상태 원칙은 공유하므로 완전히 새로운 개념 평가라고 주장하지 않는다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-team-invite",
+    "candidate": "pilot50-retry-backoff",
+    "similarity": 0.384,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "초대 대상·만료·소비를 한 작업으로 검증한다. 예약·요청 중복 같은 일반 상태 원칙은 공유하므로 완전히 새로운 개념 평가라고 주장하지 않는다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-team-invite",
+    "candidate": "pilot50-salvage-duplicates",
+    "similarity": 0.412,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "초대 대상·만료·소비를 한 작업으로 검증한다. 예약·요청 중복 같은 일반 상태 원칙은 공유하므로 완전히 새로운 개념 평가라고 주장하지 않는다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-team-invite",
+    "candidate": "pilot50-trade-atomic",
+    "similarity": 0.371,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "초대 대상·만료·소비를 한 작업으로 검증한다. 예약·요청 중복 같은 일반 상태 원칙은 공유하므로 완전히 새로운 개념 평가라고 주장하지 않는다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-team-invite",
+    "candidate": "pilot50-loot-claim",
+    "similarity": 0.358,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "초대 대상·만료·소비를 한 작업으로 검증한다. 예약·요청 중복 같은 일반 상태 원칙은 공유하므로 완전히 새로운 개념 평가라고 주장하지 않는다.",
+    "expert_cleared": false
+  },
+  {
+    "eval": "dev20-interaction-accessibility",
+    "candidate": "pilot50-mobile-action",
+    "similarity": 0.405,
+    "reviewer_type": "AI",
+    "review_date": "2026-11-23",
+    "decision": "no_direct_question_variant_identified_but_shared_patterns_acknowledged",
+    "notes": "접근성 대체 입력과 서버 조건 분리. 모바일 입력 후보는 별도 미검증으로 제외했다.",
+    "expert_cleared": false
+  }
+]

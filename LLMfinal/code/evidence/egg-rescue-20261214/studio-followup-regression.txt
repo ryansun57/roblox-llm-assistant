@@ -1,0 +1,52 @@
+...127.0.0.1 - - [15/Dec/2026 01:19:11] "POST /api/build/respond HTTP/1.1" 422 -
+.127.0.0.1 - - [15/Dec/2026 01:19:11] "POST /api/build/respond HTTP/1.1" 403 -
+.127.0.0.1 - - [15/Dec/2026 01:19:11] "POST /api/build/respond HTTP/1.1" 400 -
+.127.0.0.1 - - [15/Dec/2026 01:19:11] "POST /api/build/prepare HTTP/1.1" 200 -
+.127.0.0.1 - - [15/Dec/2026 01:19:11] "POST /api/build/respond HTTP/1.1" 200 -
+.127.0.0.1 - - [15/Dec/2026 01:19:11] "POST /api/build/respond HTTP/1.1" 503 -
+...............127.0.0.1 - - [15/Dec/2026 01:19:12] "POST /api/chat/respond HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 01:19:12] "POST /api/chat/respond HTTP/1.1" 200 -
+....................127.0.0.1 - - [15/Dec/2026 01:19:13] "POST /api/chat/respond HTTP/1.1" 200 -
+...127.0.0.1 - - [15/Dec/2026 01:19:13] "POST /api/chat/respond HTTP/1.1" 200 -
+.127.0.0.1 - - [15/Dec/2026 01:19:13] "POST /api/chat/respond HTTP/1.1" 403 -
+127.0.0.1 - - [15/Dec/2026 01:19:13] "GET /api/idea/status HTTP/1.1" 404 -
+127.0.0.1 - - [15/Dec/2026 01:19:13] "GET /data/guides.json HTTP/1.1" 404 -
+...127.0.0.1 - - [15/Dec/2026 01:19:13] "POST /api/chat/prepare HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 01:19:13] "POST /api/chat/prepare HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 01:19:13] "POST /api/chat/prepare HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 01:19:13] "POST /api/chat/prepare HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 01:19:13] "POST /api/chat/prepare HTTP/1.1" 400 -
+..127.0.0.1 - - [15/Dec/2026 01:19:13] "POST /api/chat/respond HTTP/1.1" 200 -
+.127.0.0.1 - - [15/Dec/2026 01:19:13] "POST /api/chat/respond HTTP/1.1" 502 -
+....127.0.0.1 - - [15/Dec/2026 01:19:13] "POST /api/chat/respond HTTP/1.1" 200 -
+.127.0.0.1 - - [15/Dec/2026 01:19:13] "POST /api/chat/respond HTTP/1.1" 502 -
+.127.0.0.1 - - [15/Dec/2026 01:19:13] "POST /api/chat/respond HTTP/1.1" 200 -
+......127.0.0.1 - - [15/Dec/2026 01:19:14] "POST /api/chat/respond HTTP/1.1" 200 -
+....127.0.0.1 - - [15/Dec/2026 01:19:14] "POST /api/chat/respond HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 01:19:14] "POST /api/chat/respond HTTP/1.1" 400 -
+..........127.0.0.1 - - [15/Dec/2026 01:19:15] "POST /api/idea/analyze HTTP/1.1" 429 -
+127.0.0.1 - - [15/Dec/2026 01:19:15] "GET /api/idea/status HTTP/1.1" 200 -
+.127.0.0.1 - - [15/Dec/2026 01:19:15] "POST /api/idea/analyze HTTP/1.1" 403 -
+127.0.0.1 - - [15/Dec/2026 01:19:15] "GET /data/guides.json HTTP/1.1" 404 -
+..127.0.0.1 - - [15/Dec/2026 01:19:15] "POST /api/idea/prepare HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 01:19:15] "POST /api/idea/prepare HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 01:19:15] "POST /api/idea/prepare HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 01:19:15] "POST /api/idea/prepare HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 01:19:15] "POST /api/idea/prepare HTTP/1.1" 400 -
+.127.0.0.1 - - [15/Dec/2026 01:19:15] "POST /api/idea/analyze HTTP/1.1" 200 -
+...127.0.0.1 - - [15/Dec/2026 01:19:15] "POST /api/idea/analyze HTTP/1.1" 502 -
+....127.0.0.1 - - [15/Dec/2026 01:19:16] "POST /api/chat/respond HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 01:19:16] "POST /api/chat/respond HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 01:19:16] "POST /api/chat/respond HTTP/1.1" 400 -
+.127.0.0.1 - - [15/Dec/2026 01:19:16] "POST /api/chat/respond HTTP/1.1" 503 -
+.127.0.0.1 - - [15/Dec/2026 01:19:16] "POST /api/chat/respond HTTP/1.1" 200 -
+....127.0.0.1 - - [15/Dec/2026 01:19:19] "POST /api/chat/respond HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 01:19:19] "POST /api/chat/respond HTTP/1.1" 502 -
+.........127.0.0.1 - - [15/Dec/2026 01:19:20] "POST /api/chat/respond HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 01:19:20] "POST /api/chat/respond HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 01:19:20] "POST /api/chat/respond HTTP/1.1" 200 -
+...
+----------------------------------------------------------------------
+Ran 108 tests in 9.317s
+
+OK

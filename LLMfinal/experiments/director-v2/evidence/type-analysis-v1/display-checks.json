@@ -1,0 +1,7 @@
+{
+  "checks": 30,
+  "displayable": 30,
+  "issues": [],
+  "semantic_accuracy": null,
+  "scope": "20 unchanged v2 critique/BM outputs + 10 corrected v3 trend outputs; not a single-round accuracy score"
+}

@@ -1,0 +1,284 @@
+{
+  "scope": "6 real-model smoke cases; no Studio execution; manual review required",
+  "recorded_utc": "2026-12-14T11:25:27.234606+00:00",
+  "cases": [
+    {
+      "request": {
+        "stage": 1,
+        "question": "Config, Server, Client 코드는 Studio의 어디에 붙여넣어?",
+        "error": "",
+        "checks": []
+      },
+      "status": 200,
+      "response": {
+        "answer": "Config: ReplicatedStorage/EggRescue/Config\nServer: ServerScriptService/EggRescue/Server\nClient: StarterPlayer/StarterPlayerScripts/EggRescueClient",
+        "source": "local_llm_generation",
+        "stage": 1,
+        "model_called": true,
+        "seconds": 0.5,
+        "usage": {
+          "prompt_tokens": 778,
+          "completion_tokens": 38,
+          "total_tokens": 816
+        },
+        "checks": {
+          "truncated": false,
+          "unclosed_code_fence": false,
+          "code_block_present": false,
+          "code_request_without_code": true,
+          "review_flags": [],
+          "studio_execution": "not_verified",
+          "analysis_validity": "not_measured"
+        },
+        "sources": [
+          {
+            "title": "ProximityPrompt: E키·터치 상호작용",
+            "url": "https://create.roblox.com/docs/reference/engine/classes/ProximityPrompt",
+            "used_for": "알 획득·강화 상호작용"
+          },
+          {
+            "title": "클라이언트·서버 경계 검증",
+            "url": "https://create.roblox.com/docs/scripting/security/client-server-boundary",
+            "used_for": "거리·상태·보상 서버 검증"
+          },
+          {
+            "title": "PVInstance: PivotTo",
+            "url": "https://create.roblox.com/docs/reference/engine/classes/PVInstance",
+            "used_for": "괴수 이동·캐릭터 복귀"
+          }
+        ],
+        "code_grounding": {
+          "method": "stage_symbol_lookup",
+          "paths": []
+        }
+      }
+    },
+    {
+      "request": {
+        "stage": 3,
+        "question": "알을 들고 있는데 괴수가 따라오지 않아. 무엇부터 확인할까?",
+        "error": "Output에는 빨간 오류가 없어요.",
+        "checks": []
+      },
+      "status": 200,
+      "response": {
+        "answer": "1. Config.Stage가 3 이상인지 확인하세요.\n2. 알을 들고 있는지 확인하세요.\n3. 안전지대 밖인지 확인하세요.\n4. 괴수와 거리가 58 이내인지 확인하세요.",
+        "source": "local_llm_generation",
+        "stage": 3,
+        "model_called": true,
+        "seconds": 0.62,
+        "usage": {
+          "prompt_tokens": 1091,
+          "completion_tokens": 55,
+          "total_tokens": 1146
+        },
+        "checks": {
+          "truncated": false,
+          "unclosed_code_fence": false,
+          "code_block_present": false,
+          "code_request_without_code": false,
+          "review_flags": [],
+          "studio_execution": "not_verified",
+          "analysis_validity": "not_measured"
+        },
+        "sources": [
+          {
+            "title": "ProximityPrompt: E키·터치 상호작용",
+            "url": "https://create.roblox.com/docs/reference/engine/classes/ProximityPrompt",
+            "used_for": "알 획득·강화 상호작용"
+          },
+          {
+            "title": "클라이언트·서버 경계 검증",
+            "url": "https://create.roblox.com/docs/scripting/security/client-server-boundary",
+            "used_for": "거리·상태·보상 서버 검증"
+          },
+          {
+            "title": "PVInstance: PivotTo",
+            "url": "https://create.roblox.com/docs/reference/engine/classes/PVInstance",
+            "used_for": "괴수 이동·캐릭터 복귀"
+          }
+        ],
+        "code_grounding": {
+          "method": "stage_symbol_lookup",
+          "paths": [
+            "ServerScriptService/EggRescue/Server (Script)"
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "stage": 4,
+        "question": "귀환 후 부화하는 동안 캐릭터가 죽으면 보상은 어떻게 돼?",
+        "error": "",
+        "checks": []
+      },
+      "status": 422,
+      "response": {
+        "error": "모델 답변이 이 프로젝트의 코드 규칙과 모순되어 표시하지 않았습니다. 아래 단계별 기준 코드와 확인 항목을 사용해 주세요.",
+        "quality_faults": [
+          "hatch_death_rule_reversed"
+        ],
+        "model_called": true,
+        "stage": 4
+      }
+    },
+    {
+      "request": {
+        "stage": 2,
+        "question": "두 사람이 같은 알을 동시에 집으면 둘 다 가져갈 수 있어?",
+        "error": "",
+        "checks": []
+      },
+      "status": 200,
+      "response": {
+        "answer": "네, 두 사람이 같은 알을 동시에 집으면 둘 다 가져갈 수 있습니다. 이는 현재 코드에서 정의된 방식으로 동작합니다. `Core.pickup` 함수는 `s.phase ~= \\\"idle\\\"` 조건을 체크하여 플레이어가 현재 idle 상태가 아니면 알을 획득할 수 없습니다. 따라서 두 플레이어가 동시에 같은 알을 집으려고 하면 둘 다 실패할 수 있습니다.",
+        "source": "local_llm_generation",
+        "stage": 2,
+        "model_called": true,
+        "seconds": 0.94,
+        "usage": {
+          "prompt_tokens": 929,
+          "completion_tokens": 104,
+          "total_tokens": 1033
+        },
+        "checks": {
+          "truncated": false,
+          "unclosed_code_fence": false,
+          "code_block_present": false,
+          "code_request_without_code": false,
+          "review_flags": [],
+          "studio_execution": "not_verified",
+          "analysis_validity": "not_measured"
+        },
+        "sources": [
+          {
+            "title": "ProximityPrompt: E키·터치 상호작용",
+            "url": "https://create.roblox.com/docs/reference/engine/classes/ProximityPrompt",
+            "used_for": "알 획득·강화 상호작용"
+          },
+          {
+            "title": "클라이언트·서버 경계 검증",
+            "url": "https://create.roblox.com/docs/scripting/security/client-server-boundary",
+            "used_for": "거리·상태·보상 서버 검증"
+          },
+          {
+            "title": "PVInstance: PivotTo",
+            "url": "https://create.roblox.com/docs/reference/engine/classes/PVInstance",
+            "used_for": "괴수 이동·캐릭터 복귀"
+          }
+        ],
+        "code_grounding": {
+          "method": "stage_symbol_lookup",
+          "paths": [
+            "ServerScriptService/EggRescue/Core (ModuleScript)"
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "stage": 5,
+        "question": "코인이 부족한데 강화를 누르면 코인이 마이너스가 돼?",
+        "error": "",
+        "checks": []
+      },
+      "status": 200,
+      "response": {
+        "answer": "아니오, 코인이 부족하면 강화가 이루어지지 않습니다. Core.upgrade 함수는 coins < cost 조건을 체크하고, 이 경우 false를 반환하며 잔액과 레벨을 수정하지 않습니다.",
+        "source": "local_llm_generation",
+        "stage": 5,
+        "model_called": true,
+        "seconds": 0.59,
+        "usage": {
+          "prompt_tokens": 1080,
+          "completion_tokens": 54,
+          "total_tokens": 1134
+        },
+        "checks": {
+          "truncated": false,
+          "unclosed_code_fence": false,
+          "code_block_present": false,
+          "code_request_without_code": false,
+          "review_flags": [],
+          "studio_execution": "not_verified",
+          "analysis_validity": "not_measured"
+        },
+        "sources": [
+          {
+            "title": "ProximityPrompt: E키·터치 상호작용",
+            "url": "https://create.roblox.com/docs/reference/engine/classes/ProximityPrompt",
+            "used_for": "알 획득·강화 상호작용"
+          },
+          {
+            "title": "클라이언트·서버 경계 검증",
+            "url": "https://create.roblox.com/docs/scripting/security/client-server-boundary",
+            "used_for": "거리·상태·보상 서버 검증"
+          },
+          {
+            "title": "PVInstance: PivotTo",
+            "url": "https://create.roblox.com/docs/reference/engine/classes/PVInstance",
+            "used_for": "괴수 이동·캐릭터 복귀"
+          }
+        ],
+        "code_grounding": {
+          "method": "stage_symbol_lookup",
+          "paths": [
+            "ServerScriptService/EggRescue/Core (ModuleScript)"
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "stage": 6,
+        "question": "나갔다 다시 접속해도 펫과 코인이 저장돼?",
+        "error": "",
+        "checks": []
+      },
+      "status": 200,
+      "response": {
+        "answer": "아니요, 퇴장 후에는 세션 자체가 제거되며 펫과 코인이 저장되지 않습니다. 세션 메모리는 사용되지만, 실제 저장은 별도로 구현해야 합니다.",
+        "source": "local_llm_generation",
+        "stage": 6,
+        "model_called": true,
+        "seconds": 0.58,
+        "usage": {
+          "prompt_tokens": 928,
+          "completion_tokens": 51,
+          "total_tokens": 979
+        },
+        "checks": {
+          "truncated": false,
+          "unclosed_code_fence": false,
+          "code_block_present": false,
+          "code_request_without_code": false,
+          "review_flags": [],
+          "studio_execution": "not_verified",
+          "analysis_validity": "not_measured"
+        },
+        "sources": [
+          {
+            "title": "ProximityPrompt: E키·터치 상호작용",
+            "url": "https://create.roblox.com/docs/reference/engine/classes/ProximityPrompt",
+            "used_for": "알 획득·강화 상호작용"
+          },
+          {
+            "title": "클라이언트·서버 경계 검증",
+            "url": "https://create.roblox.com/docs/scripting/security/client-server-boundary",
+            "used_for": "거리·상태·보상 서버 검증"
+          },
+          {
+            "title": "PVInstance: PivotTo",
+            "url": "https://create.roblox.com/docs/reference/engine/classes/PVInstance",
+            "used_for": "괴수 이동·캐릭터 복귀"
+          }
+        ],
+        "code_grounding": {
+          "method": "stage_symbol_lookup",
+          "paths": []
+        }
+      }
+    }
+  ]
+}

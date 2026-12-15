@@ -1,0 +1,19 @@
+{
+  "duration_seconds": 66,
+  "resolution": [
+    1280,
+    720
+  ],
+  "codec": "h264",
+  "audio": false,
+  "decoded_samples": [
+    0,
+    21,
+    40,
+    50,
+    65
+  ],
+  "sha256_verified": true,
+  "gallery_links_checked": true,
+  "method": "edited screenshots, not live recording"
+}

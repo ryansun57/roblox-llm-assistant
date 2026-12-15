@@ -1,0 +1,28 @@
+{
+  "files": [
+    {
+      "path": "roblox-build-guide/type_analysis.py",
+      "sha256": "67d91720fa3f849cf3d1834522d5ba93f073ffb58ee57febbd172339df348680"
+    },
+    {
+      "path": "roblox-build-guide/analysis_content.py",
+      "sha256": "68c5b5fa5cd06284dd7ad1cb3c25ad2e844d7e19d81955ac60c968955766fb1b"
+    },
+    {
+      "path": "roblox-build-guide/chat_server.py",
+      "sha256": "6563f22002955a1794b2a2ed85a62ff5e800e6fa831bc2c01ad549f325f806d1"
+    },
+    {
+      "path": "roblox-build-guide/conversation-ui.js",
+      "sha256": "b705b73da776de05d32f2705fa1f75efc895b642ab6548f954d3b61cfdd90a96"
+    },
+    {
+      "path": "roblox-build-guide/template.html",
+      "sha256": "950ec5392662f32e9ab01810c7193885a897337f1b6a60a4b24d1188e17610e5"
+    },
+    {
+      "path": "roblox-build-guide/test_type_analysis.py",
+      "sha256": "39780b4768df550f86d566400ae65505e76d695f16a895eaa1846de4846cc030"
+    }
+  ]
+}

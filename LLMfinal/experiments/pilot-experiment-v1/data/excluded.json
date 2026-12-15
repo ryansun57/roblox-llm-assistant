@@ -1,0 +1,30 @@
+[
+  {
+    "id": "pilot50-mobile-action",
+    "reason": "Only desktop E was tested; question specifically asks mobile input"
+  },
+  {
+    "id": "pilot50-receipt-idempotency",
+    "reason": "Persistent purchase integration and failure recovery unverified"
+  },
+  {
+    "id": "pilot50-load-failure",
+    "reason": "Existing eval topic overlap; persistence integration unverified"
+  },
+  {
+    "id": "pilot50-trade-atomic",
+    "reason": "Cross-profile durable transaction/recovery unverified"
+  },
+  {
+    "id": "pilot50-streaming-client",
+    "reason": "Tag lifecycle passed; actual streaming region unload/reload unverified"
+  },
+  {
+    "id": "pilot50-autosave-budget",
+    "reason": "Real service budgets, session ownership and save scheduling unverified"
+  },
+  {
+    "id": "pilot50-loot-claim",
+    "reason": "Claim-to-durable-grant recovery unverified"
+  }
+]

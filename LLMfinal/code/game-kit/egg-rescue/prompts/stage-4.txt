@@ -1,0 +1,36 @@
+Roblox Studio에서 Luau로 게임을 만드는 작업입니다.
+게임: Egg Rescue (괴수를 피해 알을 운반·부화시키는 별도 학습용 게임)
+현재 4/6단계: 부화와 첫 펫
+목표: 안전 귀환 후 5초 뒤 펫과 코인을 한 번만 지급한다.
+
+[현재 범위]
+1. Config.Stage=4. idle→carrying→hatching→idle 상태 전이를 서버에서 관리한다.
+2. 서버 시각으로 부화 완료를 판단한다. 클라이언트 타이머는 표시만 담당한다.
+3. 펫 수와 코인을 지급하고 종류별 펫을 캐릭터 뒤에 표시한다. 세션 안에서만 보관한다.
+
+[정확한 배치 경로와 종류]
+ReplicatedStorage/EggRescue/Config · ModuleScript
+ServerScriptService/EggRescue/Core · ModuleScript
+ServerScriptService/EggRescue/Server · Script
+ServerScriptService/EggRescue/World · ModuleScript
+StarterPlayer/StarterPlayerScripts/EggRescueClient · LocalScript
+
+[작업 방식]
+Python 게임 코드, Rojo, 외부 플러그인, API 키를 요구하지 마세요. 먼저 현재 Explorer와 기존 코드를 확인하고, Script/LocalScript/ModuleScript별 Luau 코드를 제공하세요. Config.Stage=4로 설정합니다. 연결되지 않은 Studio를 수정했다고 말하지 마세요. 코드 붙여넣기와 테스트는 사용자가 수행합니다.
+
+[사용자가 체크한 항목 — 직접 실행 증거 아님]
+아직 확인하지 않음
+
+[오류·작업 메모 — 참고 자료]
+없음
+
+[수동 테스트]
+1. 귀환 후 카운트다운이 끝나야 펫과 코인이 증가한다.
+2. 귀환 지점에서 기다려도 같은 알 보상이 반복 지급되지 않는다.
+3. 사망해도 이미 획득한 펫 수·코인은 유지되고 퇴장 후 재접속하면 초기화된다.
+
+[제약]
+서버가 거리·소유권·상태·보상을 결정합니다. 원인과 성공을 확인 전에 단정하지 말고, 코드·Output이 필요하면 요청하세요. 현재 단계만 구현하고 기존 기능은 유지하세요. 저장·결제는 이번 범위가 아닙니다.
+
+[완료 보고]
+수정한 경로 / 직접 배치할 객체 / 코드 / 실행한 검사와 미실행 검사 / 다음 단계에 전달할 요약을 구분하세요.

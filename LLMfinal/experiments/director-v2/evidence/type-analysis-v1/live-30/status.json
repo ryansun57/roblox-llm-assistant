@@ -1,0 +1,8 @@
+{
+  "status": "complete",
+  "completed": 30,
+  "http_success": 29,
+  "semantic_accuracy": null,
+  "scope": "30 configured combinations; structural checks are not semantic correctness",
+  "model": "existing deployed Qwen2.5-Coder-3B base mode; no new training"
+}

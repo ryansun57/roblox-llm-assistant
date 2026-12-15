@@ -1,0 +1,62 @@
+{
+  "status": "complete_review_required",
+  "cases": 8,
+  "actual_generations": 42,
+  "scope": "Eight previously observed questions, post-hoc diagnostic, not final evaluation",
+  "conditions": {
+    "legacy": "Exact previous input",
+    "remove_only": "Only replace the conflicting four-part overview sentence; all other bytes unchanged",
+    "compact": "Bundled redesign: shorter system, role-ordered history, state and relevant source passages; not a pure length-only ablation"
+  },
+  "summaries": {
+    "legacy": {
+      "base": {
+        "response_slots": 8,
+        "truncated": 5,
+        "mean_input_tokens": 840.8,
+        "semantic_accuracy": null,
+        "reused_identical_inputs": 1
+      },
+      "lora": {
+        "response_slots": 8,
+        "truncated": 1,
+        "mean_input_tokens": 840.8,
+        "semantic_accuracy": null,
+        "reused_identical_inputs": 1
+      }
+    },
+    "remove_only": {
+      "base": {
+        "response_slots": 8,
+        "truncated": 5,
+        "mean_input_tokens": 804.5,
+        "semantic_accuracy": null,
+        "reused_identical_inputs": 2
+      },
+      "lora": {
+        "response_slots": 8,
+        "truncated": 3,
+        "mean_input_tokens": 804.5,
+        "semantic_accuracy": null,
+        "reused_identical_inputs": 2
+      }
+    },
+    "compact": {
+      "base": {
+        "response_slots": 8,
+        "truncated": 2,
+        "mean_input_tokens": 382.8,
+        "semantic_accuracy": null,
+        "reused_identical_inputs": 0
+      },
+      "lora": {
+        "response_slots": 8,
+        "truncated": 0,
+        "mean_input_tokens": 382.8,
+        "semantic_accuracy": null,
+        "reused_identical_inputs": 0
+      }
+    }
+  },
+  "adoption": "not_applied_pending_review"
+}

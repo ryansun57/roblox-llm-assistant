@@ -2,7 +2,8 @@
 
 Roblox 게임 기획과 제작을 돕는 LLM 서비스입니다. 서비스 버전은 v0.9.7입니다.
 
-- **제출 구분**: 이 폴더는 코드·데이터·실험 기록·재현 안내입니다. 최종보고서와 PPT는 과제에 별도로 첨부합니다.
+- **최종보고서**: [상세 보고서 PDF (20쪽)](report/BUILD_MATE_Final_Report.pdf), [편집 가능한 PPT (23장)](report/BUILD_MATE_Final_Report.pptx)
+- **제출 내용**: 보고서, 서비스·게임 코드, 데이터, 실험·검증 기록과 실행 안내를 이 폴더에 함께 정리했습니다.
 - **서버 없이 결과 보기**: ZIP 다운로드 후 [START_DEMO.html](START_DEMO.html) 열기. 캡처와 영상 안내이며 실행 중인 LLM이 아닙니다.
 - **시연 영상**: [66초 MP4](presentation/BUILD_MATE_Short_Demo.mp4). 실제 캡처 편집본, 무음·자막.
 - **실행**: [재현 안내](REPRODUCE.md). 기본 게임은 Roblox Studio만으로 실행할 수 있습니다.

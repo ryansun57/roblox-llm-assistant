@@ -4543,9 +4543,9 @@
       "origin": "submission-prep/FINAL_REPRODUCTION.md"
     },
     "START_DEMO.html": {
-      "sha256": "a67d204ffc84cad33d4b5e37fb4e7a8d8e413713f3e63ee9ed3c8346ae6bd7fb",
-      "bytes": 5059,
-      "origin": "final submission preparation"
+      "sha256": "aa33a480c23620a257509c7422bbe2a2ac3bc8e207375bfbaea16e5abdab0499",
+      "bytes": 5127,
+      "origin": "user-approved combined report and code submission"
     },
     "presentation/FINAL_CHANGES.md": {
       "sha256": "40465bbbd40fca97eb7d2491b7420c09e92c9e0dfd2806d844be04fa84c4793c",
@@ -4583,9 +4583,9 @@
       "origin": "submission-prep/demo/preview.png"
     },
     "README.md": {
-      "sha256": "fe49236c011da94c32fcd713e479ba6f6e79da455015fcaebd4b1fc2b7529f8e",
-      "bytes": 2996,
-      "origin": "submission documentation"
+      "sha256": "b4f5c4742557007d5a7f4855dfff5dad34ec04a683abf33996d650c8b007a5cc",
+      "bytes": 3182,
+      "origin": "user-approved combined report and code submission"
     },
     "data/DATA_PROVENANCE.md": {
       "sha256": "1b7b5a01894ff53b64409d0ba7aab9bd3513e57d26d785cfc3961cc41da1a175",
@@ -4608,9 +4608,9 @@
       "origin": "final evidence and tokenizer inclusion policy"
     },
     "DELIVERY_STATUS.json": {
-      "sha256": "cbf40e51a73e6eda0378dbbab33db8cc9e2920f06327dd2585de189a237de320",
-      "bytes": 1014,
-      "origin": "anonymous GitHub verification receipt"
+      "sha256": "8f750706f01383f1f80d2a646f393c4e4ce0faf8bc421f722ab77b8f6b6ed4d8",
+      "bytes": 1154,
+      "origin": "user-approved combined report and code submission"
     },
     "evidence/portable-validation.txt": {
       "sha256": "fe0057e4aa91a2c35aa30d3b6a514e4716afa88aa0d57ae0e82cd8bfe1878861",
@@ -4621,6 +4621,16 @@
       "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992",
       "bytes": 9,
       "origin": "final submission preparation"
+    },
+    "report/BUILD_MATE_Final_Report.pdf": {
+      "sha256": "9d41592476861d4063ab7481fcea621935350a26a664e146445e4e9ecf93ce0e",
+      "bytes": 3822756,
+      "origin": "final reviewed report: submission-prep/report/BUILD_MATE_Final_Report_Revised.pdf"
+    },
+    "report/BUILD_MATE_Final_Report.pptx": {
+      "sha256": "3a3ce10290740698131e9559ed324318511f824a4f9fd2cc188c498907058051",
+      "bytes": 22716212,
+      "origin": "final reviewed report: output/presentation/BUILD_MATE_Final_Report_Submission.pptx"
     }
   },
   "exclusions": [

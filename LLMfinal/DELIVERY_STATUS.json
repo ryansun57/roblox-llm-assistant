@@ -6,7 +6,7 @@
   "repository": "https://github.com/ryansun57/roblox-llm-assistant",
   "folder": "LLMfinal",
   "notes": [
-    "Code and data published; report and presentation submitted separately.",
+    "Code, datasets, reviewed report PDF, slide deck and demonstration evidence are included.",
     "No assignment-site submission performed."
   ],
   "portable_checks": [
@@ -14,11 +14,13 @@
     "original consultation training data SHA-256 preserved",
     "clean local server GET and authored build-rule API pass"
   ],
-  "report_delivery": "Reports and slide decks are submitted separately; not included in LLMfinal.",
+  "report_delivery": "Final reviewed report PDF and editable slide deck are included under LLMfinal/report.",
   "prepared_at": "2026-12-15T10:01:43.770884+00:00",
   "public": true,
   "anonymous_access_verified": true,
   "verified_code_commit": "4337f147062a41d8416278eece66aaecce69543c",
   "folder_url": "https://github.com/ryansun57/roblox-llm-assistant/tree/main/LLMfinal",
-  "verified_utc": "2026-12-15T10:04:03.606472+00:00"
+  "verified_utc": "2026-12-15T10:04:03.606472+00:00",
+  "report_included": true,
+  "report_updated_utc": "2026-12-15T10:59:59.752901+00:00"
 }
